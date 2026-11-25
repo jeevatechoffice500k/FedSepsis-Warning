@@ -1,0 +1,41 @@
+20:09 start local_A_v2_s1
+20:10 end local_A_v2_s1 (exit 0)
+20:10 start local_B_v2_s1
+20:10 end local_B_v2_s1 (exit 0)
+20:10 start fedxgb_s1
+20:11 end fedxgb_s1 (exit 0)
+20:11 start fedavg_s1
+20:30 end fedavg_s1 (exit 0)
+20:30 start fedprox_mu0.01_s1
+20:48 end fedprox_mu0.01_s1 (exit 0)
+20:48 start local_A_v2_s2
+20:48 end local_A_v2_s2 (exit 0)
+20:48 start local_B_v2_s2
+20:49 end local_B_v2_s2 (exit 0)
+20:49 start fedxgb_s2
+20:49 end fedxgb_s2 (exit 0)
+20:49 start fedavg_s2
+21:08 end fedavg_s2 (exit 0)
+21:08 start fedprox_mu0.01_s2
+21:26 end fedprox_mu0.01_s2 (exit 0)
+21:26 start local_A_v2_s0
+21:27 end local_A_v2_s0 (exit 0)
+21:27 start local_B_v2_s0
+21:27 end local_B_v2_s0 (exit 0)
+21:27 start dpt_eps8_b1024_lr3e-3_r12_s1
+21:52 end dpt_eps8_b1024_lr3e-3_r12_s1 (exit 0)
+21:52 start dpt_eps3_b1024_lr3e-3_r12_s1
+22:17 end dpt_eps3_b1024_lr3e-3_r12_s1 (exit 0)
+22:17 start dpt_eps1_b1024_lr3e-3_r12_s1
+22:42 end dpt_eps1_b1024_lr3e-3_r12_s1 (exit 0)
+22:42 start dpt_eps8_b1024_lr3e-3_r12_s2
+23:06 end dpt_eps8_b1024_lr3e-3_r12_s2 (exit 0)
+23:06 start dpt_eps3_b1024_lr3e-3_r12_s2
+23:31 end dpt_eps3_b1024_lr3e-3_r12_s2 (exit 0)
+23:31 start dpt_eps1_b1024_lr3e-3_r12_s2
+23:56 end dpt_eps1_b1024_lr3e-3_r12_s2 (exit 0)
+23:56 start dpt_eps8_b1024_lr3e-3_r24_s1
+00:43 end dpt_eps8_b1024_lr3e-3_r24_s1 (exit 0)
+00:43 start dpt_eps8_b1024_lr3e-3_r24_s2
+01:31 end dpt_eps8_b1024_lr3e-3_r24_s2 (exit 0)
+01:31 queue finished

@@ -1,0 +1,21 @@
+.venv/
+data/raw/
+data/processed/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# run outputs: keep only the final proposed models (FedAvg BiLSTM + tuned federated XGBoost, 3 seeds)
+experiments/*
+!experiments/fedavg/
+!experiments/fedavg_s1/
+!experiments/fedavg_s2/
+!experiments/fedxgb_t/
+!experiments/fedxgb_t_s1/
+!experiments/fedxgb_t_s2/
+experiments/*/rounds/
+
+# third-party papers and local temp files
+docs/base_papers/
+/-
+~$*

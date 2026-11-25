@@ -1,0 +1,7 @@
+# CinC 2019 data pipeline settings
+raw_dir: data/raw/cinc2019
+out_dir: data/processed/cinc2019
+seed: 2019
+split_fractions: [0.6, 0.2, 0.2]   # train / calibration (conformal + thresholds) / test, per hospital
+horizon_h: 6                       # predict onset within the next 6 hours
+window_h: 48                       # model sees at most the last 48 hours

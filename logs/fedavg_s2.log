@@ -1,0 +1,209 @@
+Submitting fedavg_s2: strategy="fedavg" proximal-mu=0.0 num-server-rounds=12 num-clients=2 local-epochs=1 seed=2 out-dir="D:/trail3/project3/experiments/fedavg_s2" dp=false target-epsilon=8.0 clip=1.0 local-steps=40 batch-patients=256 lr=0.001
+Flower App configuration warnings in 'D:\trail3\project3\pyproject.toml':
+- Recommended property "license" missing in [project]
+Using SuperLink: local (127.0.0.1:8000)
+Successfully started run 11154136181404943199
+[92mINFO [0m:      Starting logstream for run_id `11154136181404943199`
+[92mINFO [0m:      Start `flwr-serverapp` process
+[93mWARNING [0m:   Skipping `flwr` dependency from app requirements to avoid replacing the running Flower installation.
+[92mINFO [0m:      Created env for run in: C:\Users\Indirani\.flwr\runtime-envs\11154136181404943199
+[92mINFO [0m:      Installing application dependencies...
+[92mINFO [0m:      uv sync took 6.2 seconds.
+[92mINFO [0m:      Installed: [alembic==1.20.1, annotated-doc==0.0.7, annotated-types==0.8.0, anyio==4.16.0, certifi==2026.11.20, cffi==2.1.1, charset-normalizer==3.5.3, click==8.5.1, cloudpickle==3.1.3, colorama==0.4.6, cryptography==50.0.2, fastapi==0.138.2, filelock==4.3.0, fsspec==2026.9.0, greenlet==3.5.6, grpcio==1.85.3, h11==0.16.0, httpcore==1.0.9, httptools==0.9.0, httpx==0.28.1, idna==3.20, iterators==0.0.2, jinja2==3.1.6, joblib==1.6.0, mako==1.4.3, markdown-it-py==4.3.0, markupsafe==3.0.4, mdurl==0.1.2, mpmath==1.3.0, narwhals==2.29.0, networkx==3.6.1, numpy==2.4.6, packaging==26.3, pandas==3.1.1, pathspec==1.1.1, prompt-toolkit==3.0.53, protobuf==6.33.6, pyarrow==26.0.1, pycparser==3.12, pycryptodome==3.24.1, pydantic-core==2.50.5, pydantic==2.14.4, pygments==2.21.0, python-dateutil==4.0.0, python-dotenv==1.2.4, pyyaml==6.0.4, requests==2.34.2, rich==14.3.4, scikit-learn==1.9.1, scipy==1.17.1, setuptools==84.2.1, shellingham==1.5.4, sqlalchemy==2.1.9, starlette==1.3.1, sympy==1.14.0, threadpoolctl==3.8.0, tomli-w==1.2.0, tomli==2.5.0, torch==2.15.0, typer==0.20.1, typing-extensions==4.16.0, typing-inspection==0.4.5, tzdata==2026.6, urllib3==2.8.0, uv==0.13.9, uvicorn==0.49.0, watchfiles==1.3.0, wcwidth==0.9.5, websockets==17.4]
+[92mINFO [0m:      App dependencies installed successfully via uv sync.
+[92mINFO [0m:      Starting FedAvg strategy:
+[92mINFO [0m:      	├── Number of rounds: 12
+[92mINFO [0m:      	├── ArrayRecord (0.35 MB)
+[92mINFO [0m:      	├── ConfigRecord (train): (empty!)
+[92mINFO [0m:      	├── ConfigRecord (evaluate): (empty!)
+[92mINFO [0m:      	├──> Sampling:
+[92mINFO [0m:      	│	├──Fraction: train (1.00) | evaluate ( 1.00)
+[92mINFO [0m:      	│	├──Minimum nodes: train (2) | evaluate (2)
+[92mINFO [0m:      	│	└──Minimum available nodes: 2
+[92mINFO [0m:      	└──> Keys in records:
+[92mINFO [0m:      		├── Weighted by: 'num-examples'
+[92mINFO [0m:      		├── ArrayRecord key: 'arrays'
+[92mINFO [0m:      		└── ConfigRecord key: 'config'
+[92mINFO [0m:      
+[92mINFO [0m:      Initial global evaluation results: {}
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 1/12]
+[92mINFO [0m:      configure_train: Sampled 2 nodes (out of 2)
+[92mINFO [0m:      aggregate_train: Received 2 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train_loss': 0.32014115247031516}
+[92mINFO [0m:      configure_evaluate: Sampled 2 nodes (out of 2)
+[92mINFO [0m:      aggregate_evaluate: Received 2 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'val_auprc': 0.04368703845495451, 'val_auroc': 0.7449877213384524}
+[92mINFO [0m:      Global evaluation
+[92mINFO [0m:      	└──> MetricRecord: {}
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 2/12]
+[92mINFO [0m:      configure_train: Sampled 2 nodes (out of 2)
+[92mINFO [0m:      aggregate_train: Received 2 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train_loss': 0.25591236874820844}
+[92mINFO [0m:      configure_evaluate: Sampled 2 nodes (out of 2)
+[92mINFO [0m:      aggregate_evaluate: Received 2 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'val_auprc': 0.0669925184721997, 'val_auroc': 0.785560603935744}
+[92mINFO [0m:      Global evaluation
+[92mINFO [0m:      	└──> MetricRecord: {}
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 3/12]
+[92mINFO [0m:      configure_train: Sampled 2 nodes (out of 2)
+[92mINFO [0m:      aggregate_train: Received 2 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train_loss': 0.24464641484746694}
+[92mINFO [0m:      configure_evaluate: Sampled 2 nodes (out of 2)
+[92mINFO [0m:      aggregate_evaluate: Received 2 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'val_auprc': 0.07315144407429182, 'val_auroc': 0.7917036758121512}
+[92mINFO [0m:      Global evaluation
+[92mINFO [0m:      	└──> MetricRecord: {}
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 4/12]
+[92mINFO [0m:      configure_train: Sampled 2 nodes (out of 2)
+[92mINFO [0m:      aggregate_train: Received 2 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train_loss': 0.2384628938973903}
+[92mINFO [0m:      configure_evaluate: Sampled 2 nodes (out of 2)
+[92mINFO [0m:      aggregate_evaluate: Received 2 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'val_auprc': 0.0705678862796264, 'val_auroc': 0.785140771159772}
+[92mINFO [0m:      Global evaluation
+[92mINFO [0m:      	└──> MetricRecord: {}
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 5/12]
+[92mINFO [0m:      configure_train: Sampled 2 nodes (out of 2)
+[92mINFO [0m:      aggregate_train: Received 2 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train_loss': 0.22989859484569086}
+[92mINFO [0m:      configure_evaluate: Sampled 2 nodes (out of 2)
+[92mINFO [0m:      aggregate_evaluate: Received 2 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'val_auprc': 0.06608165063330157, 'val_auroc': 0.7833842068045622}
+[92mINFO [0m:      Global evaluation
+[92mINFO [0m:      	└──> MetricRecord: {}
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 6/12]
+[92mINFO [0m:      configure_train: Sampled 2 nodes (out of 2)
+[92mINFO [0m:      aggregate_train: Received 2 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train_loss': 0.22061839803296163}
+[92mINFO [0m:      configure_evaluate: Sampled 2 nodes (out of 2)
+[92mINFO [0m:      aggregate_evaluate: Received 2 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'val_auprc': 0.06897563391898276, 'val_auroc': 0.7651762346943658}
+[92mINFO [0m:      Global evaluation
+[92mINFO [0m:      	└──> MetricRecord: {}
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 7/12]
+[92mINFO [0m:      configure_train: Sampled 2 nodes (out of 2)
+[92mINFO [0m:      aggregate_train: Received 2 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train_loss': 0.2150225342740444}
+[92mINFO [0m:      configure_evaluate: Sampled 2 nodes (out of 2)
+[92mINFO [0m:      aggregate_evaluate: Received 2 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'val_auprc': 0.06652470195194651, 'val_auroc': 0.7608191329184542}
+[92mINFO [0m:      Global evaluation
+[92mINFO [0m:      	└──> MetricRecord: {}
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 8/12]
+[92mINFO [0m:      configure_train: Sampled 2 nodes (out of 2)
+[92mINFO [0m:      aggregate_train: Received 2 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train_loss': 0.2052912073917075}
+[92mINFO [0m:      configure_evaluate: Sampled 2 nodes (out of 2)
+[92mINFO [0m:      aggregate_evaluate: Received 2 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'val_auprc': 0.059756643598326054, 'val_auroc': 0.7567149554091203}
+[92mINFO [0m:      Global evaluation
+[92mINFO [0m:      	└──> MetricRecord: {}
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 9/12]
+[92mINFO [0m:      configure_train: Sampled 2 nodes (out of 2)
+[92mINFO [0m:      aggregate_train: Received 2 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train_loss': 0.19512719355922425}
+[92mINFO [0m:      configure_evaluate: Sampled 2 nodes (out of 2)
+[92mINFO [0m:      aggregate_evaluate: Received 2 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'val_auprc': 0.053802309933606685, 'val_auroc': 0.7475529113000126}
+[92mINFO [0m:      Global evaluation
+[92mINFO [0m:      	└──> MetricRecord: {}
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 10/12]
+[92mINFO [0m:      configure_train: Sampled 2 nodes (out of 2)
+[92mINFO [0m:      aggregate_train: Received 2 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train_loss': 0.1885107998676251}
+[92mINFO [0m:      configure_evaluate: Sampled 2 nodes (out of 2)
+[92mINFO [0m:      aggregate_evaluate: Received 2 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'val_auprc': 0.04372880676505775, 'val_auroc': 0.7320243276816001}
+[92mINFO [0m:      Global evaluation
+[92mINFO [0m:      	└──> MetricRecord: {}
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 11/12]
+[92mINFO [0m:      configure_train: Sampled 2 nodes (out of 2)
+[92mINFO [0m:      aggregate_train: Received 2 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train_loss': 0.18169539655043696}
+[92mINFO [0m:      configure_evaluate: Sampled 2 nodes (out of 2)
+[92mINFO [0m:      aggregate_evaluate: Received 2 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'val_auprc': 0.04707780412151657, 'val_auroc': 0.7305934196511317}
+[92mINFO [0m:      Global evaluation
+[92mINFO [0m:      	└──> MetricRecord: {}
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 12/12]
+[92mINFO [0m:      configure_train: Sampled 2 nodes (out of 2)
+[92mINFO [0m:      aggregate_train: Received 2 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train_loss': 0.17302086856915344}
+[92mINFO [0m:      configure_evaluate: Sampled 2 nodes (out of 2)
+[92mINFO [0m:      aggregate_evaluate: Received 2 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'val_auprc': 0.04813021723911529, 'val_auroc': 0.7222838134483909}
+[92mINFO [0m:      Global evaluation
+[92mINFO [0m:      	└──> MetricRecord: {}
+[92mINFO [0m:      
+[92mINFO [0m:      Strategy execution finished in 972.38s
+[92mINFO [0m:      
+[92mINFO [0m:      Final results:
+[92mINFO [0m:      
+[92mINFO [0m:      	Global Arrays:
+[92mINFO [0m:      		ArrayRecord (0.345 MB)
+[92mINFO [0m:      	
+[92mINFO [0m:      	Aggregated ClientApp-side Train Metrics:
+[92mINFO [0m:      	{ 1: {'train_loss': '3.2014e-01'},
+[92mINFO [0m:      	  2: {'train_loss': '2.5591e-01'},
+[92mINFO [0m:      	  3: {'train_loss': '2.4465e-01'},
+[92mINFO [0m:      	  4: {'train_loss': '2.3846e-01'},
+[92mINFO [0m:      	  5: {'train_loss': '2.2990e-01'},
+[92mINFO [0m:      	  6: {'train_loss': '2.2062e-01'},
+[92mINFO [0m:      	  7: {'train_loss': '2.1502e-01'},
+[92mINFO [0m:      	  8: {'train_loss': '2.0529e-01'},
+[92mINFO [0m:      	  9: {'train_loss': '1.9513e-01'},
+[92mINFO [0m:      	  10: {'train_loss': '1.8851e-01'},
+[92mINFO [0m:      	  11: {'train_loss': '1.8170e-01'},
+[92mINFO [0m:      	  12: {'train_loss': '1.7302e-01'}}
+[92mINFO [0m:      	
+[92mINFO [0m:      	Aggregated ClientApp-side Evaluate Metrics:
+[92mINFO [0m:      	{ 1: {'val_auprc': '4.3687e-02', 'val_auroc': '7.4499e-01'},
+[92mINFO [0m:      	  2: {'val_auprc': '6.6993e-02', 'val_auroc': '7.8556e-01'},
+[92mINFO [0m:      	  3: {'val_auprc': '7.3151e-02', 'val_auroc': '7.9170e-01'},
+[92mINFO [0m:      	  4: {'val_auprc': '7.0568e-02', 'val_auroc': '7.8514e-01'},
+[92mINFO [0m:      	  5: {'val_auprc': '6.6082e-02', 'val_auroc': '7.8338e-01'},
+[92mINFO [0m:      	  6: {'val_auprc': '6.8976e-02', 'val_auroc': '7.6518e-01'},
+[92mINFO [0m:      	  7: {'val_auprc': '6.6525e-02', 'val_auroc': '7.6082e-01'},
+[92mINFO [0m:      	  8: {'val_auprc': '5.9757e-02', 'val_auroc': '7.5671e-01'},
+[92mINFO [0m:      	  9: {'val_auprc': '5.3802e-02', 'val_auroc': '7.4755e-01'},
+[92mINFO [0m:      	  10: {'val_auprc': '4.3729e-02', 'val_auroc': '7.3202e-01'},
+[92mINFO [0m:      	  11: {'val_auprc': '4.7078e-02', 'val_auroc': '7.3059e-01'},
+[92mINFO [0m:      	  12: {'val_auprc': '4.8130e-02', 'val_auroc': '7.2228e-01'}}
+[92mINFO [0m:      	
+[92mINFO [0m:      	ServerApp-side Evaluate Metrics:
+[92mINFO [0m:      	{ 0: {},
+[92mINFO [0m:      	  1: {},
+[92mINFO [0m:      	  2: {},
+[92mINFO [0m:      	  3: {},
+[92mINFO [0m:      	  4: {},
+[92mINFO [0m:      	  5: {},
+[92mINFO [0m:      	  6: {},
+[92mINFO [0m:      	  7: {},
+[92mINFO [0m:      	  8: {},
+[92mINFO [0m:      	  9: {},
+[92mINFO [0m:      	  10: {},
+[92mINFO [0m:      	  11: {},
+[92mINFO [0m:      	  12: {}}
+[92mINFO [0m:      
+best round 3: val AUPRC 0.0732 -> D:\trail3\project3\experiments\fedavg_s2\model.pt
+[92mINFO [0m:      
+federated training done in 17.9 min
+scored 618,377 cal/test hours in 0.2 min
+test_hospital eval_window  alert_rate  auroc  auprc  patient_sensitivity  median_lead_h  alarms_per_patient_day
+            A   first 72h        0.05 0.8036 0.0596               0.4847           15.0                  1.1078
+            A   full stay        0.05 0.8201 0.0685               0.3966           29.0                  1.0767
+            B   first 72h        0.05 0.7552 0.0374               0.5119           14.0                  1.1789
+            B   full stay        0.05 0.7892 0.0580               0.4825           28.0                  1.1440
+best round 3 | total 18.1 min -> D:\trail3\project3\experiments\fedavg_s2

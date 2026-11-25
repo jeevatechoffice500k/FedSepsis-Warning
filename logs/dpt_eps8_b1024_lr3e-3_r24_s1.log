@@ -1,0 +1,806 @@
+Submitting dpt_eps8_b1024_lr3e-3_r24_s1: strategy="fedavg" proximal-mu=0.0 num-server-rounds=24 num-clients=2 local-epochs=1 seed=1 out-dir="D:/trail3/project3/experiments/dpt_eps8_b1024_lr3e-3_r24_s1" dp=true target-epsilon=8.0 clip=1.0 local-steps=40 batch-patients=1024 lr=0.003
+Flower App configuration warnings in 'D:\trail3\project3\pyproject.toml':
+- Recommended property "license" missing in [project]
+Using SuperLink: local (127.0.0.1:8000)
+Successfully started run 15691395827382294744
+[92mINFO [0m:      Starting logstream for run_id `15691395827382294744`
+[92mINFO [0m:      Start `flwr-serverapp` process
+[93mWARNING [0m:   Skipping `flwr` dependency from app requirements to avoid replacing the running Flower installation.
+[92mINFO [0m:      Created env for run in: C:\Users\Indirani\.flwr\runtime-envs\15691395827382294744
+[92mINFO [0m:      Installing application dependencies...
+[92mINFO [0m:      uv sync took 7.6 seconds.
+[92mINFO [0m:      Installed: [alembic==1.20.1, annotated-doc==0.0.7, annotated-types==0.8.0, anyio==4.16.0, certifi==2026.11.20, cffi==2.1.1, charset-normalizer==3.5.3, click==8.5.1, cloudpickle==3.1.3, colorama==0.4.6, cryptography==50.0.2, fastapi==0.138.2, filelock==4.3.0, fsspec==2026.9.0, greenlet==3.5.6, grpcio==1.85.3, h11==0.16.0, httpcore==1.0.9, httptools==0.9.0, httpx==0.28.1, idna==3.20, iterators==0.0.2, jinja2==3.1.6, joblib==1.6.0, mako==1.4.3, markdown-it-py==4.3.0, markupsafe==3.0.4, mdurl==0.1.2, mpmath==1.3.0, narwhals==2.29.0, networkx==3.6.1, numpy==2.4.6, packaging==26.3, pandas==3.1.1, pathspec==1.1.1, prompt-toolkit==3.0.53, protobuf==6.33.6, pyarrow==26.0.1, pycparser==3.12, pycryptodome==3.24.1, pydantic-core==2.50.5, pydantic==2.14.4, pygments==2.21.0, python-dateutil==4.0.0, python-dotenv==1.2.4, pyyaml==6.0.4, requests==2.34.2, rich==14.3.4, scikit-learn==1.9.1, scipy==1.17.1, setuptools==84.2.1, shellingham==1.5.4, sqlalchemy==2.1.9, starlette==1.3.1, sympy==1.14.0, threadpoolctl==3.8.0, tomli-w==1.2.0, tomli==2.5.0, torch==2.15.0, typer==0.20.1, typing-extensions==4.16.0, typing-inspection==0.4.5, tzdata==2026.6, urllib3==2.8.0, uv==0.13.9, uvicorn==0.49.0, watchfiles==1.3.0, wcwidth==0.9.5, websockets==17.4]
+[92mINFO [0m:      App dependencies installed successfully via uv sync.
+[92mINFO [0m:      Starting FedAvg strategy:
+11/23/2026 23:57:31:INFO:Starting FedAvg strategy:
+[92mINFO [0m:      	├── Number of rounds: 24
+11/23/2026 23:57:31:INFO:	├── Number of rounds: 24
+[92mINFO [0m:      	├── ArrayRecord (0.60 MB)
+11/23/2026 23:57:31:INFO:	├── ArrayRecord (0.60 MB)
+[92mINFO [0m:      	├── ConfigRecord (train): (empty!)
+11/23/2026 23:57:31:INFO:	├── ConfigRecord (train): (empty!)
+[92mINFO [0m:      	├── ConfigRecord (evaluate): (empty!)
+11/23/2026 23:57:31:INFO:	├── ConfigRecord (evaluate): (empty!)
+[92mINFO [0m:      	├──> Sampling:
+11/23/2026 23:57:31:INFO:	├──> Sampling:
+[92mINFO [0m:      	│	├──Fraction: train (1.00) | evaluate ( 1.00)
+11/23/2026 23:57:31:INFO:	│	├──Fraction: train (1.00) | evaluate ( 1.00)
+[92mINFO [0m:      	│	├──Minimum nodes: train (2) | evaluate (2)
+11/23/2026 23:57:31:INFO:	│	├──Minimum nodes: train (2) | evaluate (2)
+[92mINFO [0m:      	│	└──Minimum available nodes: 2
+11/23/2026 23:57:31:INFO:	│	└──Minimum available nodes: 2
+[92mINFO [0m:      	└──> Keys in records:
+11/23/2026 23:57:31:INFO:	└──> Keys in records:
+[92mINFO [0m:      		├── Weighted by: 'num-examples'
+11/23/2026 23:57:31:INFO:		├── Weighted by: 'num-examples'
+[92mINFO [0m:      		├── ArrayRecord key: 'arrays'
+11/23/2026 23:57:31:INFO:		├── ArrayRecord key: 'arrays'
+[92mINFO [0m:      		└── ConfigRecord key: 'config'
+11/23/2026 23:57:31:INFO:		└── ConfigRecord key: 'config'
+[92mINFO [0m:      
+11/23/2026 23:57:31:INFO:
+[92mINFO [0m:      Initial global evaluation results: {}
+11/23/2026 23:57:31:INFO:Initial global evaluation results: {}
+[92mINFO [0m:      
+11/23/2026 23:57:31:INFO:
+[92mINFO [0m:      [ROUND 1/24]
+11/23/2026 23:57:31:INFO:[ROUND 1/24]
+[92mINFO [0m:      configure_train: Sampled 2 nodes (out of 2)
+11/23/2026 23:57:31:INFO:configure_train: Sampled 2 nodes (out of 2)
+[92mINFO [0m:      aggregate_train: Received 2 results and 0 failures
+11/23/2026 23:58:49:INFO:aggregate_train: Received 2 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train_loss': 0.3522306325543919, 'noise_multiplier': 2.0274797867691037, 'epsilon_spent': 1.5309208247735318}
+11/23/2026 23:58:49:INFO:	└──> Aggregated MetricRecord: {'train_loss': 0.3522306325543919, 'noise_multiplier': 2.0274797867691037, 'epsilon_spent': 1.5309208247735318}
+[92mINFO [0m:      configure_evaluate: Sampled 2 nodes (out of 2)
+11/23/2026 23:58:49:INFO:configure_evaluate: Sampled 2 nodes (out of 2)
+[92mINFO [0m:      aggregate_evaluate: Received 2 results and 0 failures
+11/23/2026 23:59:19:INFO:aggregate_evaluate: Received 2 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'val_auprc': 0.015733585644293224, 'val_auroc': 0.6009983520926911}
+11/23/2026 23:59:19:INFO:	└──> Aggregated MetricRecord: {'val_auprc': 0.015733585644293224, 'val_auroc': 0.6009983520926911}
+[92mINFO [0m:      Global evaluation
+11/23/2026 23:59:19:INFO:Global evaluation
+[92mINFO [0m:      	└──> MetricRecord: {}
+11/23/2026 23:59:19:INFO:	└──> MetricRecord: {}
+[92mINFO [0m:      
+11/23/2026 23:59:19:INFO:
+[92mINFO [0m:      [ROUND 2/24]
+11/23/2026 23:59:19:INFO:[ROUND 2/24]
+[92mINFO [0m:      configure_train: Sampled 2 nodes (out of 2)
+11/23/2026 23:59:19:INFO:configure_train: Sampled 2 nodes (out of 2)
+[92mINFO [0m:      aggregate_train: Received 2 results and 0 failures
+11/24/2026 00:00:40:INFO:aggregate_train: Received 2 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train_loss': 0.25730278656860206, 'noise_multiplier': 2.0274797867691037, 'epsilon_spent': 2.126923059288786}
+11/24/2026 00:00:40:INFO:	└──> Aggregated MetricRecord: {'train_loss': 0.25730278656860206, 'noise_multiplier': 2.0274797867691037, 'epsilon_spent': 2.126923059288786}
+[92mINFO [0m:      configure_evaluate: Sampled 2 nodes (out of 2)
+11/24/2026 00:00:40:INFO:configure_evaluate: Sampled 2 nodes (out of 2)
+[92mINFO [0m:      aggregate_evaluate: Received 2 results and 0 failures
+11/24/2026 00:01:11:INFO:aggregate_evaluate: Received 2 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'val_auprc': 0.016413908666675723, 'val_auroc': 0.6112984090163682}
+11/24/2026 00:01:11:INFO:	└──> Aggregated MetricRecord: {'val_auprc': 0.016413908666675723, 'val_auroc': 0.6112984090163682}
+[92mINFO [0m:      Global evaluation
+11/24/2026 00:01:11:INFO:Global evaluation
+[92mINFO [0m:      	└──> MetricRecord: {}
+11/24/2026 00:01:11:INFO:	└──> MetricRecord: {}
+[92mINFO [0m:      
+11/24/2026 00:01:11:INFO:
+[92mINFO [0m:      [ROUND 3/24]
+11/24/2026 00:01:11:INFO:[ROUND 3/24]
+[92mINFO [0m:      configure_train: Sampled 2 nodes (out of 2)
+11/24/2026 00:01:11:INFO:configure_train: Sampled 2 nodes (out of 2)
+[92mINFO [0m:      aggregate_train: Received 2 results and 0 failures
+11/24/2026 00:02:33:INFO:aggregate_train: Received 2 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train_loss': 0.244090265965314, 'noise_multiplier': 2.0274797867691037, 'epsilon_spent': 2.601916291367247}
+11/24/2026 00:02:33:INFO:	└──> Aggregated MetricRecord: {'train_loss': 0.244090265965314, 'noise_multiplier': 2.0274797867691037, 'epsilon_spent': 2.601916291367247}
+[92mINFO [0m:      configure_evaluate: Sampled 2 nodes (out of 2)
+11/24/2026 00:02:33:INFO:configure_evaluate: Sampled 2 nodes (out of 2)
+[92mINFO [0m:      aggregate_evaluate: Received 2 results and 0 failures
+11/24/2026 00:03:02:INFO:aggregate_evaluate: Received 2 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'val_auprc': 0.01744980982339212, 'val_auroc': 0.6217802409909465}
+11/24/2026 00:03:02:INFO:	└──> Aggregated MetricRecord: {'val_auprc': 0.01744980982339212, 'val_auroc': 0.6217802409909465}
+[92mINFO [0m:      Global evaluation
+11/24/2026 00:03:02:INFO:Global evaluation
+[92mINFO [0m:      	└──> MetricRecord: {}
+11/24/2026 00:03:02:INFO:	└──> MetricRecord: {}
+[92mINFO [0m:      
+11/24/2026 00:03:02:INFO:
+[92mINFO [0m:      [ROUND 4/24]
+11/24/2026 00:03:02:INFO:[ROUND 4/24]
+[92mINFO [0m:      configure_train: Sampled 2 nodes (out of 2)
+11/24/2026 00:03:02:INFO:configure_train: Sampled 2 nodes (out of 2)
+[92mINFO [0m:      aggregate_train: Received 2 results and 0 failures
+11/24/2026 00:04:25:INFO:aggregate_train: Received 2 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train_loss': 0.23222748473930865, 'noise_multiplier': 2.0274797867691037, 'epsilon_spent': 3.0128987271024856}
+11/24/2026 00:04:25:INFO:	└──> Aggregated MetricRecord: {'train_loss': 0.23222748473930865, 'noise_multiplier': 2.0274797867691037, 'epsilon_spent': 3.0128987271024856}
+[92mINFO [0m:      configure_evaluate: Sampled 2 nodes (out of 2)
+11/24/2026 00:04:25:INFO:configure_evaluate: Sampled 2 nodes (out of 2)
+[92mINFO [0m:      aggregate_evaluate: Received 2 results and 0 failures
+11/24/2026 00:04:57:INFO:aggregate_evaluate: Received 2 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'val_auprc': 0.01860750398906323, 'val_auroc': 0.6327973939512648}
+11/24/2026 00:04:57:INFO:	└──> Aggregated MetricRecord: {'val_auprc': 0.01860750398906323, 'val_auroc': 0.6327973939512648}
+[92mINFO [0m:      Global evaluation
+11/24/2026 00:04:57:INFO:Global evaluation
+[92mINFO [0m:      	└──> MetricRecord: {}
+11/24/2026 00:04:57:INFO:	└──> MetricRecord: {}
+[92mINFO [0m:      
+11/24/2026 00:04:57:INFO:
+[92mINFO [0m:      [ROUND 5/24]
+11/24/2026 00:04:57:INFO:[ROUND 5/24]
+[92mINFO [0m:      configure_train: Sampled 2 nodes (out of 2)
+11/24/2026 00:04:57:INFO:configure_train: Sampled 2 nodes (out of 2)
+[92mINFO [0m:      aggregate_train: Received 2 results and 0 failures
+11/24/2026 00:06:21:INFO:aggregate_train: Received 2 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train_loss': 0.2377369678554888, 'noise_multiplier': 2.0274797867691037, 'epsilon_spent': 3.3825365415916737}
+11/24/2026 00:06:21:INFO:	└──> Aggregated MetricRecord: {'train_loss': 0.2377369678554888, 'noise_multiplier': 2.0274797867691037, 'epsilon_spent': 3.3825365415916737}
+[92mINFO [0m:      configure_evaluate: Sampled 2 nodes (out of 2)
+11/24/2026 00:06:21:INFO:configure_evaluate: Sampled 2 nodes (out of 2)
+[92mINFO [0m:      aggregate_evaluate: Received 2 results and 0 failures
+11/24/2026 00:06:51:INFO:aggregate_evaluate: Received 2 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'val_auprc': 0.019835905071595043, 'val_auroc': 0.6450642731850589}
+11/24/2026 00:06:51:INFO:	└──> Aggregated MetricRecord: {'val_auprc': 0.019835905071595043, 'val_auroc': 0.6450642731850589}
+[92mINFO [0m:      Global evaluation
+11/24/2026 00:06:51:INFO:Global evaluation
+[92mINFO [0m:      	└──> MetricRecord: {}
+11/24/2026 00:06:51:INFO:	└──> MetricRecord: {}
+[92mINFO [0m:      
+11/24/2026 00:06:51:INFO:
+[92mINFO [0m:      [ROUND 6/24]
+11/24/2026 00:06:51:INFO:[ROUND 6/24]
+[92mINFO [0m:      configure_train: Sampled 2 nodes (out of 2)
+11/24/2026 00:06:51:INFO:configure_train: Sampled 2 nodes (out of 2)
+[92mINFO [0m:      aggregate_train: Received 2 results and 0 failures
+11/24/2026 00:08:15:INFO:aggregate_train: Received 2 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train_loss': 0.23088485245497736, 'noise_multiplier': 2.0274797867691037, 'epsilon_spent': 3.7226199730164664}
+11/24/2026 00:08:15:INFO:	└──> Aggregated MetricRecord: {'train_loss': 0.23088485245497736, 'noise_multiplier': 2.0274797867691037, 'epsilon_spent': 3.7226199730164664}
+[92mINFO [0m:      configure_evaluate: Sampled 2 nodes (out of 2)
+11/24/2026 00:08:15:INFO:configure_evaluate: Sampled 2 nodes (out of 2)
+[92mINFO [0m:      aggregate_evaluate: Received 2 results and 0 failures
+11/24/2026 00:08:44:INFO:aggregate_evaluate: Received 2 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'val_auprc': 0.020667013082088462, 'val_auroc': 0.6575861160792603}
+11/24/2026 00:08:44:INFO:	└──> Aggregated MetricRecord: {'val_auprc': 0.020667013082088462, 'val_auroc': 0.6575861160792603}
+[92mINFO [0m:      Global evaluation
+11/24/2026 00:08:44:INFO:Global evaluation
+[92mINFO [0m:      	└──> MetricRecord: {}
+11/24/2026 00:08:44:INFO:	└──> MetricRecord: {}
+[92mINFO [0m:      
+11/24/2026 00:08:44:INFO:
+[92mINFO [0m:      [ROUND 7/24]
+11/24/2026 00:08:44:INFO:[ROUND 7/24]
+[92mINFO [0m:      configure_train: Sampled 2 nodes (out of 2)
+11/24/2026 00:08:44:INFO:configure_train: Sampled 2 nodes (out of 2)
+[92mINFO [0m:      aggregate_train: Received 2 results and 0 failures
+11/24/2026 00:10:09:INFO:aggregate_train: Received 2 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train_loss': 0.23273513516569383, 'noise_multiplier': 2.0274797867691037, 'epsilon_spent': 4.040106436092984}
+11/24/2026 00:10:09:INFO:	└──> Aggregated MetricRecord: {'train_loss': 0.23273513516569383, 'noise_multiplier': 2.0274797867691037, 'epsilon_spent': 4.040106436092984}
+[92mINFO [0m:      configure_evaluate: Sampled 2 nodes (out of 2)
+11/24/2026 00:10:09:INFO:configure_evaluate: Sampled 2 nodes (out of 2)
+[92mINFO [0m:      aggregate_evaluate: Received 2 results and 0 failures
+11/24/2026 00:10:40:INFO:aggregate_evaluate: Received 2 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'val_auprc': 0.021685990822841235, 'val_auroc': 0.6696702412025712}
+11/24/2026 00:10:40:INFO:	└──> Aggregated MetricRecord: {'val_auprc': 0.021685990822841235, 'val_auroc': 0.6696702412025712}
+[92mINFO [0m:      Global evaluation
+11/24/2026 00:10:40:INFO:Global evaluation
+[92mINFO [0m:      	└──> MetricRecord: {}
+11/24/2026 00:10:40:INFO:	└──> MetricRecord: {}
+[92mINFO [0m:      
+11/24/2026 00:10:40:INFO:
+[92mINFO [0m:      [ROUND 8/24]
+11/24/2026 00:10:40:INFO:[ROUND 8/24]
+[92mINFO [0m:      configure_train: Sampled 2 nodes (out of 2)
+11/24/2026 00:10:40:INFO:configure_train: Sampled 2 nodes (out of 2)
+[92mINFO [0m:      aggregate_train: Received 2 results and 0 failures
+11/24/2026 00:12:02:INFO:aggregate_train: Received 2 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train_loss': 0.23535812867700817, 'noise_multiplier': 2.0274797867691037, 'epsilon_spent': 4.33995907066558}
+11/24/2026 00:12:02:INFO:	└──> Aggregated MetricRecord: {'train_loss': 0.23535812867700817, 'noise_multiplier': 2.0274797867691037, 'epsilon_spent': 4.33995907066558}
+[92mINFO [0m:      configure_evaluate: Sampled 2 nodes (out of 2)
+11/24/2026 00:12:02:INFO:configure_evaluate: Sampled 2 nodes (out of 2)
+[92mINFO [0m:      aggregate_evaluate: Received 2 results and 0 failures
+11/24/2026 00:12:33:INFO:aggregate_evaluate: Received 2 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'val_auprc': 0.022597463946109637, 'val_auroc': 0.6741616516340269}
+11/24/2026 00:12:33:INFO:	└──> Aggregated MetricRecord: {'val_auprc': 0.022597463946109637, 'val_auroc': 0.6741616516340269}
+[92mINFO [0m:      Global evaluation
+11/24/2026 00:12:33:INFO:Global evaluation
+[92mINFO [0m:      	└──> MetricRecord: {}
+11/24/2026 00:12:33:INFO:	└──> MetricRecord: {}
+[92mINFO [0m:      
+11/24/2026 00:12:33:INFO:
+[92mINFO [0m:      [ROUND 9/24]
+11/24/2026 00:12:33:INFO:[ROUND 9/24]
+[92mINFO [0m:      configure_train: Sampled 2 nodes (out of 2)
+11/24/2026 00:12:33:INFO:configure_train: Sampled 2 nodes (out of 2)
+[92mINFO [0m:      aggregate_train: Received 2 results and 0 failures
+11/24/2026 00:13:55:INFO:aggregate_train: Received 2 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train_loss': 0.22779152031875333, 'noise_multiplier': 2.0274797867691037, 'epsilon_spent': 4.624667078837085}
+11/24/2026 00:13:55:INFO:	└──> Aggregated MetricRecord: {'train_loss': 0.22779152031875333, 'noise_multiplier': 2.0274797867691037, 'epsilon_spent': 4.624667078837085}
+[92mINFO [0m:      configure_evaluate: Sampled 2 nodes (out of 2)
+11/24/2026 00:13:55:INFO:configure_evaluate: Sampled 2 nodes (out of 2)
+[92mINFO [0m:      aggregate_evaluate: Received 2 results and 0 failures
+11/24/2026 00:14:24:INFO:aggregate_evaluate: Received 2 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'val_auprc': 0.024915384698371394, 'val_auroc': 0.6720204675485943}
+11/24/2026 00:14:24:INFO:	└──> Aggregated MetricRecord: {'val_auprc': 0.024915384698371394, 'val_auroc': 0.6720204675485943}
+[92mINFO [0m:      Global evaluation
+11/24/2026 00:14:24:INFO:Global evaluation
+[92mINFO [0m:      	└──> MetricRecord: {}
+11/24/2026 00:14:24:INFO:	└──> MetricRecord: {}
+[92mINFO [0m:      
+11/24/2026 00:14:24:INFO:
+[92mINFO [0m:      [ROUND 10/24]
+11/24/2026 00:14:24:INFO:[ROUND 10/24]
+[92mINFO [0m:      configure_train: Sampled 2 nodes (out of 2)
+11/24/2026 00:14:24:INFO:configure_train: Sampled 2 nodes (out of 2)
+[92mINFO [0m:      aggregate_train: Received 2 results and 0 failures
+11/24/2026 00:15:48:INFO:aggregate_train: Received 2 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train_loss': 0.23301891207411313, 'noise_multiplier': 2.0274797867691037, 'epsilon_spent': 4.897353490465759}
+11/24/2026 00:15:48:INFO:	└──> Aggregated MetricRecord: {'train_loss': 0.23301891207411313, 'noise_multiplier': 2.0274797867691037, 'epsilon_spent': 4.897353490465759}
+[92mINFO [0m:      configure_evaluate: Sampled 2 nodes (out of 2)
+11/24/2026 00:15:48:INFO:configure_evaluate: Sampled 2 nodes (out of 2)
+[92mINFO [0m:      aggregate_evaluate: Received 2 results and 0 failures
+11/24/2026 00:16:20:INFO:aggregate_evaluate: Received 2 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'val_auprc': 0.024203088655498, 'val_auroc': 0.6733365515388312}
+11/24/2026 00:16:20:INFO:	└──> Aggregated MetricRecord: {'val_auprc': 0.024203088655498, 'val_auroc': 0.6733365515388312}
+[92mINFO [0m:      Global evaluation
+11/24/2026 00:16:20:INFO:Global evaluation
+[92mINFO [0m:      	└──> MetricRecord: {}
+11/24/2026 00:16:20:INFO:	└──> MetricRecord: {}
+[92mINFO [0m:      
+11/24/2026 00:16:20:INFO:
+[92mINFO [0m:      [ROUND 11/24]
+11/24/2026 00:16:20:INFO:[ROUND 11/24]
+[92mINFO [0m:      configure_train: Sampled 2 nodes (out of 2)
+11/24/2026 00:16:20:INFO:configure_train: Sampled 2 nodes (out of 2)
+[92mINFO [0m:      aggregate_train: Received 2 results and 0 failures
+11/24/2026 00:17:41:INFO:aggregate_train: Received 2 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train_loss': 0.23271812189455207, 'noise_multiplier': 2.0274797867691037, 'epsilon_spent': 5.159081608168731}
+11/24/2026 00:17:41:INFO:	└──> Aggregated MetricRecord: {'train_loss': 0.23271812189455207, 'noise_multiplier': 2.0274797867691037, 'epsilon_spent': 5.159081608168731}
+[92mINFO [0m:      configure_evaluate: Sampled 2 nodes (out of 2)
+11/24/2026 00:17:41:INFO:configure_evaluate: Sampled 2 nodes (out of 2)
+[92mINFO [0m:      aggregate_evaluate: Received 2 results and 0 failures
+11/24/2026 00:18:11:INFO:aggregate_evaluate: Received 2 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'val_auprc': 0.024296414463548598, 'val_auroc': 0.6820668782592616}
+11/24/2026 00:18:11:INFO:	└──> Aggregated MetricRecord: {'val_auprc': 0.024296414463548598, 'val_auroc': 0.6820668782592616}
+[92mINFO [0m:      Global evaluation
+11/24/2026 00:18:11:INFO:Global evaluation
+[92mINFO [0m:      	└──> MetricRecord: {}
+11/24/2026 00:18:11:INFO:	└──> MetricRecord: {}
+[92mINFO [0m:      
+11/24/2026 00:18:11:INFO:
+[92mINFO [0m:      [ROUND 12/24]
+11/24/2026 00:18:11:INFO:[ROUND 12/24]
+[92mINFO [0m:      configure_train: Sampled 2 nodes (out of 2)
+11/24/2026 00:18:11:INFO:configure_train: Sampled 2 nodes (out of 2)
+[92mINFO [0m:      aggregate_train: Received 2 results and 0 failures
+11/24/2026 00:19:34:INFO:aggregate_train: Received 2 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train_loss': 0.23391524703711875, 'noise_multiplier': 2.0274797867691037, 'epsilon_spent': 5.41201464341248}
+11/24/2026 00:19:34:INFO:	└──> Aggregated MetricRecord: {'train_loss': 0.23391524703711875, 'noise_multiplier': 2.0274797867691037, 'epsilon_spent': 5.41201464341248}
+[92mINFO [0m:      configure_evaluate: Sampled 2 nodes (out of 2)
+11/24/2026 00:19:34:INFO:configure_evaluate: Sampled 2 nodes (out of 2)
+[92mINFO [0m:      aggregate_evaluate: Received 2 results and 0 failures
+11/24/2026 00:20:05:INFO:aggregate_evaluate: Received 2 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'val_auprc': 0.026510453125120126, 'val_auroc': 0.688683106587214}
+11/24/2026 00:20:05:INFO:	└──> Aggregated MetricRecord: {'val_auprc': 0.026510453125120126, 'val_auroc': 0.688683106587214}
+[92mINFO [0m:      Global evaluation
+11/24/2026 00:20:05:INFO:Global evaluation
+[92mINFO [0m:      	└──> MetricRecord: {}
+11/24/2026 00:20:05:INFO:	└──> MetricRecord: {}
+[92mINFO [0m:      
+11/24/2026 00:20:05:INFO:
+[92mINFO [0m:      [ROUND 13/24]
+11/24/2026 00:20:05:INFO:[ROUND 13/24]
+[92mINFO [0m:      configure_train: Sampled 2 nodes (out of 2)
+11/24/2026 00:20:05:INFO:configure_train: Sampled 2 nodes (out of 2)
+[92mINFO [0m:      aggregate_train: Received 2 results and 0 failures
+11/24/2026 00:21:26:INFO:aggregate_train: Received 2 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train_loss': 0.22798995402524186, 'noise_multiplier': 2.0274797867691037, 'epsilon_spent': 5.6564437036792805}
+11/24/2026 00:21:26:INFO:	└──> Aggregated MetricRecord: {'train_loss': 0.22798995402524186, 'noise_multiplier': 2.0274797867691037, 'epsilon_spent': 5.6564437036792805}
+[92mINFO [0m:      configure_evaluate: Sampled 2 nodes (out of 2)
+11/24/2026 00:21:26:INFO:configure_evaluate: Sampled 2 nodes (out of 2)
+[92mINFO [0m:      aggregate_evaluate: Received 2 results and 0 failures
+11/24/2026 00:21:56:INFO:aggregate_evaluate: Received 2 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'val_auprc': 0.027112543705549528, 'val_auroc': 0.6976389085978053}
+11/24/2026 00:21:56:INFO:	└──> Aggregated MetricRecord: {'val_auprc': 0.027112543705549528, 'val_auroc': 0.6976389085978053}
+[92mINFO [0m:      Global evaluation
+11/24/2026 00:21:56:INFO:Global evaluation
+[92mINFO [0m:      	└──> MetricRecord: {}
+11/24/2026 00:21:56:INFO:	└──> MetricRecord: {}
+[92mINFO [0m:      
+11/24/2026 00:21:56:INFO:
+[92mINFO [0m:      [ROUND 14/24]
+11/24/2026 00:21:56:INFO:[ROUND 14/24]
+[92mINFO [0m:      configure_train: Sampled 2 nodes (out of 2)
+11/24/2026 00:21:56:INFO:configure_train: Sampled 2 nodes (out of 2)
+[92mINFO [0m:      aggregate_train: Received 2 results and 0 failures
+11/24/2026 00:23:17:INFO:aggregate_train: Received 2 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train_loss': 0.23160317275493336, 'noise_multiplier': 2.0274797867691037, 'epsilon_spent': 5.893967427973848}
+11/24/2026 00:23:17:INFO:	└──> Aggregated MetricRecord: {'train_loss': 0.23160317275493336, 'noise_multiplier': 2.0274797867691037, 'epsilon_spent': 5.893967427973848}
+[92mINFO [0m:      configure_evaluate: Sampled 2 nodes (out of 2)
+11/24/2026 00:23:17:INFO:configure_evaluate: Sampled 2 nodes (out of 2)
+[92mINFO [0m:      aggregate_evaluate: Received 2 results and 0 failures
+11/24/2026 00:23:47:INFO:aggregate_evaluate: Received 2 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'val_auprc': 0.027735154400259927, 'val_auroc': 0.7057866922963357}
+11/24/2026 00:23:47:INFO:	└──> Aggregated MetricRecord: {'val_auprc': 0.027735154400259927, 'val_auroc': 0.7057866922963357}
+[92mINFO [0m:      Global evaluation
+11/24/2026 00:23:47:INFO:Global evaluation
+[92mINFO [0m:      	└──> MetricRecord: {}
+11/24/2026 00:23:47:INFO:	└──> MetricRecord: {}
+[92mINFO [0m:      
+11/24/2026 00:23:47:INFO:
+[92mINFO [0m:      [ROUND 15/24]
+11/24/2026 00:23:47:INFO:[ROUND 15/24]
+[92mINFO [0m:      configure_train: Sampled 2 nodes (out of 2)
+11/24/2026 00:23:47:INFO:configure_train: Sampled 2 nodes (out of 2)
+[92mINFO [0m:      aggregate_train: Received 2 results and 0 failures
+11/24/2026 00:25:10:INFO:aggregate_train: Received 2 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train_loss': 0.2275440735474158, 'noise_multiplier': 2.0274797867691037, 'epsilon_spent': 6.125085039445465}
+11/24/2026 00:25:10:INFO:	└──> Aggregated MetricRecord: {'train_loss': 0.2275440735474158, 'noise_multiplier': 2.0274797867691037, 'epsilon_spent': 6.125085039445465}
+[92mINFO [0m:      configure_evaluate: Sampled 2 nodes (out of 2)
+11/24/2026 00:25:10:INFO:configure_evaluate: Sampled 2 nodes (out of 2)
+[92mINFO [0m:      aggregate_evaluate: Received 2 results and 0 failures
+11/24/2026 00:25:40:INFO:aggregate_evaluate: Received 2 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'val_auprc': 0.027463353028175423, 'val_auroc': 0.7147884655560443}
+11/24/2026 00:25:40:INFO:	└──> Aggregated MetricRecord: {'val_auprc': 0.027463353028175423, 'val_auroc': 0.7147884655560443}
+[92mINFO [0m:      Global evaluation
+11/24/2026 00:25:40:INFO:Global evaluation
+[92mINFO [0m:      	└──> MetricRecord: {}
+11/24/2026 00:25:40:INFO:	└──> MetricRecord: {}
+[92mINFO [0m:      
+11/24/2026 00:25:40:INFO:
+[92mINFO [0m:      [ROUND 16/24]
+11/24/2026 00:25:40:INFO:[ROUND 16/24]
+[92mINFO [0m:      configure_train: Sampled 2 nodes (out of 2)
+11/24/2026 00:25:40:INFO:configure_train: Sampled 2 nodes (out of 2)
+[92mINFO [0m:      aggregate_train: Received 2 results and 0 failures
+11/24/2026 00:27:05:INFO:aggregate_train: Received 2 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train_loss': 0.22690071163058023, 'noise_multiplier': 2.0274797867691037, 'epsilon_spent': 6.350343734050844}
+11/24/2026 00:27:05:INFO:	└──> Aggregated MetricRecord: {'train_loss': 0.22690071163058023, 'noise_multiplier': 2.0274797867691037, 'epsilon_spent': 6.350343734050844}
+[92mINFO [0m:      configure_evaluate: Sampled 2 nodes (out of 2)
+11/24/2026 00:27:05:INFO:configure_evaluate: Sampled 2 nodes (out of 2)
+[92mINFO [0m:      aggregate_evaluate: Received 2 results and 0 failures
+11/24/2026 00:27:37:INFO:aggregate_evaluate: Received 2 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'val_auprc': 0.028933611667420228, 'val_auroc': 0.7165199333187806}
+11/24/2026 00:27:37:INFO:	└──> Aggregated MetricRecord: {'val_auprc': 0.028933611667420228, 'val_auroc': 0.7165199333187806}
+[92mINFO [0m:      Global evaluation
+11/24/2026 00:27:37:INFO:Global evaluation
+[92mINFO [0m:      	└──> MetricRecord: {}
+11/24/2026 00:27:37:INFO:	└──> MetricRecord: {}
+[92mINFO [0m:      
+11/24/2026 00:27:37:INFO:
+[92mINFO [0m:      [ROUND 17/24]
+11/24/2026 00:27:37:INFO:[ROUND 17/24]
+[92mINFO [0m:      configure_train: Sampled 2 nodes (out of 2)
+11/24/2026 00:27:37:INFO:configure_train: Sampled 2 nodes (out of 2)
+[92mINFO [0m:      aggregate_train: Received 2 results and 0 failures
+11/24/2026 00:28:59:INFO:aggregate_train: Received 2 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train_loss': 0.236048399644946, 'noise_multiplier': 2.0274797867691037, 'epsilon_spent': 6.5703465305333175}
+11/24/2026 00:28:59:INFO:	└──> Aggregated MetricRecord: {'train_loss': 0.236048399644946, 'noise_multiplier': 2.0274797867691037, 'epsilon_spent': 6.5703465305333175}
+[92mINFO [0m:      configure_evaluate: Sampled 2 nodes (out of 2)
+11/24/2026 00:28:59:INFO:configure_evaluate: Sampled 2 nodes (out of 2)
+[92mINFO [0m:      aggregate_evaluate: Received 2 results and 0 failures
+11/24/2026 00:29:31:INFO:aggregate_evaluate: Received 2 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'val_auprc': 0.02852673624037827, 'val_auroc': 0.7197139720006576}
+11/24/2026 00:29:31:INFO:	└──> Aggregated MetricRecord: {'val_auprc': 0.02852673624037827, 'val_auroc': 0.7197139720006576}
+[92mINFO [0m:      Global evaluation
+11/24/2026 00:29:31:INFO:Global evaluation
+[92mINFO [0m:      	└──> MetricRecord: {}
+11/24/2026 00:29:31:INFO:	└──> MetricRecord: {}
+[92mINFO [0m:      
+11/24/2026 00:29:31:INFO:
+[92mINFO [0m:      [ROUND 18/24]
+11/24/2026 00:29:31:INFO:[ROUND 18/24]
+[92mINFO [0m:      configure_train: Sampled 2 nodes (out of 2)
+11/24/2026 00:29:31:INFO:configure_train: Sampled 2 nodes (out of 2)
+[92mINFO [0m:      aggregate_train: Received 2 results and 0 failures
+11/24/2026 00:30:53:INFO:aggregate_train: Received 2 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train_loss': 0.2297246714800772, 'noise_multiplier': 2.0274797867691037, 'epsilon_spent': 6.78576164441774}
+11/24/2026 00:30:53:INFO:	└──> Aggregated MetricRecord: {'train_loss': 0.2297246714800772, 'noise_multiplier': 2.0274797867691037, 'epsilon_spent': 6.78576164441774}
+[92mINFO [0m:      configure_evaluate: Sampled 2 nodes (out of 2)
+11/24/2026 00:30:53:INFO:configure_evaluate: Sampled 2 nodes (out of 2)
+[92mINFO [0m:      aggregate_evaluate: Received 2 results and 0 failures
+11/24/2026 00:31:23:INFO:aggregate_evaluate: Received 2 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'val_auprc': 0.028654032883188345, 'val_auroc': 0.7218436548185752}
+11/24/2026 00:31:23:INFO:	└──> Aggregated MetricRecord: {'val_auprc': 0.028654032883188345, 'val_auroc': 0.7218436548185752}
+[92mINFO [0m:      Global evaluation
+11/24/2026 00:31:23:INFO:Global evaluation
+[92mINFO [0m:      	└──> MetricRecord: {}
+11/24/2026 00:31:23:INFO:	└──> MetricRecord: {}
+[92mINFO [0m:      
+11/24/2026 00:31:23:INFO:
+[92mINFO [0m:      [ROUND 19/24]
+11/24/2026 00:31:23:INFO:[ROUND 19/24]
+[92mINFO [0m:      configure_train: Sampled 2 nodes (out of 2)
+11/24/2026 00:31:23:INFO:configure_train: Sampled 2 nodes (out of 2)
+[92mINFO [0m:      aggregate_train: Received 2 results and 0 failures
+11/24/2026 00:32:46:INFO:aggregate_train: Received 2 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train_loss': 0.22577338348585066, 'noise_multiplier': 2.0274797867691037, 'epsilon_spent': 6.997242570570329}
+11/24/2026 00:32:46:INFO:	└──> Aggregated MetricRecord: {'train_loss': 0.22577338348585066, 'noise_multiplier': 2.0274797867691037, 'epsilon_spent': 6.997242570570329}
+[92mINFO [0m:      configure_evaluate: Sampled 2 nodes (out of 2)
+11/24/2026 00:32:46:INFO:configure_evaluate: Sampled 2 nodes (out of 2)
+[92mINFO [0m:      aggregate_evaluate: Received 2 results and 0 failures
+11/24/2026 00:33:18:INFO:aggregate_evaluate: Received 2 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'val_auprc': 0.02741099787840376, 'val_auroc': 0.7212996423048061}
+11/24/2026 00:33:18:INFO:	└──> Aggregated MetricRecord: {'val_auprc': 0.02741099787840376, 'val_auroc': 0.7212996423048061}
+[92mINFO [0m:      Global evaluation
+11/24/2026 00:33:18:INFO:Global evaluation
+[92mINFO [0m:      	└──> MetricRecord: {}
+11/24/2026 00:33:18:INFO:	└──> MetricRecord: {}
+[92mINFO [0m:      
+11/24/2026 00:33:18:INFO:
+[92mINFO [0m:      [ROUND 20/24]
+11/24/2026 00:33:18:INFO:[ROUND 20/24]
+[92mINFO [0m:      configure_train: Sampled 2 nodes (out of 2)
+11/24/2026 00:33:18:INFO:configure_train: Sampled 2 nodes (out of 2)
+[92mINFO [0m:      aggregate_train: Received 2 results and 0 failures
+11/24/2026 00:34:38:INFO:aggregate_train: Received 2 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train_loss': 0.22283008116864247, 'noise_multiplier': 2.0274797867691037, 'epsilon_spent': 7.20309543485522}
+11/24/2026 00:34:38:INFO:	└──> Aggregated MetricRecord: {'train_loss': 0.22283008116864247, 'noise_multiplier': 2.0274797867691037, 'epsilon_spent': 7.20309543485522}
+[92mINFO [0m:      configure_evaluate: Sampled 2 nodes (out of 2)
+11/24/2026 00:34:38:INFO:configure_evaluate: Sampled 2 nodes (out of 2)
+[92mINFO [0m:      aggregate_evaluate: Received 2 results and 0 failures
+11/24/2026 00:35:09:INFO:aggregate_evaluate: Received 2 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'val_auprc': 0.0294583484445332, 'val_auroc': 0.7247618447979254}
+11/24/2026 00:35:09:INFO:	└──> Aggregated MetricRecord: {'val_auprc': 0.0294583484445332, 'val_auroc': 0.7247618447979254}
+[92mINFO [0m:      Global evaluation
+11/24/2026 00:35:09:INFO:Global evaluation
+[92mINFO [0m:      	└──> MetricRecord: {}
+11/24/2026 00:35:09:INFO:	└──> MetricRecord: {}
+[92mINFO [0m:      
+11/24/2026 00:35:09:INFO:
+[92mINFO [0m:      [ROUND 21/24]
+11/24/2026 00:35:09:INFO:[ROUND 21/24]
+[92mINFO [0m:      configure_train: Sampled 2 nodes (out of 2)
+11/24/2026 00:35:09:INFO:configure_train: Sampled 2 nodes (out of 2)
+[92mINFO [0m:      aggregate_train: Received 2 results and 0 failures
+11/24/2026 00:36:33:INFO:aggregate_train: Received 2 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train_loss': 0.22296179471390135, 'noise_multiplier': 2.0274797867691037, 'epsilon_spent': 7.405972115379161}
+11/24/2026 00:36:33:INFO:	└──> Aggregated MetricRecord: {'train_loss': 0.22296179471390135, 'noise_multiplier': 2.0274797867691037, 'epsilon_spent': 7.405972115379161}
+[92mINFO [0m:      configure_evaluate: Sampled 2 nodes (out of 2)
+11/24/2026 00:36:33:INFO:configure_evaluate: Sampled 2 nodes (out of 2)
+[92mINFO [0m:      aggregate_evaluate: Received 2 results and 0 failures
+11/24/2026 00:37:02:INFO:aggregate_evaluate: Received 2 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'val_auprc': 0.02964334109412532, 'val_auroc': 0.725174193842039}
+11/24/2026 00:37:02:INFO:	└──> Aggregated MetricRecord: {'val_auprc': 0.02964334109412532, 'val_auroc': 0.725174193842039}
+[92mINFO [0m:      Global evaluation
+11/24/2026 00:37:02:INFO:Global evaluation
+[92mINFO [0m:      	└──> MetricRecord: {}
+11/24/2026 00:37:02:INFO:	└──> MetricRecord: {}
+[92mINFO [0m:      
+11/24/2026 00:37:02:INFO:
+[92mINFO [0m:      [ROUND 22/24]
+11/24/2026 00:37:02:INFO:[ROUND 22/24]
+[92mINFO [0m:      configure_train: Sampled 2 nodes (out of 2)
+11/24/2026 00:37:02:INFO:configure_train: Sampled 2 nodes (out of 2)
+[92mINFO [0m:      aggregate_train: Received 2 results and 0 failures
+11/24/2026 00:38:25:INFO:aggregate_train: Received 2 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train_loss': 0.22526494559659427, 'noise_multiplier': 2.0274797867691037, 'epsilon_spent': 7.6060466817105254}
+11/24/2026 00:38:25:INFO:	└──> Aggregated MetricRecord: {'train_loss': 0.22526494559659427, 'noise_multiplier': 2.0274797867691037, 'epsilon_spent': 7.6060466817105254}
+[92mINFO [0m:      configure_evaluate: Sampled 2 nodes (out of 2)
+11/24/2026 00:38:25:INFO:configure_evaluate: Sampled 2 nodes (out of 2)
+[92mINFO [0m:      aggregate_evaluate: Received 2 results and 0 failures
+11/24/2026 00:38:55:INFO:aggregate_evaluate: Received 2 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'val_auprc': 0.025634307464756784, 'val_auroc': 0.7236100056114422}
+11/24/2026 00:38:55:INFO:	└──> Aggregated MetricRecord: {'val_auprc': 0.025634307464756784, 'val_auroc': 0.7236100056114422}
+[92mINFO [0m:      Global evaluation
+11/24/2026 00:38:55:INFO:Global evaluation
+[92mINFO [0m:      	└──> MetricRecord: {}
+11/24/2026 00:38:55:INFO:	└──> MetricRecord: {}
+[92mINFO [0m:      
+11/24/2026 00:38:55:INFO:
+[92mINFO [0m:      [ROUND 23/24]
+11/24/2026 00:38:55:INFO:[ROUND 23/24]
+[92mINFO [0m:      configure_train: Sampled 2 nodes (out of 2)
+11/24/2026 00:38:55:INFO:configure_train: Sampled 2 nodes (out of 2)
+[92mINFO [0m:      aggregate_train: Received 2 results and 0 failures
+11/24/2026 00:40:19:INFO:aggregate_train: Received 2 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train_loss': 0.22036300519687485, 'noise_multiplier': 2.0274797867691037, 'epsilon_spent': 7.801232731070027}
+11/24/2026 00:40:19:INFO:	└──> Aggregated MetricRecord: {'train_loss': 0.22036300519687485, 'noise_multiplier': 2.0274797867691037, 'epsilon_spent': 7.801232731070027}
+[92mINFO [0m:      configure_evaluate: Sampled 2 nodes (out of 2)
+11/24/2026 00:40:19:INFO:configure_evaluate: Sampled 2 nodes (out of 2)
+[92mINFO [0m:      aggregate_evaluate: Received 2 results and 0 failures
+11/24/2026 00:40:51:INFO:aggregate_evaluate: Received 2 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'val_auprc': 0.026226481749609634, 'val_auroc': 0.7281398285009533}
+11/24/2026 00:40:51:INFO:	└──> Aggregated MetricRecord: {'val_auprc': 0.026226481749609634, 'val_auroc': 0.7281398285009533}
+[92mINFO [0m:      Global evaluation
+11/24/2026 00:40:51:INFO:Global evaluation
+[92mINFO [0m:      	└──> MetricRecord: {}
+11/24/2026 00:40:51:INFO:	└──> MetricRecord: {}
+[92mINFO [0m:      
+11/24/2026 00:40:51:INFO:
+[92mINFO [0m:      [ROUND 24/24]
+11/24/2026 00:40:51:INFO:[ROUND 24/24]
+[92mINFO [0m:      configure_train: Sampled 2 nodes (out of 2)
+11/24/2026 00:40:51:INFO:configure_train: Sampled 2 nodes (out of 2)
+[92mINFO [0m:      aggregate_train: Received 2 results and 0 failures
+11/24/2026 00:42:13:INFO:aggregate_train: Received 2 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'train_loss': 0.22003771203154848, 'noise_multiplier': 2.0274797867691037, 'epsilon_spent': 7.995482642005248}
+11/24/2026 00:42:13:INFO:	└──> Aggregated MetricRecord: {'train_loss': 0.22003771203154848, 'noise_multiplier': 2.0274797867691037, 'epsilon_spent': 7.995482642005248}
+[92mINFO [0m:      configure_evaluate: Sampled 2 nodes (out of 2)
+11/24/2026 00:42:13:INFO:configure_evaluate: Sampled 2 nodes (out of 2)
+[92mINFO [0m:      aggregate_evaluate: Received 2 results and 0 failures
+11/24/2026 00:42:44:INFO:aggregate_evaluate: Received 2 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'val_auprc': 0.026533691425356443, 'val_auroc': 0.7332212474134395}
+11/24/2026 00:42:44:INFO:	└──> Aggregated MetricRecord: {'val_auprc': 0.026533691425356443, 'val_auroc': 0.7332212474134395}
+[92mINFO [0m:      Global evaluation
+11/24/2026 00:42:44:INFO:Global evaluation
+[92mINFO [0m:      	└──> MetricRecord: {}
+11/24/2026 00:42:44:INFO:	└──> MetricRecord: {}
+[92mINFO [0m:      
+11/24/2026 00:42:44:INFO:
+[92mINFO [0m:      Strategy execution finished in 2712.67s
+11/24/2026 00:42:44:INFO:Strategy execution finished in 2712.67s
+[92mINFO [0m:      
+11/24/2026 00:42:44:INFO:
+[92mINFO [0m:      Final results:
+11/24/2026 00:42:44:INFO:Final results:
+[92mINFO [0m:      
+11/24/2026 00:42:44:INFO:
+[92mINFO [0m:      	Global Arrays:
+11/24/2026 00:42:44:INFO:	Global Arrays:
+[92mINFO [0m:      		ArrayRecord (0.600 MB)
+11/24/2026 00:42:44:INFO:		ArrayRecord (0.600 MB)
+[92mINFO [0m:      	
+11/24/2026 00:42:44:INFO:	
+[92mINFO [0m:      	Aggregated ClientApp-side Train Metrics:
+11/24/2026 00:42:44:INFO:	Aggregated ClientApp-side Train Metrics:
+[92mINFO [0m:      	{ 1: { 'epsilon_spent': '1.5309e+00',
+11/24/2026 00:42:44:INFO:	{ 1: { 'epsilon_spent': '1.5309e+00',
+[92mINFO [0m:      	       'noise_multiplier': '2.0275e+00',
+11/24/2026 00:42:44:INFO:	       'noise_multiplier': '2.0275e+00',
+[92mINFO [0m:      	       'train_loss': '3.5223e-01'},
+11/24/2026 00:42:44:INFO:	       'train_loss': '3.5223e-01'},
+[92mINFO [0m:      	  2: { 'epsilon_spent': '2.1269e+00',
+11/24/2026 00:42:44:INFO:	  2: { 'epsilon_spent': '2.1269e+00',
+[92mINFO [0m:      	       'noise_multiplier': '2.0275e+00',
+11/24/2026 00:42:44:INFO:	       'noise_multiplier': '2.0275e+00',
+[92mINFO [0m:      	       'train_loss': '2.5730e-01'},
+11/24/2026 00:42:44:INFO:	       'train_loss': '2.5730e-01'},
+[92mINFO [0m:      	  3: { 'epsilon_spent': '2.6019e+00',
+11/24/2026 00:42:44:INFO:	  3: { 'epsilon_spent': '2.6019e+00',
+[92mINFO [0m:      	       'noise_multiplier': '2.0275e+00',
+11/24/2026 00:42:44:INFO:	       'noise_multiplier': '2.0275e+00',
+[92mINFO [0m:      	       'train_loss': '2.4409e-01'},
+11/24/2026 00:42:44:INFO:	       'train_loss': '2.4409e-01'},
+[92mINFO [0m:      	  4: { 'epsilon_spent': '3.0129e+00',
+11/24/2026 00:42:44:INFO:	  4: { 'epsilon_spent': '3.0129e+00',
+[92mINFO [0m:      	       'noise_multiplier': '2.0275e+00',
+11/24/2026 00:42:44:INFO:	       'noise_multiplier': '2.0275e+00',
+[92mINFO [0m:      	       'train_loss': '2.3223e-01'},
+11/24/2026 00:42:44:INFO:	       'train_loss': '2.3223e-01'},
+[92mINFO [0m:      	  5: { 'epsilon_spent': '3.3825e+00',
+11/24/2026 00:42:44:INFO:	  5: { 'epsilon_spent': '3.3825e+00',
+[92mINFO [0m:      	       'noise_multiplier': '2.0275e+00',
+11/24/2026 00:42:44:INFO:	       'noise_multiplier': '2.0275e+00',
+[92mINFO [0m:      	       'train_loss': '2.3774e-01'},
+11/24/2026 00:42:44:INFO:	       'train_loss': '2.3774e-01'},
+[92mINFO [0m:      	  6: { 'epsilon_spent': '3.7226e+00',
+11/24/2026 00:42:44:INFO:	  6: { 'epsilon_spent': '3.7226e+00',
+[92mINFO [0m:      	       'noise_multiplier': '2.0275e+00',
+11/24/2026 00:42:44:INFO:	       'noise_multiplier': '2.0275e+00',
+[92mINFO [0m:      	       'train_loss': '2.3088e-01'},
+11/24/2026 00:42:44:INFO:	       'train_loss': '2.3088e-01'},
+[92mINFO [0m:      	  7: { 'epsilon_spent': '4.0401e+00',
+11/24/2026 00:42:44:INFO:	  7: { 'epsilon_spent': '4.0401e+00',
+[92mINFO [0m:      	       'noise_multiplier': '2.0275e+00',
+11/24/2026 00:42:44:INFO:	       'noise_multiplier': '2.0275e+00',
+[92mINFO [0m:      	       'train_loss': '2.3274e-01'},
+11/24/2026 00:42:44:INFO:	       'train_loss': '2.3274e-01'},
+[92mINFO [0m:      	  8: { 'epsilon_spent': '4.3400e+00',
+11/24/2026 00:42:44:INFO:	  8: { 'epsilon_spent': '4.3400e+00',
+[92mINFO [0m:      	       'noise_multiplier': '2.0275e+00',
+11/24/2026 00:42:44:INFO:	       'noise_multiplier': '2.0275e+00',
+[92mINFO [0m:      	       'train_loss': '2.3536e-01'},
+11/24/2026 00:42:44:INFO:	       'train_loss': '2.3536e-01'},
+[92mINFO [0m:      	  9: { 'epsilon_spent': '4.6247e+00',
+11/24/2026 00:42:44:INFO:	  9: { 'epsilon_spent': '4.6247e+00',
+[92mINFO [0m:      	       'noise_multiplier': '2.0275e+00',
+11/24/2026 00:42:44:INFO:	       'noise_multiplier': '2.0275e+00',
+[92mINFO [0m:      	       'train_loss': '2.2779e-01'},
+11/24/2026 00:42:44:INFO:	       'train_loss': '2.2779e-01'},
+[92mINFO [0m:      	  10: { 'epsilon_spent': '4.8974e+00',
+11/24/2026 00:42:44:INFO:	  10: { 'epsilon_spent': '4.8974e+00',
+[92mINFO [0m:      	        'noise_multiplier': '2.0275e+00',
+11/24/2026 00:42:44:INFO:	        'noise_multiplier': '2.0275e+00',
+[92mINFO [0m:      	        'train_loss': '2.3302e-01'},
+11/24/2026 00:42:44:INFO:	        'train_loss': '2.3302e-01'},
+[92mINFO [0m:      	  11: { 'epsilon_spent': '5.1591e+00',
+11/24/2026 00:42:44:INFO:	  11: { 'epsilon_spent': '5.1591e+00',
+[92mINFO [0m:      	        'noise_multiplier': '2.0275e+00',
+11/24/2026 00:42:44:INFO:	        'noise_multiplier': '2.0275e+00',
+[92mINFO [0m:      	        'train_loss': '2.3272e-01'},
+11/24/2026 00:42:44:INFO:	        'train_loss': '2.3272e-01'},
+[92mINFO [0m:      	  12: { 'epsilon_spent': '5.4120e+00',
+11/24/2026 00:42:44:INFO:	  12: { 'epsilon_spent': '5.4120e+00',
+[92mINFO [0m:      	        'noise_multiplier': '2.0275e+00',
+11/24/2026 00:42:44:INFO:	        'noise_multiplier': '2.0275e+00',
+[92mINFO [0m:      	        'train_loss': '2.3392e-01'},
+11/24/2026 00:42:44:INFO:	        'train_loss': '2.3392e-01'},
+[92mINFO [0m:      	  13: { 'epsilon_spent': '5.6564e+00',
+11/24/2026 00:42:44:INFO:	  13: { 'epsilon_spent': '5.6564e+00',
+[92mINFO [0m:      	        'noise_multiplier': '2.0275e+00',
+11/24/2026 00:42:44:INFO:	        'noise_multiplier': '2.0275e+00',
+[92mINFO [0m:      	        'train_loss': '2.2799e-01'},
+11/24/2026 00:42:44:INFO:	        'train_loss': '2.2799e-01'},
+[92mINFO [0m:      	  14: { 'epsilon_spent': '5.8940e+00',
+11/24/2026 00:42:44:INFO:	  14: { 'epsilon_spent': '5.8940e+00',
+[92mINFO [0m:      	        'noise_multiplier': '2.0275e+00',
+11/24/2026 00:42:44:INFO:	        'noise_multiplier': '2.0275e+00',
+[92mINFO [0m:      	        'train_loss': '2.3160e-01'},
+11/24/2026 00:42:44:INFO:	        'train_loss': '2.3160e-01'},
+[92mINFO [0m:      	  15: { 'epsilon_spent': '6.1251e+00',
+11/24/2026 00:42:44:INFO:	  15: { 'epsilon_spent': '6.1251e+00',
+[92mINFO [0m:      	        'noise_multiplier': '2.0275e+00',
+11/24/2026 00:42:44:INFO:	        'noise_multiplier': '2.0275e+00',
+[92mINFO [0m:      	        'train_loss': '2.2754e-01'},
+11/24/2026 00:42:44:INFO:	        'train_loss': '2.2754e-01'},
+[92mINFO [0m:      	  16: { 'epsilon_spent': '6.3503e+00',
+11/24/2026 00:42:44:INFO:	  16: { 'epsilon_spent': '6.3503e+00',
+[92mINFO [0m:      	        'noise_multiplier': '2.0275e+00',
+11/24/2026 00:42:44:INFO:	        'noise_multiplier': '2.0275e+00',
+[92mINFO [0m:      	        'train_loss': '2.2690e-01'},
+11/24/2026 00:42:44:INFO:	        'train_loss': '2.2690e-01'},
+[92mINFO [0m:      	  17: { 'epsilon_spent': '6.5703e+00',
+11/24/2026 00:42:44:INFO:	  17: { 'epsilon_spent': '6.5703e+00',
+[92mINFO [0m:      	        'noise_multiplier': '2.0275e+00',
+11/24/2026 00:42:44:INFO:	        'noise_multiplier': '2.0275e+00',
+[92mINFO [0m:      	        'train_loss': '2.3605e-01'},
+11/24/2026 00:42:44:INFO:	        'train_loss': '2.3605e-01'},
+[92mINFO [0m:      	  18: { 'epsilon_spent': '6.7858e+00',
+11/24/2026 00:42:44:INFO:	  18: { 'epsilon_spent': '6.7858e+00',
+[92mINFO [0m:      	        'noise_multiplier': '2.0275e+00',
+11/24/2026 00:42:44:INFO:	        'noise_multiplier': '2.0275e+00',
+[92mINFO [0m:      	        'train_loss': '2.2972e-01'},
+11/24/2026 00:42:44:INFO:	        'train_loss': '2.2972e-01'},
+[92mINFO [0m:      	  19: { 'epsilon_spent': '6.9972e+00',
+11/24/2026 00:42:44:INFO:	  19: { 'epsilon_spent': '6.9972e+00',
+[92mINFO [0m:      	        'noise_multiplier': '2.0275e+00',
+11/24/2026 00:42:44:INFO:	        'noise_multiplier': '2.0275e+00',
+[92mINFO [0m:      	        'train_loss': '2.2577e-01'},
+11/24/2026 00:42:44:INFO:	        'train_loss': '2.2577e-01'},
+[92mINFO [0m:      	  20: { 'epsilon_spent': '7.2031e+00',
+11/24/2026 00:42:44:INFO:	  20: { 'epsilon_spent': '7.2031e+00',
+[92mINFO [0m:      	        'noise_multiplier': '2.0275e+00',
+11/24/2026 00:42:44:INFO:	        'noise_multiplier': '2.0275e+00',
+[92mINFO [0m:      	        'train_loss': '2.2283e-01'},
+11/24/2026 00:42:44:INFO:	        'train_loss': '2.2283e-01'},
+[92mINFO [0m:      	  21: { 'epsilon_spent': '7.4060e+00',
+11/24/2026 00:42:44:INFO:	  21: { 'epsilon_spent': '7.4060e+00',
+[92mINFO [0m:      	        'noise_multiplier': '2.0275e+00',
+11/24/2026 00:42:44:INFO:	        'noise_multiplier': '2.0275e+00',
+[92mINFO [0m:      	        'train_loss': '2.2296e-01'},
+11/24/2026 00:42:44:INFO:	        'train_loss': '2.2296e-01'},
+[92mINFO [0m:      	  22: { 'epsilon_spent': '7.6060e+00',
+11/24/2026 00:42:44:INFO:	  22: { 'epsilon_spent': '7.6060e+00',
+[92mINFO [0m:      	        'noise_multiplier': '2.0275e+00',
+11/24/2026 00:42:44:INFO:	        'noise_multiplier': '2.0275e+00',
+[92mINFO [0m:      	        'train_loss': '2.2526e-01'},
+11/24/2026 00:42:44:INFO:	        'train_loss': '2.2526e-01'},
+[92mINFO [0m:      	  23: { 'epsilon_spent': '7.8012e+00',
+11/24/2026 00:42:44:INFO:	  23: { 'epsilon_spent': '7.8012e+00',
+[92mINFO [0m:      	        'noise_multiplier': '2.0275e+00',
+11/24/2026 00:42:44:INFO:	        'noise_multiplier': '2.0275e+00',
+[92mINFO [0m:      	        'train_loss': '2.2036e-01'},
+11/24/2026 00:42:44:INFO:	        'train_loss': '2.2036e-01'},
+[92mINFO [0m:      	  24: { 'epsilon_spent': '7.9955e+00',
+11/24/2026 00:42:44:INFO:	  24: { 'epsilon_spent': '7.9955e+00',
+[92mINFO [0m:      	        'noise_multiplier': '2.0275e+00',
+11/24/2026 00:42:44:INFO:	        'noise_multiplier': '2.0275e+00',
+[92mINFO [0m:      	        'train_loss': '2.2004e-01'}}
+11/24/2026 00:42:44:INFO:	        'train_loss': '2.2004e-01'}}
+[92mINFO [0m:      	
+11/24/2026 00:42:44:INFO:	
+[92mINFO [0m:      	Aggregated ClientApp-side Evaluate Metrics:
+11/24/2026 00:42:44:INFO:	Aggregated ClientApp-side Evaluate Metrics:
+[92mINFO [0m:      	{ 1: {'val_auprc': '1.5734e-02', 'val_auroc': '6.0100e-01'},
+11/24/2026 00:42:44:INFO:	{ 1: {'val_auprc': '1.5734e-02', 'val_auroc': '6.0100e-01'},
+[92mINFO [0m:      	  2: {'val_auprc': '1.6414e-02', 'val_auroc': '6.1130e-01'},
+11/24/2026 00:42:44:INFO:	  2: {'val_auprc': '1.6414e-02', 'val_auroc': '6.1130e-01'},
+[92mINFO [0m:      	  3: {'val_auprc': '1.7450e-02', 'val_auroc': '6.2178e-01'},
+11/24/2026 00:42:44:INFO:	  3: {'val_auprc': '1.7450e-02', 'val_auroc': '6.2178e-01'},
+[92mINFO [0m:      	  4: {'val_auprc': '1.8608e-02', 'val_auroc': '6.3280e-01'},
+11/24/2026 00:42:44:INFO:	  4: {'val_auprc': '1.8608e-02', 'val_auroc': '6.3280e-01'},
+[92mINFO [0m:      	  5: {'val_auprc': '1.9836e-02', 'val_auroc': '6.4506e-01'},
+11/24/2026 00:42:44:INFO:	  5: {'val_auprc': '1.9836e-02', 'val_auroc': '6.4506e-01'},
+[92mINFO [0m:      	  6: {'val_auprc': '2.0667e-02', 'val_auroc': '6.5759e-01'},
+11/24/2026 00:42:44:INFO:	  6: {'val_auprc': '2.0667e-02', 'val_auroc': '6.5759e-01'},
+[92mINFO [0m:      	  7: {'val_auprc': '2.1686e-02', 'val_auroc': '6.6967e-01'},
+11/24/2026 00:42:44:INFO:	  7: {'val_auprc': '2.1686e-02', 'val_auroc': '6.6967e-01'},
+[92mINFO [0m:      	  8: {'val_auprc': '2.2597e-02', 'val_auroc': '6.7416e-01'},
+11/24/2026 00:42:44:INFO:	  8: {'val_auprc': '2.2597e-02', 'val_auroc': '6.7416e-01'},
+[92mINFO [0m:      	  9: {'val_auprc': '2.4915e-02', 'val_auroc': '6.7202e-01'},
+11/24/2026 00:42:44:INFO:	  9: {'val_auprc': '2.4915e-02', 'val_auroc': '6.7202e-01'},
+[92mINFO [0m:      	  10: {'val_auprc': '2.4203e-02', 'val_auroc': '6.7334e-01'},
+11/24/2026 00:42:44:INFO:	  10: {'val_auprc': '2.4203e-02', 'val_auroc': '6.7334e-01'},
+[92mINFO [0m:      	  11: {'val_auprc': '2.4296e-02', 'val_auroc': '6.8207e-01'},
+11/24/2026 00:42:44:INFO:	  11: {'val_auprc': '2.4296e-02', 'val_auroc': '6.8207e-01'},
+[92mINFO [0m:      	  12: {'val_auprc': '2.6510e-02', 'val_auroc': '6.8868e-01'},
+11/24/2026 00:42:44:INFO:	  12: {'val_auprc': '2.6510e-02', 'val_auroc': '6.8868e-01'},
+[92mINFO [0m:      	  13: {'val_auprc': '2.7113e-02', 'val_auroc': '6.9764e-01'},
+11/24/2026 00:42:44:INFO:	  13: {'val_auprc': '2.7113e-02', 'val_auroc': '6.9764e-01'},
+[92mINFO [0m:      	  14: {'val_auprc': '2.7735e-02', 'val_auroc': '7.0579e-01'},
+11/24/2026 00:42:44:INFO:	  14: {'val_auprc': '2.7735e-02', 'val_auroc': '7.0579e-01'},
+[92mINFO [0m:      	  15: {'val_auprc': '2.7463e-02', 'val_auroc': '7.1479e-01'},
+11/24/2026 00:42:44:INFO:	  15: {'val_auprc': '2.7463e-02', 'val_auroc': '7.1479e-01'},
+[92mINFO [0m:      	  16: {'val_auprc': '2.8934e-02', 'val_auroc': '7.1652e-01'},
+11/24/2026 00:42:44:INFO:	  16: {'val_auprc': '2.8934e-02', 'val_auroc': '7.1652e-01'},
+[92mINFO [0m:      	  17: {'val_auprc': '2.8527e-02', 'val_auroc': '7.1971e-01'},
+11/24/2026 00:42:44:INFO:	  17: {'val_auprc': '2.8527e-02', 'val_auroc': '7.1971e-01'},
+[92mINFO [0m:      	  18: {'val_auprc': '2.8654e-02', 'val_auroc': '7.2184e-01'},
+11/24/2026 00:42:44:INFO:	  18: {'val_auprc': '2.8654e-02', 'val_auroc': '7.2184e-01'},
+[92mINFO [0m:      	  19: {'val_auprc': '2.7411e-02', 'val_auroc': '7.2130e-01'},
+11/24/2026 00:42:44:INFO:	  19: {'val_auprc': '2.7411e-02', 'val_auroc': '7.2130e-01'},
+[92mINFO [0m:      	  20: {'val_auprc': '2.9458e-02', 'val_auroc': '7.2476e-01'},
+11/24/2026 00:42:44:INFO:	  20: {'val_auprc': '2.9458e-02', 'val_auroc': '7.2476e-01'},
+[92mINFO [0m:      	  21: {'val_auprc': '2.9643e-02', 'val_auroc': '7.2517e-01'},
+11/24/2026 00:42:44:INFO:	  21: {'val_auprc': '2.9643e-02', 'val_auroc': '7.2517e-01'},
+[92mINFO [0m:      	  22: {'val_auprc': '2.5634e-02', 'val_auroc': '7.2361e-01'},
+11/24/2026 00:42:44:INFO:	  22: {'val_auprc': '2.5634e-02', 'val_auroc': '7.2361e-01'},
+[92mINFO [0m:      	  23: {'val_auprc': '2.6226e-02', 'val_auroc': '7.2814e-01'},
+11/24/2026 00:42:44:INFO:	  23: {'val_auprc': '2.6226e-02', 'val_auroc': '7.2814e-01'},
+[92mINFO [0m:      	  24: {'val_auprc': '2.6534e-02', 'val_auroc': '7.3322e-01'}}
+11/24/2026 00:42:44:INFO:	  24: {'val_auprc': '2.6534e-02', 'val_auroc': '7.3322e-01'}}
+[92mINFO [0m:      	
+11/24/2026 00:42:44:INFO:	
+[92mINFO [0m:      	ServerApp-side Evaluate Metrics:
+11/24/2026 00:42:44:INFO:	ServerApp-side Evaluate Metrics:
+[92mINFO [0m:      	{ 0: {},
+11/24/2026 00:42:44:INFO:	{ 0: {},
+[92mINFO [0m:      	  1: {},
+11/24/2026 00:42:44:INFO:	  1: {},
+[92mINFO [0m:      	  2: {},
+11/24/2026 00:42:44:INFO:	  2: {},
+[92mINFO [0m:      	  3: {},
+11/24/2026 00:42:44:INFO:	  3: {},
+[92mINFO [0m:      	  4: {},
+11/24/2026 00:42:44:INFO:	  4: {},
+[92mINFO [0m:      	  5: {},
+11/24/2026 00:42:44:INFO:	  5: {},
+[92mINFO [0m:      	  6: {},
+11/24/2026 00:42:44:INFO:	  6: {},
+[92mINFO [0m:      	  7: {},
+11/24/2026 00:42:44:INFO:	  7: {},
+[92mINFO [0m:      	  8: {},
+11/24/2026 00:42:44:INFO:	  8: {},
+[92mINFO [0m:      	  9: {},
+11/24/2026 00:42:44:INFO:	  9: {},
+[92mINFO [0m:      	  10: {},
+11/24/2026 00:42:44:INFO:	  10: {},
+[92mINFO [0m:      	  11: {},
+11/24/2026 00:42:44:INFO:	  11: {},
+[92mINFO [0m:      	  12: {},
+11/24/2026 00:42:44:INFO:	  12: {},
+[92mINFO [0m:      	  13: {},
+11/24/2026 00:42:44:INFO:	  13: {},
+[92mINFO [0m:      	  14: {},
+11/24/2026 00:42:44:INFO:	  14: {},
+[92mINFO [0m:      	  15: {},
+11/24/2026 00:42:44:INFO:	  15: {},
+[92mINFO [0m:      	  16: {},
+11/24/2026 00:42:44:INFO:	  16: {},
+[92mINFO [0m:      	  17: {},
+11/24/2026 00:42:44:INFO:	  17: {},
+[92mINFO [0m:      	  18: {},
+11/24/2026 00:42:44:INFO:	  18: {},
+[92mINFO [0m:      	  19: {},
+11/24/2026 00:42:44:INFO:	  19: {},
+[92mINFO [0m:      	  20: {},
+11/24/2026 00:42:44:INFO:	  20: {},
+[92mINFO [0m:      	  21: {},
+11/24/2026 00:42:44:INFO:	  21: {},
+[92mINFO [0m:      	  22: {},
+11/24/2026 00:42:44:INFO:	  22: {},
+[92mINFO [0m:      	  23: {},
+11/24/2026 00:42:44:INFO:	  23: {},
+[92mINFO [0m:      	  24: {}}
+11/24/2026 00:42:44:INFO:	  24: {}}
+[92mINFO [0m:      
+11/24/2026 00:42:44:INFO:
+best round 21: val AUPRC 0.0296 -> D:\trail3\project3\experiments\dpt_eps8_b1024_lr3e-3_r24_s1\model.pt
+11/24/2026 00:42:44:DEBUG:ServerApp finished running.
+[92mINFO [0m:      
+11/24/2026 00:42:44:INFO:
+federated training done in 46.8 min
+scored 618,377 cal/test hours in 0.3 min
+test_hospital eval_window  alert_rate  auroc  auprc  patient_sensitivity  median_lead_h  alarms_per_patient_day
+            A   first 72h        0.05 0.7154 0.0307               0.4160           16.0                  1.2020
+            A   full stay        0.05 0.7203 0.0352               0.2765           26.0                  1.0194
+            B   first 72h        0.05 0.6899 0.0146               0.3036           21.0                  1.1163
+            B   full stay        0.05 0.6912 0.0207               0.2763           30.0                  1.1372
+noise multiplier 2.0274797867691037 | epsilon spent after all rounds (mean over clients) 7.995482642005248
+best round 21 | total 47.1 min -> D:\trail3\project3\experiments\dpt_eps8_b1024_lr3e-3_r24_s1

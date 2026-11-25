@@ -1,0 +1,20 @@
+10:10 start loso_xgb_t seed 0
+10:26 end (exit 0)
+10:26 start loso_xgb_t seed 1
+10:35 end (exit 0)
+10:35 start loso_xgb_t seed 2
+10:44 end (exit 0)
+10:44 GPU PART DONE
+10:44 start ensemble s0
+10:45 end (exit 0)
+10:45 start ensemble s1
+10:45 end (exit 0)
+10:45 start ensemble s2
+10:45 end (exit 0)
+10:45 start conformal s0
+10:48 end (exit 0)
+10:48 start conformal s1
+10:52 end (exit 0)
+10:52 start conformal s2
+10:55 end (exit 0)
+10:55 queue finished

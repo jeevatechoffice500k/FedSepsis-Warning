@@ -1,0 +1,23 @@
+833,929 train rows (9,462 positive at 6 h), 93,684 val rows, device cuda, loaded in 9s
+epoch 0 | loss 0.2909 | val_auprc 0.0610 | val_auroc 0.7918 | val_burden80 0.6090 | sec 8.5525
+epoch 1 | loss 0.2458 | val_auprc 0.0630 | val_auroc 0.8118 | val_burden80 0.4619 | sec 7.5946
+epoch 2 | loss 0.2361 | val_auprc 0.0667 | val_auroc 0.8039 | val_burden80 0.4509 | sec 8.4657
+epoch 3 | loss 0.2224 | val_auprc 0.0567 | val_auroc 0.7917 | val_burden80 0.4775 | sec 13.2161
+epoch 4 | loss 0.2082 | val_auprc 0.0573 | val_auroc 0.7748 | val_burden80 0.4827 | sec 7.9440
+epoch 5 | loss 0.1911 | val_auprc 0.0510 | val_auroc 0.7591 | val_burden80 0.5580 | sec 8.4448
+early stop
+scored 618,377 cal/test hours in 0.3 min
+test_hospital eval_window  alert_rate  auroc  auprc  patient_sensitivity  median_lead_h  alarms_per_patient_day
+            A   first 72h        0.05 0.8034 0.0531               0.5344           15.0                  1.1368
+            A   full stay        0.05 0.8161 0.0588               0.4749           27.0                  1.1003
+            B   first 72h        0.05 0.7843 0.0339               0.6310           15.0                  1.1675
+            B   full stay        0.05 0.8078 0.0551               0.5789           21.0                  1.2053
+test_hospital  auroc  auprc  patient_sensitivity  alarms_per_patient_day
+            A 0.8034 0.0531               0.5344                  1.1368
+            B 0.7843 0.0339               0.6310                  1.1675
+hospital  sensitivity_target  n_septic  n_nonseptic  sensitivity  nonseptic_alarmed  episodes_per_patient_day
+       A                 0.8       517         7419        0.801              0.436                     0.379
+       A                 0.9       517         7419        0.901              0.592                     0.511
+       B                 0.8       343         7543        0.802              0.472                     0.404
+       B                 0.9       343         7543        0.901              0.637                     0.545
+total 1.5 min -> D:\trail3\project3\experiments\v2_base

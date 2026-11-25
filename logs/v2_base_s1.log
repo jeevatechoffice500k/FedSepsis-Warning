@@ -1,0 +1,22 @@
+833,929 train rows (9,462 positive at 6 h), 93,684 val rows, device cuda, loaded in 6s
+epoch 0 | loss 0.2951 | val_auprc 0.0583 | val_auroc 0.7954 | val_burden80 0.5039 | sec 29.1526
+epoch 1 | loss 0.2460 | val_auprc 0.0695 | val_auroc 0.8078 | val_burden80 0.4928 | sec 10.8309
+epoch 2 | loss 0.2352 | val_auprc 0.0644 | val_auroc 0.8036 | val_burden80 0.4607 | sec 8.1076
+epoch 3 | loss 0.2244 | val_auprc 0.0546 | val_auroc 0.7988 | val_burden80 0.4569 | sec 10.2265
+epoch 4 | loss 0.2117 | val_auprc 0.0554 | val_auroc 0.7957 | val_burden80 0.4780 | sec 8.1063
+early stop
+scored 618,377 cal/test hours in 0.3 min
+test_hospital eval_window  alert_rate  auroc  auprc  patient_sensitivity  median_lead_h  alarms_per_patient_day
+            A   first 72h        0.05 0.8021 0.0558               0.5496           16.0                  1.1688
+            A   full stay        0.05 0.8177 0.0627               0.4302           29.5                  1.0775
+            B   first 72h        0.05 0.8007 0.0437               0.5952           13.0                  1.1835
+            B   full stay        0.05 0.8230 0.0688               0.5789           28.0                  1.1780
+test_hospital  auroc  auprc  patient_sensitivity  alarms_per_patient_day
+            A 0.8021 0.0558               0.5496                  1.1688
+            B 0.8007 0.0437               0.5952                  1.1835
+hospital  sensitivity_target  n_septic  n_nonseptic  sensitivity  nonseptic_alarmed  episodes_per_patient_day
+       A                 0.8       517         7419        0.801              0.452                     0.398
+       A                 0.9       517         7419        0.901              0.600                     0.514
+       B                 0.8       343         7543        0.802              0.463                     0.395
+       B                 0.9       343         7543        0.901              0.608                     0.513
+total 1.8 min -> D:\trail3\project3\experiments\v2_base_s1

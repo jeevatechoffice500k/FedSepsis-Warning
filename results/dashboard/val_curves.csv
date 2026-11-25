@@ -1,0 +1,97 @@
+run,round,val_auprc
+"eps 8, 24 rounds",1,0.0157
+"eps 8, 24 rounds",2,0.0178
+"eps 8, 24 rounds",3,0.0184
+"eps 8, 24 rounds",4,0.0201
+"eps 8, 24 rounds",5,0.0209
+"eps 8, 24 rounds",6,0.0213
+"eps 8, 24 rounds",7,0.0209
+"eps 8, 24 rounds",8,0.021
+"eps 8, 24 rounds",9,0.0208
+"eps 8, 24 rounds",10,0.0207
+"eps 8, 24 rounds",11,0.0218
+"eps 8, 24 rounds",12,0.022
+"eps 8, 24 rounds",13,0.0229
+"eps 8, 24 rounds",14,0.0231
+"eps 8, 24 rounds",15,0.0233
+"eps 8, 24 rounds",16,0.0234
+"eps 8, 24 rounds",17,0.0238
+"eps 8, 24 rounds",18,0.0234
+"eps 8, 24 rounds",19,0.0247
+"eps 8, 24 rounds",20,0.0243
+"eps 8, 24 rounds",21,0.0261
+"eps 8, 24 rounds",22,0.0256
+"eps 8, 24 rounds",23,0.0259
+"eps 8, 24 rounds",24,0.0271
+"eps 8, 12 rounds",1,0.0162
+"eps 8, 12 rounds",2,0.0184
+"eps 8, 12 rounds",3,0.019
+"eps 8, 12 rounds",4,0.0204
+"eps 8, 12 rounds",5,0.0211
+"eps 8, 12 rounds",6,0.0214
+"eps 8, 12 rounds",7,0.0212
+"eps 8, 12 rounds",8,0.0213
+"eps 8, 12 rounds",9,0.0214
+"eps 8, 12 rounds",10,0.0215
+"eps 8, 12 rounds",11,0.0228
+"eps 8, 12 rounds",12,0.0233
+"eps 3, 12 rounds",1,0.015
+"eps 3, 12 rounds",2,0.0169
+"eps 3, 12 rounds",3,0.0176
+"eps 3, 12 rounds",4,0.0197
+"eps 3, 12 rounds",5,0.0205
+"eps 3, 12 rounds",6,0.021
+"eps 3, 12 rounds",7,0.0206
+"eps 3, 12 rounds",8,0.0212
+"eps 3, 12 rounds",9,0.0207
+"eps 3, 12 rounds",10,0.0197
+"eps 3, 12 rounds",11,0.0208
+"eps 3, 12 rounds",12,0.0206
+"eps 1, 12 rounds",1,0.014
+"eps 1, 12 rounds",2,0.0155
+"eps 1, 12 rounds",3,0.0161
+"eps 1, 12 rounds",4,0.019
+"eps 1, 12 rounds",5,0.02
+"eps 1, 12 rounds",6,0.0207
+"eps 1, 12 rounds",7,0.0204
+"eps 1, 12 rounds",8,0.0206
+"eps 1, 12 rounds",9,0.0205
+"eps 1, 12 rounds",10,0.0184
+"eps 1, 12 rounds",11,0.0191
+"eps 1, 12 rounds",12,0.0183
+"FedAvg, no privacy",1,0.0379
+"FedAvg, no privacy",2,0.0699
+"FedAvg, no privacy",3,0.0728
+"FedAvg, no privacy",4,0.0667
+"FedAvg, no privacy",5,0.0556
+"FedAvg, no privacy",6,0.0595
+"FedAvg, no privacy",7,0.0527
+"FedAvg, no privacy",8,0.0539
+"FedAvg, no privacy",9,0.0561
+"FedAvg, no privacy",10,0.0427
+"FedAvg, no privacy",11,0.0444
+"FedAvg, no privacy",12,0.0407
+"eps 8, 24 rounds, lr 0.001",1,0.0135
+"eps 8, 24 rounds, lr 0.001",2,0.0149
+"eps 8, 24 rounds, lr 0.001",3,0.0156
+"eps 8, 24 rounds, lr 0.001",4,0.0167
+"eps 8, 24 rounds, lr 0.001",5,0.0175
+"eps 8, 24 rounds, lr 0.001",6,0.0181
+"eps 8, 24 rounds, lr 0.001",7,0.0186
+"eps 8, 24 rounds, lr 0.001",8,0.0191
+"eps 8, 24 rounds, lr 0.001",9,0.0193
+"eps 8, 24 rounds, lr 0.001",10,0.0195
+"eps 8, 24 rounds, lr 0.001",11,0.0201
+"eps 8, 24 rounds, lr 0.001",12,0.0206
+"eps 8, 24 rounds, lr 0.001",13,0.0212
+"eps 8, 24 rounds, lr 0.001",14,0.0217
+"eps 8, 24 rounds, lr 0.001",15,0.022
+"eps 8, 24 rounds, lr 0.001",16,0.0224
+"eps 8, 24 rounds, lr 0.001",17,0.0229
+"eps 8, 24 rounds, lr 0.001",18,0.0234
+"eps 8, 24 rounds, lr 0.001",19,0.024
+"eps 8, 24 rounds, lr 0.001",20,0.0245
+"eps 8, 24 rounds, lr 0.001",21,0.0254
+"eps 8, 24 rounds, lr 0.001",22,0.026
+"eps 8, 24 rounds, lr 0.001",23,0.0267
+"eps 8, 24 rounds, lr 0.001",24,0.0272

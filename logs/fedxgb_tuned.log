@@ -1,0 +1,36 @@
+﻿features (1552210, 156) in 15s
+[fedxgb_t] clients ['A', 'B']
+  best round 22 (val AUPRC 0.0583), stopped at 32
+test_hospital  auroc  auprc
+            A 0.7770 0.0383
+            B 0.8158 0.0437
+hospital  sensitivity_target  n_septic  n_nonseptic  sensitivity  nonseptic_alarmed  episodes_per_patient_day
+       A                 0.8       517         7419        0.801              0.476                     0.468
+       A                 0.9       517         7419        0.901              0.641                     0.612
+       B                 0.8       343         7543        0.802              0.374                     0.361
+       B                 0.9       343         7543        0.901              0.566                     0.537
+[fedxgb_t] 1.9 min
+features (1552210, 156) in 14s
+[fedxgb_t_s1] clients ['A', 'B']
+  best round 18 (val AUPRC 0.0561), stopped at 28
+test_hospital  auroc  auprc
+            A 0.7809 0.0375
+            B 0.8154 0.0460
+hospital  sensitivity_target  n_septic  n_nonseptic  sensitivity  nonseptic_alarmed  episodes_per_patient_day
+       A                 0.8       517         7419        0.801              0.487                     0.477
+       A                 0.9       517         7419        0.901              0.650                     0.619
+       B                 0.8       343         7543        0.802              0.382                     0.373
+       B                 0.9       343         7543        0.901              0.588                     0.558
+[fedxgb_t_s1] 1.5 min
+features (1552210, 156) in 14s
+[fedxgb_t_s2] clients ['A', 'B']
+  best round 12 (val AUPRC 0.0529), stopped at 22
+test_hospital  auroc  auprc
+            A 0.7655 0.0359
+            B 0.8038 0.0430
+hospital  sensitivity_target  n_septic  n_nonseptic  sensitivity  nonseptic_alarmed  episodes_per_patient_day
+       A                 0.8       517         7419        0.801              0.501                     0.481
+       A                 0.9       517         7419        0.901              0.666                     0.616
+       B                 0.8       343         7543        0.802              0.407                     0.388
+       B                 0.9       343         7543        0.901              0.575                     0.540
+[fedxgb_t_s2] 0.9 min

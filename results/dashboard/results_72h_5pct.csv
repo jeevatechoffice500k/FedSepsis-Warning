@@ -1,0 +1,29 @@
+model,group,epsilon,hospital,auroc,auprc,septic_caught_pct,median_lead_h,alarms_per_patient_day
+Centralized (pooled),Baseline,,A,0.784,0.053,48.5,17.0,1.11
+Centralized (pooled),Baseline,,B,0.765,0.037,56.5,18.0,1.11
+"Local, A only",Baseline,,A,0.797,0.052,45.4,15.0,1.16
+"Local, A only",Baseline,,B,0.702,0.02,42.3,11.0,1.2
+"Local, B only",Baseline,,A,0.666,0.022,34.4,14.5,1.12
+"Local, B only",Baseline,,B,0.777,0.043,63.1,16.5,1.24
+FedAvg,Federated,,A,0.796,0.055,48.1,15.0,1.16
+FedAvg,Federated,,B,0.755,0.035,56.0,13.0,1.24
+FedProx (mu 0.01),Federated,,A,0.797,0.057,40.5,13.0,1.08
+FedProx (mu 0.01),Federated,,B,0.777,0.035,42.9,10.5,1.12
+"DP sampler, no noise",Federated + DP,,A,0.792,0.049,53.0,16.0,1.12
+"DP sampler, no noise",Federated + DP,,B,0.764,0.034,58.3,18.0,1.17
+"DP eps 8, untuned",Federated + DP,8.0,A,0.619,0.019,43.9,18.0,1.27
+"DP eps 8, untuned",Federated + DP,8.0,B,0.668,0.014,66.1,18.0,1.27
+"DP eps 8, tuned 12 rounds",Federated + DP,8.0,A,0.688,0.027,42.8,19.0,1.25
+"DP eps 8, tuned 12 rounds",Federated + DP,8.0,B,0.696,0.015,59.5,18.5,1.19
+"DP eps 8, tuned 24 rounds",Federated + DP,8.0,A,0.734,0.034,36.6,19.0,1.14
+"DP eps 8, tuned 24 rounds",Federated + DP,8.0,B,0.702,0.015,40.5,22.5,1.21
+"DP eps 8, 24 rounds, lr 0.001",Federated + DP,8.0,A,0.718,0.032,46.9,19.0,1.19
+"DP eps 8, 24 rounds, lr 0.001",Federated + DP,8.0,B,0.704,0.016,72.0,19.0,1.2
+"DP eps 3, untuned",Federated + DP,3.0,A,0.596,0.017,43.1,18.0,1.27
+"DP eps 3, untuned",Federated + DP,3.0,B,0.651,0.013,53.0,18.0,1.33
+"DP eps 3, tuned",Federated + DP,3.0,A,0.637,0.02,39.3,22.0,1.25
+"DP eps 3, tuned",Federated + DP,3.0,B,0.659,0.013,83.3,17.5,1.21
+"DP eps 1, untuned",Federated + DP,1.0,A,0.562,0.015,39.7,19.5,1.29
+"DP eps 1, untuned",Federated + DP,1.0,B,0.619,0.011,26.8,22.0,1.37
+"DP eps 1, tuned",Federated + DP,1.0,A,0.6,0.017,35.9,18.5,1.24
+"DP eps 1, tuned",Federated + DP,1.0,B,0.612,0.011,26.2,19.5,1.21

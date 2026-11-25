@@ -1,0 +1,793 @@
+model,seed,input,mean_abs,share,variable,type
+XGBoost,0,HR,0.07689605,0.017907895,HR,value
+XGBoost,0,O2Sat,0.007117349,0.00165752,O2Sat,value
+XGBoost,0,Temp,0.1508343,0.035126965,Temp,value
+XGBoost,0,SBP,0.008406919,0.0019578408,SBP,value
+XGBoost,0,MAP,0.019034598,0.004432862,MAP,value
+XGBoost,0,DBP,0.011034839,0.0025698424,DBP,value
+XGBoost,0,Resp,0.019256355,0.004484506,Resp,value
+XGBoost,0,EtCO2,0.0154747395,0.0036038263,EtCO2,value
+XGBoost,0,BaseExcess,0.018194921,0.004237314,BaseExcess,value
+XGBoost,0,HCO3,0.008683233,0.0020221898,HCO3,value
+XGBoost,0,FiO2,0.01810804,0.0042170812,FiO2,value
+XGBoost,0,pH,0.020041682,0.004667396,pH,value
+XGBoost,0,PaCO2,0.020086784,0.0046778996,PaCO2,value
+XGBoost,0,SaO2,0.02230103,0.005193563,SaO2,value
+XGBoost,0,AST,0.02411145,0.0056151818,AST,value
+XGBoost,0,BUN,0.06323838,0.014727236,BUN,value
+XGBoost,0,Alkalinephos,0.019520445,0.004546008,Alkalinephos,value
+XGBoost,0,Calcium,0.014348175,0.0033414671,Calcium,value
+XGBoost,0,Chloride,0.021671865,0.0050470405,Chloride,value
+XGBoost,0,Creatinine,0.02832696,0.006596909,Creatinine,value
+XGBoost,0,Bilirubin_direct,0.025135329,0.0058536273,Bilirubin_direct,value
+XGBoost,0,Glucose,0.019779842,0.004606418,Glucose,value
+XGBoost,0,Lactate,0.07856585,0.018296765,Lactate,value
+XGBoost,0,Magnesium,0.013681127,0.0031861218,Magnesium,value
+XGBoost,0,Phosphate,0.031467576,0.007328309,Phosphate,value
+XGBoost,0,Potassium,0.02402089,0.005594092,Potassium,value
+XGBoost,0,Bilirubin_total,0.041470163,0.009657756,Bilirubin_total,value
+XGBoost,0,TroponinI,0.009039799,0.0021052286,TroponinI,value
+XGBoost,0,Hct,0.015810493,0.003682018,Hct,value
+XGBoost,0,Hgb,0.043465987,0.0101225525,Hgb,value
+XGBoost,0,PTT,0.046519723,0.010833721,PTT,value
+XGBoost,0,WBC,0.076601155,0.017839218,WBC,value
+XGBoost,0,Fibrinogen,0.009330377,0.0021728997,Fibrinogen,value
+XGBoost,0,Platelets,0.032168776,0.0074916077,Platelets,value
+XGBoost,0,HR_m,0.0016893683,0.00039342762,HR,measured flag
+XGBoost,0,O2Sat_m,0.00033352987,7.767392e-05,O2Sat,measured flag
+XGBoost,0,Temp_m,0.00093016314,0.00021662054,Temp,measured flag
+XGBoost,0,SBP_m,0.0022164637,0.00051617995,SBP,measured flag
+XGBoost,0,MAP_m,0.00046406922,0.000108074506,MAP,measured flag
+XGBoost,0,DBP_m,0.0109798955,0.002557047,DBP,measured flag
+XGBoost,0,Resp_m,0.0056698737,0.0013204254,Resp,measured flag
+XGBoost,0,EtCO2_m,0.026175285,0.006095817,EtCO2,measured flag
+XGBoost,0,BaseExcess_m,0.0,0.0,BaseExcess,measured flag
+XGBoost,0,HCO3_m,0.0,0.0,HCO3,measured flag
+XGBoost,0,FiO2_m,0.003981947,0.00092733355,FiO2,measured flag
+XGBoost,0,pH_m,0.0,0.0,pH,measured flag
+XGBoost,0,PaCO2_m,0.0,0.0,PaCO2,measured flag
+XGBoost,0,SaO2_m,0.0,0.0,SaO2,measured flag
+XGBoost,0,AST_m,0.0,0.0,AST,measured flag
+XGBoost,0,BUN_m,0.0,0.0,BUN,measured flag
+XGBoost,0,Alkalinephos_m,0.0,0.0,Alkalinephos,measured flag
+XGBoost,0,Calcium_m,0.0,0.0,Calcium,measured flag
+XGBoost,0,Chloride_m,0.0,0.0,Chloride,measured flag
+XGBoost,0,Creatinine_m,0.0,0.0,Creatinine,measured flag
+XGBoost,0,Bilirubin_direct_m,0.0,0.0,Bilirubin_direct,measured flag
+XGBoost,0,Glucose_m,0.0,0.0,Glucose,measured flag
+XGBoost,0,Lactate_m,0.0,0.0,Lactate,measured flag
+XGBoost,0,Magnesium_m,0.0,0.0,Magnesium,measured flag
+XGBoost,0,Phosphate_m,0.0,0.0,Phosphate,measured flag
+XGBoost,0,Potassium_m,0.0,0.0,Potassium,measured flag
+XGBoost,0,Bilirubin_total_m,0.0,0.0,Bilirubin_total,measured flag
+XGBoost,0,TroponinI_m,0.0,0.0,TroponinI,measured flag
+XGBoost,0,Hct_m,5.5185697e-05,1.2851891e-05,Hct,measured flag
+XGBoost,0,Hgb_m,0.0,0.0,Hgb,measured flag
+XGBoost,0,PTT_m,0.0,0.0,PTT,measured flag
+XGBoost,0,WBC_m,0.0,0.0,WBC,measured flag
+XGBoost,0,Fibrinogen_m,0.0,0.0,Fibrinogen,measured flag
+XGBoost,0,Platelets_m,0.0,0.0,Platelets,measured flag
+XGBoost,0,HR_dt,0.006896511,0.0016060902,HR,time since measured
+XGBoost,0,O2Sat_dt,0.0020618069,0.00048016277,O2Sat,time since measured
+XGBoost,0,Temp_dt,0.027566668,0.006419848,Temp,time since measured
+XGBoost,0,SBP_dt,0.06809611,0.015858525,SBP,time since measured
+XGBoost,0,MAP_dt,0.0012247064,0.0002852151,MAP,time since measured
+XGBoost,0,DBP_dt,0.018023817,0.0041974667,DBP,time since measured
+XGBoost,0,Resp_dt,0.030537792,0.007111777,Resp,time since measured
+XGBoost,0,EtCO2_dt,0.08378167,0.019511448,EtCO2,time since measured
+XGBoost,0,BaseExcess_dt,0.010114827,0.002355586,BaseExcess,time since measured
+XGBoost,0,HCO3_dt,0.016986787,0.003955959,HCO3,time since measured
+XGBoost,0,FiO2_dt,0.24331415,0.056664083,FiO2,time since measured
+XGBoost,0,pH_dt,0.04347541,0.010124748,pH,time since measured
+XGBoost,0,PaCO2_dt,0.047635578,0.011093586,PaCO2,time since measured
+XGBoost,0,SaO2_dt,0.018766249,0.0043703676,SaO2,time since measured
+XGBoost,0,AST_dt,0.016527062,0.003848896,AST,time since measured
+XGBoost,0,BUN_dt,0.0071163266,0.0016572819,BUN,time since measured
+XGBoost,0,Alkalinephos_dt,0.020657195,0.00481074,Alkalinephos,time since measured
+XGBoost,0,Calcium_dt,0.023907078,0.005567587,Calcium,time since measured
+XGBoost,0,Chloride_dt,0.033904716,0.007895881,Chloride,time since measured
+XGBoost,0,Creatinine_dt,0.015589811,0.0036306246,Creatinine,time since measured
+XGBoost,0,Bilirubin_direct_dt,0.0006898275,0.0001606501,Bilirubin_direct,time since measured
+XGBoost,0,Glucose_dt,0.048551984,0.011307002,Glucose,time since measured
+XGBoost,0,Lactate_dt,0.068844214,0.016032748,Lactate,time since measured
+XGBoost,0,Magnesium_dt,0.01769041,0.004119822,Magnesium,time since measured
+XGBoost,0,Phosphate_dt,0.014941459,0.0034796335,Phosphate,time since measured
+XGBoost,0,Potassium_dt,0.016178107,0.0037676296,Potassium,time since measured
+XGBoost,0,Bilirubin_total_dt,0.03673565,0.008555162,Bilirubin_total,time since measured
+XGBoost,0,TroponinI_dt,0.04314357,0.0100474665,TroponinI,time since measured
+XGBoost,0,Hct_dt,0.044457447,0.010353448,Hct,time since measured
+XGBoost,0,Hgb_dt,0.017021544,0.003964053,Hgb,time since measured
+XGBoost,0,PTT_dt,0.057819717,0.013465313,PTT,time since measured
+XGBoost,0,WBC_dt,0.0068492847,0.0015950919,WBC,time since measured
+XGBoost,0,Fibrinogen_dt,0.007825169,0.0018223602,Fibrinogen,time since measured
+XGBoost,0,Platelets_dt,0.049671635,0.011567752,Platelets,time since measured
+XGBoost,0,Age,0.04440108,0.010340321,Age,demographic/admission
+XGBoost,0,Gender,0.018324183,0.0042674174,Gender,demographic/admission
+XGBoost,0,Unit1,0.01193075,0.002778486,Unit,demographic/admission
+XGBoost,0,Unit2,0.077604674,0.018072922,Unit,demographic/admission
+XGBoost,0,HospAdmTime,0.32829142,0.07645397,HospAdmTime,demographic/admission
+XGBoost,0,Unit_unknown,0.02349459,0.005471525,Unit,demographic/admission
+XGBoost,0,HR_mean6,0.06727291,0.015666815,HR,trend
+XGBoost,0,HR_mean24,0.04196104,0.009772074,HR,trend
+XGBoost,0,HR_diff6,0.04274026,0.009953542,HR,trend
+XGBoost,0,O2Sat_mean6,0.029880537,0.0069587124,O2Sat,trend
+XGBoost,0,O2Sat_mean24,0.044956867,0.010469755,O2Sat,trend
+XGBoost,0,O2Sat_diff6,0.018316146,0.004265546,O2Sat,trend
+XGBoost,0,Temp_mean6,0.04726743,0.011007849,Temp,trend
+XGBoost,0,Temp_mean24,0.058804553,0.013694666,Temp,trend
+XGBoost,0,Temp_diff6,0.038472217,0.008959581,Temp,trend
+XGBoost,0,SBP_mean6,0.009541024,0.0022219564,SBP,trend
+XGBoost,0,SBP_mean24,0.022341931,0.0052030883,SBP,trend
+XGBoost,0,SBP_diff6,0.007964041,0.0018547013,SBP,trend
+XGBoost,0,MAP_mean6,0.011075852,0.0025793938,MAP,trend
+XGBoost,0,MAP_mean24,0.035253964,0.0082101,MAP,trend
+XGBoost,0,MAP_diff6,0.0032202345,0.00074994256,MAP,trend
+XGBoost,0,DBP_mean6,0.013553244,0.0031563397,DBP,trend
+XGBoost,0,DBP_mean24,0.012640386,0.0029437493,DBP,trend
+XGBoost,0,DBP_diff6,0.004507959,0.0010498336,DBP,trend
+XGBoost,0,Resp_mean6,0.03883923,0.009045052,Resp,trend
+XGBoost,0,Resp_mean24,0.113299854,0.026385775,Resp,trend
+XGBoost,0,Resp_diff6,0.00916273,0.0021338572,Resp,trend
+XGBoost,0,Lactate_mean6,0.036625754,0.008529569,Lactate,trend
+XGBoost,0,Lactate_mean24,0.070488445,0.016415663,Lactate,trend
+XGBoost,0,Lactate_diff6,0.014315856,0.0033339402,Lactate,trend
+XGBoost,0,WBC_mean6,0.040003728,0.009316246,WBC,trend
+XGBoost,0,WBC_mean24,0.037493885,0.008731743,WBC,trend
+XGBoost,0,WBC_diff6,0.049155757,0.011447611,WBC,trend
+XGBoost,0,Creatinine_mean6,0.036265094,0.008445577,Creatinine,trend
+XGBoost,0,Creatinine_mean24,0.0788991,0.018374374,Creatinine,trend
+XGBoost,0,Creatinine_diff6,0.008057863,0.0018765512,Creatinine,trend
+XGBoost,0,Platelets_mean6,0.012752512,0.0029698617,Platelets,trend
+XGBoost,0,Platelets_mean24,0.04686809,0.010914849,Platelets,trend
+XGBoost,0,Platelets_diff6,0.016976042,0.0039534564,Platelets,trend
+XGBoost,0,Bilirubin_total_mean6,0.044004764,0.010248026,Bilirubin_total,trend
+XGBoost,0,Bilirubin_total_mean24,0.051509336,0.0119957235,Bilirubin_total,trend
+XGBoost,0,Bilirubin_total_diff6,0.010153496,0.0023645912,Bilirubin_total,trend
+XGBoost,0,BUN_mean6,0.048814442,0.011368125,BUN,trend
+XGBoost,0,BUN_mean24,0.045045495,0.010490395,BUN,trend
+XGBoost,0,BUN_diff6,0.035748705,0.008325318,BUN,trend
+XGBoost,0,pH_mean6,0.018205553,0.00423979,pH,trend
+XGBoost,0,pH_mean24,0.055570766,0.012941567,pH,trend
+XGBoost,0,pH_diff6,0.017652197,0.004110922,pH,trend
+XGBoost,0,HCO3_mean6,0.007316985,0.0017040122,HCO3,trend
+XGBoost,0,HCO3_mean24,0.013078619,0.0030458071,HCO3,trend
+XGBoost,0,HCO3_diff6,0.0017687931,0.0004119244,HCO3,trend
+XGBoost,0,Glucose_mean6,0.0104100015,0.0024243274,Glucose,trend
+XGBoost,0,Glucose_mean24,0.03453338,0.008042288,Glucose,trend
+XGBoost,0,Glucose_diff6,0.0042956737,0.0010003956,Glucose,trend
+BiLSTM,0,HR,0.23920095,0.038460318,HR,value
+BiLSTM,0,O2Sat,0.06784026,0.010907807,O2Sat,value
+BiLSTM,0,Temp,0.19389516,0.031175751,Temp,value
+BiLSTM,0,SBP,0.05239847,0.008424974,SBP,value
+BiLSTM,0,MAP,0.1323034,0.021272618,MAP,value
+BiLSTM,0,DBP,0.03169838,0.005096676,DBP,value
+BiLSTM,0,Resp,0.21298957,0.034245875,Resp,value
+BiLSTM,0,EtCO2,0.0071132695,0.0011437187,EtCO2,value
+BiLSTM,0,BaseExcess,0.027289102,0.004387723,BaseExcess,value
+BiLSTM,0,HCO3,0.03942436,0.00633891,HCO3,value
+BiLSTM,0,FiO2,0.04137555,0.0066526355,FiO2,value
+BiLSTM,0,pH,0.024242403,0.0038978544,pH,value
+BiLSTM,0,PaCO2,0.022624271,0.0036376806,PaCO2,value
+BiLSTM,0,SaO2,0.0132264905,0.002126643,SaO2,value
+BiLSTM,0,AST,0.004215654,0.0006778208,AST,value
+BiLSTM,0,BUN,0.13490246,0.021690514,BUN,value
+BiLSTM,0,Alkalinephos,0.015647031,0.0025158336,Alkalinephos,value
+BiLSTM,0,Calcium,0.024889925,0.0040019676,Calcium,value
+BiLSTM,0,Chloride,0.038672853,0.006218078,Chloride,value
+BiLSTM,0,Creatinine,0.06482298,0.010422668,Creatinine,value
+BiLSTM,0,Bilirubin_direct,0.00041759227,6.714326e-05,Bilirubin_direct,value
+BiLSTM,0,Glucose,0.04702969,0.0075617456,Glucose,value
+BiLSTM,0,Lactate,0.017207092,0.0027666704,Lactate,value
+BiLSTM,0,Magnesium,0.055001114,0.008843444,Magnesium,value
+BiLSTM,0,Phosphate,0.027718108,0.004456701,Phosphate,value
+BiLSTM,0,Potassium,0.081989415,0.013182802,Potassium,value
+BiLSTM,0,Bilirubin_total,0.007137376,0.0011475947,Bilirubin_total,value
+BiLSTM,0,TroponinI,0.008470007,0.0013618639,TroponinI,value
+BiLSTM,0,Hct,0.04904941,0.00788649,Hct,value
+BiLSTM,0,Hgb,0.07883779,0.012676063,Hgb,value
+BiLSTM,0,PTT,0.04841504,0.0077844914,PTT,value
+BiLSTM,0,WBC,0.13069631,0.021014221,WBC,value
+BiLSTM,0,Fibrinogen,0.009229679,0.001484009,Fibrinogen,value
+BiLSTM,0,Platelets,0.027709758,0.0044553587,Platelets,value
+BiLSTM,0,HR_m,0.122248,0.019655844,HR,measured flag
+BiLSTM,0,O2Sat_m,0.10712851,0.017224833,O2Sat,measured flag
+BiLSTM,0,Temp_m,0.048960578,0.007872206,Temp,measured flag
+BiLSTM,0,SBP_m,0.0767602,0.012342014,SBP,measured flag
+BiLSTM,0,MAP_m,0.19094136,0.03070082,MAP,measured flag
+BiLSTM,0,DBP_m,0.061568674,0.00989942,DBP,measured flag
+BiLSTM,0,Resp_m,0.074050434,0.01190632,Resp,measured flag
+BiLSTM,0,EtCO2_m,0.011872475,0.0019089354,EtCO2,measured flag
+BiLSTM,0,BaseExcess_m,0.0070161754,0.0011281072,BaseExcess,measured flag
+BiLSTM,0,HCO3_m,0.0067482786,0.001085033,HCO3,measured flag
+BiLSTM,0,FiO2_m,0.046677522,0.0075051216,FiO2,measured flag
+BiLSTM,0,pH_m,0.014044327,0.0022581401,pH,measured flag
+BiLSTM,0,PaCO2_m,0.014467828,0.0023262333,PaCO2,measured flag
+BiLSTM,0,SaO2_m,0.01030015,0.0016561265,SaO2,measured flag
+BiLSTM,0,AST_m,0.0076492215,0.0012298926,AST,measured flag
+BiLSTM,0,BUN_m,0.0075586177,0.0012153247,BUN,measured flag
+BiLSTM,0,Alkalinephos_m,0.005325878,0.00085633004,Alkalinephos,measured flag
+BiLSTM,0,Calcium_m,0.010516189,0.0016908627,Calcium,measured flag
+BiLSTM,0,Chloride_m,0.00807311,0.0012980482,Chloride,measured flag
+BiLSTM,0,Creatinine_m,0.016406242,0.0026379044,Creatinine,measured flag
+BiLSTM,0,Bilirubin_direct_m,0.00027239963,4.379822e-05,Bilirubin_direct,measured flag
+BiLSTM,0,Glucose_m,0.023865176,0.0038372015,Glucose,measured flag
+BiLSTM,0,Lactate_m,0.016399086,0.0026367537,Lactate,measured flag
+BiLSTM,0,Magnesium_m,0.005884245,0.00094610796,Magnesium,measured flag
+BiLSTM,0,Phosphate_m,0.007189078,0.0011559076,Phosphate,measured flag
+BiLSTM,0,Potassium_m,0.017084446,0.0027469506,Potassium,measured flag
+BiLSTM,0,Bilirubin_total_m,0.00492721,0.00079222955,Bilirubin_total,measured flag
+BiLSTM,0,TroponinI_m,0.0021914782,0.0003523604,TroponinI,measured flag
+BiLSTM,0,Hct_m,0.008766802,0.0014095847,Hct,measured flag
+BiLSTM,0,Hgb_m,0.0126399845,0.0020323405,Hgb,measured flag
+BiLSTM,0,PTT_m,0.005121702,0.0008235012,PTT,measured flag
+BiLSTM,0,WBC_m,0.0053769057,0.0008645346,WBC,measured flag
+BiLSTM,0,Fibrinogen_m,0.0005617077,9.0315094e-05,Fibrinogen,measured flag
+BiLSTM,0,Platelets_m,0.012749646,0.0020499728,Platelets,measured flag
+BiLSTM,0,HR_dt,0.05374638,0.008641699,HR,time since measured
+BiLSTM,0,O2Sat_dt,0.040697675,0.0065436424,O2Sat,time since measured
+BiLSTM,0,Temp_dt,0.061429445,0.0098770335,Temp,time since measured
+BiLSTM,0,SBP_dt,0.16996633,0.027328314,SBP,time since measured
+BiLSTM,0,MAP_dt,0.05023016,0.008076338,MAP,time since measured
+BiLSTM,0,DBP_dt,0.10465121,0.016826516,DBP,time since measured
+BiLSTM,0,Resp_dt,0.05328911,0.008568177,Resp,time since measured
+BiLSTM,0,EtCO2_dt,0.07782352,0.012512982,EtCO2,time since measured
+BiLSTM,0,BaseExcess_dt,0.060265012,0.009689809,BaseExcess,time since measured
+BiLSTM,0,HCO3_dt,0.04777882,0.0076821954,HCO3,time since measured
+BiLSTM,0,FiO2_dt,0.29716852,0.047780726,FiO2,time since measured
+BiLSTM,0,pH_dt,0.057280168,0.009209885,pH,time since measured
+BiLSTM,0,PaCO2_dt,0.069727115,0.0112111885,PaCO2,time since measured
+BiLSTM,0,SaO2_dt,0.08792745,0.01413756,SaO2,time since measured
+BiLSTM,0,AST_dt,0.08718945,0.014018899,AST,time since measured
+BiLSTM,0,BUN_dt,0.052887786,0.008503649,BUN,time since measured
+BiLSTM,0,Alkalinephos_dt,0.093471445,0.015028959,Alkalinephos,time since measured
+BiLSTM,0,Calcium_dt,0.087826595,0.014121342,Calcium,time since measured
+BiLSTM,0,Chloride_dt,0.04600545,0.0073970617,Chloride,time since measured
+BiLSTM,0,Creatinine_dt,0.1362446,0.02190631,Creatinine,time since measured
+BiLSTM,0,Bilirubin_direct_dt,0.02770859,0.004455171,Bilirubin_direct,time since measured
+BiLSTM,0,Glucose_dt,0.048663568,0.007824452,Glucose,time since measured
+BiLSTM,0,Lactate_dt,0.11393719,0.018319577,Lactate,time since measured
+BiLSTM,0,Magnesium_dt,0.084275454,0.013550367,Magnesium,time since measured
+BiLSTM,0,Phosphate_dt,0.06473103,0.010407885,Phosphate,time since measured
+BiLSTM,0,Potassium_dt,0.036879253,0.005929691,Potassium,time since measured
+BiLSTM,0,Bilirubin_total_dt,0.11338912,0.018231455,Bilirubin_total,time since measured
+BiLSTM,0,TroponinI_dt,0.060342174,0.009702215,TroponinI,time since measured
+BiLSTM,0,Hct_dt,0.12141389,0.01952173,Hct,time since measured
+BiLSTM,0,Hgb_dt,0.08531724,0.013717872,Hgb,time since measured
+BiLSTM,0,PTT_dt,0.06027342,0.00969116,PTT,time since measured
+BiLSTM,0,WBC_dt,0.095111094,0.015292593,WBC,time since measured
+BiLSTM,0,Fibrinogen_dt,0.063958205,0.010283625,Fibrinogen,time since measured
+BiLSTM,0,Platelets_dt,0.09951227,0.016000243,Platelets,time since measured
+BiLSTM,0,Age,0.071608275,0.011513654,Age,demographic/admission
+BiLSTM,0,Gender,0.066472515,0.010687892,Gender,demographic/admission
+BiLSTM,0,Unit1,0.046489984,0.007474968,Unit,demographic/admission
+BiLSTM,0,Unit2,0.1472857,0.023681572,Unit,demographic/admission
+BiLSTM,0,HospAdmTime,0.09589092,0.015417978,HospAdmTime,demographic/admission
+BiLSTM,0,Unit_unknown,0.031531435,0.0050698332,Unit,demographic/admission
+XGBoost,1,HR,0.098435216,0.02350011,HR,value
+XGBoost,1,O2Sat,0.009745507,0.0023266112,O2Sat,value
+XGBoost,1,Temp,0.1521228,0.03631731,Temp,value
+XGBoost,1,SBP,0.011895907,0.002839991,SBP,value
+XGBoost,1,MAP,0.015921209,0.0038009787,MAP,value
+XGBoost,1,DBP,0.008336872,0.0019903183,DBP,value
+XGBoost,1,Resp,0.022829518,0.0054502464,Resp,value
+XGBoost,1,EtCO2,0.0125773335,0.0030026725,EtCO2,value
+XGBoost,1,BaseExcess,0.0,0.0,BaseExcess,value
+XGBoost,1,HCO3,0.0068167183,0.0016274016,HCO3,value
+XGBoost,1,FiO2,0.0110575715,0.0026398494,FiO2,value
+XGBoost,1,pH,0.0067176814,0.0016037578,pH,value
+XGBoost,1,PaCO2,0.022890734,0.0054648607,PaCO2,value
+XGBoost,1,SaO2,0.037992083,0.009070109,SaO2,value
+XGBoost,1,AST,0.022534138,0.005379728,AST,value
+XGBoost,1,BUN,0.084319964,0.020130279,BUN,value
+XGBoost,1,Alkalinephos,0.012880763,0.0030751124,Alkalinephos,value
+XGBoost,1,Calcium,0.016777039,0.0040052966,Calcium,value
+XGBoost,1,Chloride,0.011717639,0.0027974318,Chloride,value
+XGBoost,1,Creatinine,0.03763331,0.008984457,Creatinine,value
+XGBoost,1,Bilirubin_direct,0.014282443,0.0034097447,Bilirubin_direct,value
+XGBoost,1,Glucose,0.008318607,0.0019859576,Glucose,value
+XGBoost,1,Lactate,0.007823095,0.0018676607,Lactate,value
+XGBoost,1,Magnesium,0.012327551,0.00294304,Magnesium,value
+XGBoost,1,Phosphate,0.015312245,0.0036555966,Phosphate,value
+XGBoost,1,Potassium,0.030180326,0.0072051547,Potassium,value
+XGBoost,1,Bilirubin_total,0.044377852,0.010594627,Bilirubin_total,value
+XGBoost,1,TroponinI,0.011819673,0.002821791,TroponinI,value
+XGBoost,1,Hct,0.020774012,0.0049595213,Hct,value
+XGBoost,1,Hgb,0.02343435,0.005594642,Hgb,value
+XGBoost,1,PTT,0.046528477,0.01110806,PTT,value
+XGBoost,1,WBC,0.050829645,0.012134908,WBC,value
+XGBoost,1,Fibrinogen,0.0041722804,0.000996077,Fibrinogen,value
+XGBoost,1,Platelets,0.016928567,0.004041472,Platelets,value
+XGBoost,1,HR_m,0.001304032,0.00031132044,HR,measured flag
+XGBoost,1,O2Sat_m,0.0,0.0,O2Sat,measured flag
+XGBoost,1,Temp_m,0.0028950486,0.0006911547,Temp,measured flag
+XGBoost,1,SBP_m,0.006733716,0.0016075859,SBP,measured flag
+XGBoost,1,MAP_m,0.00034270878,8.18172e-05,MAP,measured flag
+XGBoost,1,DBP_m,0.0003446789,8.2287545e-05,DBP,measured flag
+XGBoost,1,Resp_m,0.009446168,0.002255148,Resp,measured flag
+XGBoost,1,EtCO2_m,0.031813744,0.007595112,EtCO2,measured flag
+XGBoost,1,BaseExcess_m,0.0,0.0,BaseExcess,measured flag
+XGBoost,1,HCO3_m,0.0,0.0,HCO3,measured flag
+XGBoost,1,FiO2_m,0.004452513,0.0010629788,FiO2,measured flag
+XGBoost,1,pH_m,0.0,0.0,pH,measured flag
+XGBoost,1,PaCO2_m,0.0,0.0,PaCO2,measured flag
+XGBoost,1,SaO2_m,0.0,0.0,SaO2,measured flag
+XGBoost,1,AST_m,0.0,0.0,AST,measured flag
+XGBoost,1,BUN_m,0.0,0.0,BUN,measured flag
+XGBoost,1,Alkalinephos_m,0.0,0.0,Alkalinephos,measured flag
+XGBoost,1,Calcium_m,0.0,0.0,Calcium,measured flag
+XGBoost,1,Chloride_m,0.0,0.0,Chloride,measured flag
+XGBoost,1,Creatinine_m,0.0,0.0,Creatinine,measured flag
+XGBoost,1,Bilirubin_direct_m,0.0,0.0,Bilirubin_direct,measured flag
+XGBoost,1,Glucose_m,0.0,0.0,Glucose,measured flag
+XGBoost,1,Lactate_m,0.0002592832,6.190044e-05,Lactate,measured flag
+XGBoost,1,Magnesium_m,0.0,0.0,Magnesium,measured flag
+XGBoost,1,Phosphate_m,0.0,0.0,Phosphate,measured flag
+XGBoost,1,Potassium_m,0.0,0.0,Potassium,measured flag
+XGBoost,1,Bilirubin_total_m,0.0,0.0,Bilirubin_total,measured flag
+XGBoost,1,TroponinI_m,0.0,0.0,TroponinI,measured flag
+XGBoost,1,Hct_m,0.0,0.0,Hct,measured flag
+XGBoost,1,Hgb_m,0.0,0.0,Hgb,measured flag
+XGBoost,1,PTT_m,0.0,0.0,PTT,measured flag
+XGBoost,1,WBC_m,0.0,0.0,WBC,measured flag
+XGBoost,1,Fibrinogen_m,0.0,0.0,Fibrinogen,measured flag
+XGBoost,1,Platelets_m,0.0,0.0,Platelets,measured flag
+XGBoost,1,HR_dt,0.0044883178,0.0010715267,HR,time since measured
+XGBoost,1,O2Sat_dt,0.001646275,0.00039302645,O2Sat,time since measured
+XGBoost,1,Temp_dt,0.02647621,0.006320846,Temp,time since measured
+XGBoost,1,SBP_dt,0.054327402,0.012969951,SBP,time since measured
+XGBoost,1,MAP_dt,0.0012262433,0.00029274944,MAP,time since measured
+XGBoost,1,DBP_dt,0.023567703,0.005626478,DBP,time since measured
+XGBoost,1,Resp_dt,0.023131683,0.0055223843,Resp,time since measured
+XGBoost,1,EtCO2_dt,0.085184634,0.020336708,EtCO2,time since measured
+XGBoost,1,BaseExcess_dt,0.011201815,0.0026742856,BaseExcess,time since measured
+XGBoost,1,HCO3_dt,0.025995072,0.0062059807,HCO3,time since measured
+XGBoost,1,FiO2_dt,0.2837241,0.06773539,FiO2,time since measured
+XGBoost,1,pH_dt,0.029722875,0.0070959446,pH,time since measured
+XGBoost,1,PaCO2_dt,0.044901967,0.010719753,PaCO2,time since measured
+XGBoost,1,SaO2_dt,0.04259457,0.010168892,SaO2,time since measured
+XGBoost,1,AST_dt,0.038996696,0.009309947,AST,time since measured
+XGBoost,1,BUN_dt,0.004724876,0.0011280018,BUN,time since measured
+XGBoost,1,Alkalinephos_dt,0.005891756,0.001406579,Alkalinephos,time since measured
+XGBoost,1,Calcium_dt,0.0118833,0.002836981,Calcium,time since measured
+XGBoost,1,Chloride_dt,0.023784533,0.0056782435,Chloride,time since measured
+XGBoost,1,Creatinine_dt,0.020403935,0.0048711705,Creatinine,time since measured
+XGBoost,1,Bilirubin_direct_dt,0.0009129988,0.00021796642,Bilirubin_direct,time since measured
+XGBoost,1,Glucose_dt,0.040339068,0.00963042,Glucose,time since measured
+XGBoost,1,Lactate_dt,0.11049768,0.026379865,Lactate,time since measured
+XGBoost,1,Magnesium_dt,0.014623434,0.003491152,Magnesium,time since measured
+XGBoost,1,Phosphate_dt,0.03663077,0.008745112,Phosphate,time since measured
+XGBoost,1,Potassium_dt,0.018194562,0.004343712,Potassium,time since measured
+XGBoost,1,Bilirubin_total_dt,0.023706306,0.0056595677,Bilirubin_total,time since measured
+XGBoost,1,TroponinI_dt,0.037118744,0.008861611,TroponinI,time since measured
+XGBoost,1,Hct_dt,0.03569507,0.008521726,Hct,time since measured
+XGBoost,1,Hgb_dt,0.016650641,0.003975121,Hgb,time since measured
+XGBoost,1,PTT_dt,0.03997594,0.009543729,PTT,time since measured
+XGBoost,1,WBC_dt,0.007887959,0.0018831461,WBC,time since measured
+XGBoost,1,Fibrinogen_dt,0.010512377,0.0025096913,Fibrinogen,time since measured
+XGBoost,1,Platelets_dt,0.048030734,0.011466704,Platelets,time since measured
+XGBoost,1,Age,0.0372959,0.008903904,Age,demographic/admission
+XGBoost,1,Gender,0.015519835,0.003705156,Gender,demographic/admission
+XGBoost,1,Unit1,0.012637026,0.0030169233,Unit,demographic/admission
+XGBoost,1,Unit2,0.087525204,0.020895489,Unit,demographic/admission
+XGBoost,1,HospAdmTime,0.30704293,0.07330245,HospAdmTime,demographic/admission
+XGBoost,1,Unit_unknown,0.0248911,0.005942422,Unit,demographic/admission
+XGBoost,1,HR_mean6,0.043821592,0.010461827,HR,trend
+XGBoost,1,HR_mean24,0.039873976,0.009519386,HR,trend
+XGBoost,1,HR_diff6,0.035839483,0.008556204,HR,trend
+XGBoost,1,O2Sat_mean6,0.034067795,0.008133236,O2Sat,trend
+XGBoost,1,O2Sat_mean24,0.02316822,0.0055311066,O2Sat,trend
+XGBoost,1,O2Sat_diff6,0.017467747,0.0041701943,O2Sat,trend
+XGBoost,1,Temp_mean6,0.049487308,0.011814442,Temp,trend
+XGBoost,1,Temp_mean24,0.056406144,0.013466223,Temp,trend
+XGBoost,1,Temp_diff6,0.023499027,0.0056100828,Temp,trend
+XGBoost,1,SBP_mean6,0.0068920976,0.0016453974,SBP,trend
+XGBoost,1,SBP_mean24,0.023112189,0.0055177305,SBP,trend
+XGBoost,1,SBP_diff6,0.0074350657,0.0017750239,SBP,trend
+XGBoost,1,MAP_mean6,0.01717756,0.004100916,MAP,trend
+XGBoost,1,MAP_mean24,0.028606234,0.006829361,MAP,trend
+XGBoost,1,MAP_diff6,0.003838575,0.00091640913,MAP,trend
+XGBoost,1,DBP_mean6,0.010661605,0.0025453176,DBP,trend
+XGBoost,1,DBP_mean24,0.012899733,0.0030796411,DBP,trend
+XGBoost,1,DBP_diff6,0.002805998,0.00066989503,DBP,trend
+XGBoost,1,Resp_mean6,0.030672086,0.007322556,Resp,trend
+XGBoost,1,Resp_mean24,0.09872149,0.023568453,Resp,trend
+XGBoost,1,Resp_diff6,0.008376205,0.0019997086,Resp,trend
+XGBoost,1,Lactate_mean6,0.09991457,0.023853287,Lactate,trend
+XGBoost,1,Lactate_mean24,0.12583275,0.03004091,Lactate,trend
+XGBoost,1,Lactate_diff6,0.0029680217,0.000708576,Lactate,trend
+XGBoost,1,WBC_mean6,0.05594517,0.013356172,WBC,trend
+XGBoost,1,WBC_mean24,0.032584164,0.0077790394,WBC,trend
+XGBoost,1,WBC_diff6,0.05062356,0.012085707,WBC,trend
+XGBoost,1,Creatinine_mean6,0.031781375,0.0075873844,Creatinine,trend
+XGBoost,1,Creatinine_mean24,0.08250957,0.019698072,Creatinine,trend
+XGBoost,1,Creatinine_diff6,0.006874701,0.0016412442,Creatinine,trend
+XGBoost,1,Platelets_mean6,0.0144657865,0.0034535157,Platelets,trend
+XGBoost,1,Platelets_mean24,0.05879316,0.014036092,Platelets,trend
+XGBoost,1,Platelets_diff6,0.022514604,0.005375065,Platelets,trend
+XGBoost,1,Bilirubin_total_mean6,0.060765788,0.01450703,Bilirubin_total,trend
+XGBoost,1,Bilirubin_total_mean24,0.05096659,0.012167601,Bilirubin_total,trend
+XGBoost,1,Bilirubin_total_diff6,0.011311658,0.002700509,Bilirubin_total,trend
+XGBoost,1,BUN_mean6,0.049797855,0.011888581,BUN,trend
+XGBoost,1,BUN_mean24,0.026573872,0.0063441615,BUN,trend
+XGBoost,1,BUN_diff6,0.03818174,0.009115387,BUN,trend
+XGBoost,1,pH_mean6,0.030423807,0.007263283,pH,trend
+XGBoost,1,pH_mean24,0.030706692,0.0073308176,pH,trend
+XGBoost,1,pH_diff6,0.004663282,0.0011132971,pH,trend
+XGBoost,1,HCO3_mean6,0.0041144206,0.0009822637,HCO3,trend
+XGBoost,1,HCO3_mean24,0.014993165,0.0035794203,HCO3,trend
+XGBoost,1,HCO3_diff6,0.0032486892,0.0007755817,HCO3,trend
+XGBoost,1,Glucose_mean6,0.016603692,0.0039639124,Glucose,trend
+XGBoost,1,Glucose_mean24,0.028168716,0.0067249094,Glucose,trend
+XGBoost,1,Glucose_diff6,0.0010903667,0.00026031068,Glucose,trend
+BiLSTM,1,HR,0.25493708,0.049126323,HR,value
+BiLSTM,1,O2Sat,0.06730293,0.01296926,O2Sat,value
+BiLSTM,1,Temp,0.1762571,0.03396471,Temp,value
+BiLSTM,1,SBP,0.03765987,0.007257049,SBP,value
+BiLSTM,1,MAP,0.09683394,0.018659879,MAP,value
+BiLSTM,1,DBP,0.02711916,0.0052258563,DBP,value
+BiLSTM,1,Resp,0.22966331,0.044256072,Resp,value
+BiLSTM,1,EtCO2,0.0012185631,0.00023481685,EtCO2,value
+BiLSTM,1,BaseExcess,0.030591583,0.0058949916,BaseExcess,value
+BiLSTM,1,HCO3,0.024673076,0.0047544967,HCO3,value
+BiLSTM,1,FiO2,0.03074922,0.0059253685,FiO2,value
+BiLSTM,1,pH,0.030187642,0.005817152,pH,value
+BiLSTM,1,PaCO2,0.019882666,0.0038313856,PaCO2,value
+BiLSTM,1,SaO2,0.011644748,0.0022439405,SaO2,value
+BiLSTM,1,AST,0.0021854676,0.00042113915,AST,value
+BiLSTM,1,BUN,0.111306764,0.02144879,BUN,value
+BiLSTM,1,Alkalinephos,0.013559135,0.0026128425,Alkalinephos,value
+BiLSTM,1,Calcium,0.01980478,0.003816377,Calcium,value
+BiLSTM,1,Chloride,0.046095464,0.008882586,Chloride,value
+BiLSTM,1,Creatinine,0.06892423,0.013281685,Creatinine,value
+BiLSTM,1,Bilirubin_direct,0.00030270385,5.8330967e-05,Bilirubin_direct,value
+BiLSTM,1,Glucose,0.047170863,0.009089815,Glucose,value
+BiLSTM,1,Lactate,0.009241008,0.0017807403,Lactate,value
+BiLSTM,1,Magnesium,0.061660748,0.011882013,Magnesium,value
+BiLSTM,1,Phosphate,0.015852667,0.0030548056,Phosphate,value
+BiLSTM,1,Potassium,0.09489531,0.018286306,Potassium,value
+BiLSTM,1,Bilirubin_total,0.0051929327,0.001000677,Bilirubin_total,value
+BiLSTM,1,TroponinI,0.0051050265,0.0009837375,TroponinI,value
+BiLSTM,1,Hct,0.054134235,0.010431656,Hct,value
+BiLSTM,1,Hgb,0.09668191,0.018630583,Hgb,value
+BiLSTM,1,PTT,0.04799622,0.009248861,PTT,value
+BiLSTM,1,WBC,0.119976915,0.023119526,WBC,value
+BiLSTM,1,Fibrinogen,0.010483654,0.002020198,Fibrinogen,value
+BiLSTM,1,Platelets,0.018497584,0.0035644807,Platelets,value
+BiLSTM,1,HR_m,0.035488266,0.0068385815,HR,measured flag
+BiLSTM,1,O2Sat_m,0.054851722,0.010569915,O2Sat,measured flag
+BiLSTM,1,Temp_m,0.06083076,0.011722075,Temp,measured flag
+BiLSTM,1,SBP_m,0.07448584,0.014353406,SBP,measured flag
+BiLSTM,1,MAP_m,0.042186465,0.008129323,MAP,measured flag
+BiLSTM,1,DBP_m,0.04044216,0.007793196,DBP,measured flag
+BiLSTM,1,Resp_m,0.06968247,0.013427798,Resp,measured flag
+BiLSTM,1,EtCO2_m,0.0082297865,0.0015858781,EtCO2,measured flag
+BiLSTM,1,BaseExcess_m,0.0054283314,0.0010460383,BaseExcess,measured flag
+BiLSTM,1,HCO3_m,0.006224583,0.0011994758,HCO3,measured flag
+BiLSTM,1,FiO2_m,0.025962224,0.005002915,FiO2,measured flag
+BiLSTM,1,pH_m,0.0076452247,0.0014732332,pH,measured flag
+BiLSTM,1,PaCO2_m,0.007358939,0.001418066,PaCO2,measured flag
+BiLSTM,1,SaO2_m,0.007632143,0.0014707124,SaO2,measured flag
+BiLSTM,1,AST_m,0.005818085,0.0011211437,AST,measured flag
+BiLSTM,1,BUN_m,0.006229074,0.0012003413,BUN,measured flag
+BiLSTM,1,Alkalinephos_m,0.0014595357,0.00028125223,Alkalinephos,measured flag
+BiLSTM,1,Calcium_m,0.005490049,0.0010579312,Calcium,measured flag
+BiLSTM,1,Chloride_m,0.0042452225,0.0008180535,Chloride,measured flag
+BiLSTM,1,Creatinine_m,0.01780583,0.0034311796,Creatinine,measured flag
+BiLSTM,1,Bilirubin_direct_m,0.00031798935,6.127648e-05,Bilirubin_direct,measured flag
+BiLSTM,1,Glucose_m,0.04474747,0.008622828,Glucose,measured flag
+BiLSTM,1,Lactate_m,0.013241559,0.0025516457,Lactate,measured flag
+BiLSTM,1,Magnesium_m,0.0032354181,0.0006234644,Magnesium,measured flag
+BiLSTM,1,Phosphate_m,0.007471249,0.001439708,Phosphate,measured flag
+BiLSTM,1,Potassium_m,0.009786323,0.0018858223,Potassium,measured flag
+BiLSTM,1,Bilirubin_total_m,0.001047257,0.0002018062,Bilirubin_total,measured flag
+BiLSTM,1,TroponinI_m,0.0026857543,0.0005175443,TroponinI,measured flag
+BiLSTM,1,Hct_m,0.0038572648,0.00074329413,Hct,measured flag
+BiLSTM,1,Hgb_m,0.00695283,0.0013398089,Hgb,measured flag
+BiLSTM,1,PTT_m,0.0023636348,0.00045547192,PTT,measured flag
+BiLSTM,1,WBC_m,0.006144025,0.0011839523,WBC,measured flag
+BiLSTM,1,Fibrinogen_m,0.000816356,0.00015731163,Fibrinogen,measured flag
+BiLSTM,1,Platelets_m,0.006802895,0.0013109165,Platelets,measured flag
+BiLSTM,1,HR_dt,0.037003234,0.0071305153,HR,time since measured
+BiLSTM,1,O2Sat_dt,0.03330657,0.006418169,O2Sat,time since measured
+BiLSTM,1,Temp_dt,0.04222553,0.008136851,Temp,time since measured
+BiLSTM,1,SBP_dt,0.13264927,0.025561487,SBP,time since measured
+BiLSTM,1,MAP_dt,0.058063876,0.011188896,MAP,time since measured
+BiLSTM,1,DBP_dt,0.079535805,0.015326533,DBP,time since measured
+BiLSTM,1,Resp_dt,0.058108013,0.011197402,Resp,time since measured
+BiLSTM,1,EtCO2_dt,0.064865254,0.012499521,EtCO2,time since measured
+BiLSTM,1,BaseExcess_dt,0.01659465,0.0031977857,BaseExcess,time since measured
+BiLSTM,1,HCO3_dt,0.040265985,0.007759247,HCO3,time since measured
+BiLSTM,1,FiO2_dt,0.23544566,0.04537033,FiO2,time since measured
+BiLSTM,1,pH_dt,0.06508027,0.012540954,pH,time since measured
+BiLSTM,1,PaCO2_dt,0.06659202,0.012832269,PaCO2,time since measured
+BiLSTM,1,SaO2_dt,0.055756334,0.010744234,SaO2,time since measured
+BiLSTM,1,AST_dt,0.03733411,0.007194275,AST,time since measured
+BiLSTM,1,BUN_dt,0.07321239,0.014108012,BUN,time since measured
+BiLSTM,1,Alkalinephos_dt,0.08342435,0.016075855,Alkalinephos,time since measured
+BiLSTM,1,Calcium_dt,0.09574974,0.018450955,Calcium,time since measured
+BiLSTM,1,Chloride_dt,0.04630947,0.008923825,Chloride,time since measured
+BiLSTM,1,Creatinine_dt,0.093087316,0.017937906,Creatinine,time since measured
+BiLSTM,1,Bilirubin_direct_dt,0.020656338,0.0039804718,Bilirubin_direct,time since measured
+BiLSTM,1,Glucose_dt,0.036045495,0.0069459593,Glucose,time since measured
+BiLSTM,1,Lactate_dt,0.061326675,0.011817638,Lactate,time since measured
+BiLSTM,1,Magnesium_dt,0.08188081,0.015778415,Magnesium,time since measured
+BiLSTM,1,Phosphate_dt,0.14984299,0.028874714,Phosphate,time since measured
+BiLSTM,1,Potassium_dt,0.038228806,0.007366683,Potassium,time since measured
+BiLSTM,1,Bilirubin_total_dt,0.095589295,0.018420037,Bilirubin_total,time since measured
+BiLSTM,1,TroponinI_dt,0.085049696,0.016389059,TroponinI,time since measured
+BiLSTM,1,Hct_dt,0.08027963,0.015469869,Hct,time since measured
+BiLSTM,1,Hgb_dt,0.06650535,0.012815567,Hgb,time since measured
+BiLSTM,1,PTT_dt,0.036465377,0.0070268703,PTT,time since measured
+BiLSTM,1,WBC_dt,0.062274363,0.012000256,WBC,time since measured
+BiLSTM,1,Fibrinogen_dt,0.039967954,0.0077018165,Fibrinogen,time since measured
+BiLSTM,1,Platelets_dt,0.03598091,0.0069335136,Platelets,time since measured
+BiLSTM,1,Age,0.051802702,0.00998237,Age,demographic/admission
+BiLSTM,1,Gender,0.06592336,0.012703418,Gender,demographic/admission
+BiLSTM,1,Unit1,0.033405278,0.00643719,Unit,demographic/admission
+BiLSTM,1,Unit2,0.121170565,0.023349542,Unit,demographic/admission
+BiLSTM,1,HospAdmTime,0.09557452,0.01841719,HospAdmTime,demographic/admission
+BiLSTM,1,Unit_unknown,0.032084208,0.0061826203,Unit,demographic/admission
+XGBoost,2,HR,0.05945158,0.01719576,HR,value
+XGBoost,2,O2Sat,0.0078251315,0.002263339,O2Sat,value
+XGBoost,2,Temp,0.13000269,0.037601944,Temp,value
+XGBoost,2,SBP,0.006593149,0.0019070008,SBP,value
+XGBoost,2,MAP,0.018576054,0.005372933,MAP,value
+XGBoost,2,DBP,0.0041402997,0.0011975393,DBP,value
+XGBoost,2,Resp,0.020523377,0.005936176,Resp,value
+XGBoost,2,EtCO2,0.0062745446,0.0018148477,EtCO2,value
+XGBoost,2,BaseExcess,0.035820898,0.010360828,BaseExcess,value
+XGBoost,2,HCO3,0.0075140023,0.002173348,HCO3,value
+XGBoost,2,FiO2,0.0153313605,0.004434439,FiO2,value
+XGBoost,2,pH,0.015114382,0.00437168,pH,value
+XGBoost,2,PaCO2,0.011926613,0.0034496505,PaCO2,value
+XGBoost,2,SaO2,0.009587534,0.0027730959,SaO2,value
+XGBoost,2,AST,0.027683845,0.008007268,AST,value
+XGBoost,2,BUN,0.073587455,0.021284416,BUN,value
+XGBoost,2,Alkalinephos,0.005575569,0.0016126761,Alkalinephos,value
+XGBoost,2,Calcium,0.014192873,0.004105143,Calcium,value
+XGBoost,2,Chloride,0.012106197,0.0035015934,Chloride,value
+XGBoost,2,Creatinine,0.009827128,0.0028423958,Creatinine,value
+XGBoost,2,Bilirubin_direct,0.02490131,0.0072024483,Bilirubin_direct,value
+XGBoost,2,Glucose,0.011697102,0.003383267,Glucose,value
+XGBoost,2,Lactate,0.0066791237,0.001931868,Lactate,value
+XGBoost,2,Magnesium,0.0049945386,0.001444619,Magnesium,value
+XGBoost,2,Phosphate,0.02041436,0.0059046443,Phosphate,value
+XGBoost,2,Potassium,0.028254263,0.008172256,Potassium,value
+XGBoost,2,Bilirubin_total,0.03237236,0.009363373,Bilirubin_total,value
+XGBoost,2,TroponinI,0.0087461,0.0025297196,TroponinI,value
+XGBoost,2,Hct,0.0146758845,0.004244849,Hct,value
+XGBoost,2,Hgb,0.028547741,0.008257141,Hgb,value
+XGBoost,2,PTT,0.02936779,0.0084943315,PTT,value
+XGBoost,2,WBC,0.052441962,0.0151683,WBC,value
+XGBoost,2,Fibrinogen,0.0034991852,0.0010121034,Fibrinogen,value
+XGBoost,2,Platelets,0.018432716,0.005331474,Platelets,value
+XGBoost,2,HR_m,3.0920655e-05,8.9434825e-06,HR,measured flag
+XGBoost,2,O2Sat_m,0.0,0.0,O2Sat,measured flag
+XGBoost,2,Temp_m,0.0030128798,0.0008714446,Temp,measured flag
+XGBoost,2,SBP_m,0.0022810278,0.00065976393,SBP,measured flag
+XGBoost,2,MAP_m,0.0,0.0,MAP,measured flag
+XGBoost,2,DBP_m,0.014483878,0.0041893134,DBP,measured flag
+XGBoost,2,Resp_m,0.0033604244,0.0009719683,Resp,measured flag
+XGBoost,2,EtCO2_m,0.0055461163,0.0016041573,EtCO2,measured flag
+XGBoost,2,BaseExcess_m,0.0,0.0,BaseExcess,measured flag
+XGBoost,2,HCO3_m,0.0,0.0,HCO3,measured flag
+XGBoost,2,FiO2_m,0.017298631,0.005003452,FiO2,measured flag
+XGBoost,2,pH_m,0.0,0.0,pH,measured flag
+XGBoost,2,PaCO2_m,0.0,0.0,PaCO2,measured flag
+XGBoost,2,SaO2_m,0.0,0.0,SaO2,measured flag
+XGBoost,2,AST_m,0.0,0.0,AST,measured flag
+XGBoost,2,BUN_m,0.0,0.0,BUN,measured flag
+XGBoost,2,Alkalinephos_m,0.0,0.0,Alkalinephos,measured flag
+XGBoost,2,Calcium_m,0.0,0.0,Calcium,measured flag
+XGBoost,2,Chloride_m,0.0,0.0,Chloride,measured flag
+XGBoost,2,Creatinine_m,0.0,0.0,Creatinine,measured flag
+XGBoost,2,Bilirubin_direct_m,0.0,0.0,Bilirubin_direct,measured flag
+XGBoost,2,Glucose_m,0.0,0.0,Glucose,measured flag
+XGBoost,2,Lactate_m,0.0006601495,0.00019094147,Lactate,measured flag
+XGBoost,2,Magnesium_m,0.0,0.0,Magnesium,measured flag
+XGBoost,2,Phosphate_m,0.0,0.0,Phosphate,measured flag
+XGBoost,2,Potassium_m,0.0,0.0,Potassium,measured flag
+XGBoost,2,Bilirubin_total_m,0.0,0.0,Bilirubin_total,measured flag
+XGBoost,2,TroponinI_m,0.0,0.0,TroponinI,measured flag
+XGBoost,2,Hct_m,0.0,0.0,Hct,measured flag
+XGBoost,2,Hgb_m,0.0,0.0,Hgb,measured flag
+XGBoost,2,PTT_m,0.0,0.0,PTT,measured flag
+XGBoost,2,WBC_m,0.0,0.0,WBC,measured flag
+XGBoost,2,Fibrinogen_m,0.0,0.0,Fibrinogen,measured flag
+XGBoost,2,Platelets_m,0.0,0.0,Platelets,measured flag
+XGBoost,2,HR_dt,0.001952467,0.0005647311,HR,time since measured
+XGBoost,2,O2Sat_dt,0.0008787235,0.00025416177,O2Sat,time since measured
+XGBoost,2,Temp_dt,0.03491402,0.0100985225,Temp,time since measured
+XGBoost,2,SBP_dt,0.05165211,0.014939844,SBP,time since measured
+XGBoost,2,MAP_dt,0.0011378609,0.0003291146,MAP,time since measured
+XGBoost,2,DBP_dt,0.008188325,0.002368389,DBP,time since measured
+XGBoost,2,Resp_dt,0.02963781,0.008572432,Resp,time since measured
+XGBoost,2,EtCO2_dt,0.112590335,0.0325656,EtCO2,time since measured
+XGBoost,2,BaseExcess_dt,0.016599745,0.004801306,BaseExcess,time since measured
+XGBoost,2,HCO3_dt,0.030456437,0.008809212,HCO3,time since measured
+XGBoost,2,FiO2_dt,0.13873258,0.040126976,FiO2,time since measured
+XGBoost,2,pH_dt,0.030018715,0.008682606,pH,time since measured
+XGBoost,2,PaCO2_dt,0.050530538,0.01461544,PaCO2,time since measured
+XGBoost,2,SaO2_dt,0.021141635,0.006115001,SaO2,time since measured
+XGBoost,2,AST_dt,0.02365703,0.006842553,AST,time since measured
+XGBoost,2,BUN_dt,0.016233206,0.0046952884,BUN,time since measured
+XGBoost,2,Alkalinephos_dt,0.01446192,0.004182962,Alkalinephos,time since measured
+XGBoost,2,Calcium_dt,0.0131023945,0.0037897332,Calcium,time since measured
+XGBoost,2,Chloride_dt,0.024112174,0.0069741993,Chloride,time since measured
+XGBoost,2,Creatinine_dt,0.008987093,0.0025994247,Creatinine,time since measured
+XGBoost,2,Bilirubin_direct_dt,0.0015116885,0.00043724038,Bilirubin_direct,time since measured
+XGBoost,2,Glucose_dt,0.033220135,0.0096085835,Glucose,time since measured
+XGBoost,2,Lactate_dt,0.039234605,0.0113482075,Lactate,time since measured
+XGBoost,2,Magnesium_dt,0.0028487057,0.0008239589,Magnesium,time since measured
+XGBoost,2,Phosphate_dt,0.020159442,0.005830912,Phosphate,time since measured
+XGBoost,2,Potassium_dt,0.006368498,0.0018420226,Potassium,time since measured
+XGBoost,2,Bilirubin_total_dt,0.016170353,0.0046771085,Bilirubin_total,time since measured
+XGBoost,2,TroponinI_dt,0.024438068,0.007068461,TroponinI,time since measured
+XGBoost,2,Hct_dt,0.03823455,0.011058952,Hct,time since measured
+XGBoost,2,Hgb_dt,0.012491932,0.0036131633,Hgb,time since measured
+XGBoost,2,PTT_dt,0.047862872,0.013843845,PTT,time since measured
+XGBoost,2,WBC_dt,0.0056661167,0.0016388661,WBC,time since measured
+XGBoost,2,Fibrinogen_dt,0.0032382417,0.0009366282,Fibrinogen,time since measured
+XGBoost,2,Platelets_dt,0.035150096,0.010166804,Platelets,time since measured
+XGBoost,2,Age,0.037534114,0.010856357,Age,demographic/admission
+XGBoost,2,Gender,0.00900115,0.0026034904,Gender,demographic/admission
+XGBoost,2,Unit1,0.005043137,0.0014586756,Unit,demographic/admission
+XGBoost,2,Unit2,0.05740817,0.016604723,Unit,demographic/admission
+XGBoost,2,HospAdmTime,0.3204432,0.09268491,HospAdmTime,demographic/admission
+XGBoost,2,Unit_unknown,0.021445295,0.0062028314,Unit,demographic/admission
+XGBoost,2,HR_mean6,0.023357036,0.006755783,HR,trend
+XGBoost,2,HR_mean24,0.050321106,0.014554864,HR,trend
+XGBoost,2,HR_diff6,0.042154334,0.012192709,HR,trend
+XGBoost,2,O2Sat_mean6,0.017073749,0.004938407,O2Sat,trend
+XGBoost,2,O2Sat_mean24,0.029609941,0.008564372,O2Sat,trend
+XGBoost,2,O2Sat_diff6,0.019580254,0.005663388,O2Sat,trend
+XGBoost,2,Temp_mean6,0.05127837,0.014831743,Temp,trend
+XGBoost,2,Temp_mean24,0.038979612,0.011274453,Temp,trend
+XGBoost,2,Temp_diff6,0.03268723,0.009454446,Temp,trend
+XGBoost,2,SBP_mean6,0.0062692673,0.0018133213,SBP,trend
+XGBoost,2,SBP_mean24,0.0105789555,0.0030598545,SBP,trend
+XGBoost,2,SBP_diff6,0.005238315,0.0015151289,SBP,trend
+XGBoost,2,MAP_mean6,0.008492911,0.0024564874,MAP,trend
+XGBoost,2,MAP_mean24,0.014160184,0.004095688,MAP,trend
+XGBoost,2,MAP_diff6,0.002521573,0.00072933914,MAP,trend
+XGBoost,2,DBP_mean6,0.0095675215,0.0027673075,DBP,trend
+XGBoost,2,DBP_mean24,0.012538714,0.0036266944,DBP,trend
+XGBoost,2,DBP_diff6,0.0020685603,0.00059830985,DBP,trend
+XGBoost,2,Resp_mean6,0.036085453,0.010437347,Resp,trend
+XGBoost,2,Resp_mean24,0.10656949,0.030824132,Resp,trend
+XGBoost,2,Resp_diff6,0.0039286697,0.0011363274,Resp,trend
+XGBoost,2,Lactate_mean6,0.10365246,0.029980412,Lactate,trend
+XGBoost,2,Lactate_mean24,0.10190564,0.02947516,Lactate,trend
+XGBoost,2,Lactate_diff6,0.009563628,0.0027661812,Lactate,trend
+XGBoost,2,WBC_mean6,0.027495857,0.007952895,WBC,trend
+XGBoost,2,WBC_mean24,0.018870467,0.005458089,WBC,trend
+XGBoost,2,WBC_diff6,0.044943336,0.0129994,WBC,trend
+XGBoost,2,Creatinine_mean6,0.009979574,0.0028864895,Creatinine,trend
+XGBoost,2,Creatinine_mean24,0.041597083,0.01203153,Creatinine,trend
+XGBoost,2,Creatinine_diff6,0.00409456,0.0011843095,Creatinine,trend
+XGBoost,2,Platelets_mean6,0.003508732,0.0010148648,Platelets,trend
+XGBoost,2,Platelets_mean24,0.045614447,0.013193511,Platelets,trend
+XGBoost,2,Platelets_diff6,0.013729056,0.0039709886,Platelets,trend
+XGBoost,2,Bilirubin_total_mean6,0.048087034,0.013908681,Bilirubin_total,trend
+XGBoost,2,Bilirubin_total_mean24,0.05716056,0.016533107,Bilirubin_total,trend
+XGBoost,2,Bilirubin_total_diff6,0.007866594,0.0022753316,Bilirubin_total,trend
+XGBoost,2,BUN_mean6,0.0545723,0.015784478,BUN,trend
+XGBoost,2,BUN_mean24,0.021844627,0.0063183345,BUN,trend
+XGBoost,2,BUN_diff6,0.031487584,0.009107461,BUN,trend
+XGBoost,2,pH_mean6,0.018801434,0.005438122,pH,trend
+XGBoost,2,pH_mean24,0.028462304,0.00823243,pH,trend
+XGBoost,2,pH_diff6,0.008375116,0.0024224163,pH,trend
+XGBoost,2,HCO3_mean6,0.0070186867,0.0020300832,HCO3,trend
+XGBoost,2,HCO3_mean24,0.006846761,0.0019803555,HCO3,trend
+XGBoost,2,HCO3_diff6,0.002405941,0.0006958938,HCO3,trend
+XGBoost,2,Glucose_mean6,0.011609304,0.0033578721,Glucose,trend
+XGBoost,2,Glucose_mean24,0.012138158,0.0035108377,Glucose,trend
+XGBoost,2,Glucose_diff6,0.002838434,0.0008209879,Glucose,trend
+BiLSTM,2,HR,0.26275113,0.04376687,HR,value
+BiLSTM,2,O2Sat,0.05542026,0.009231441,O2Sat,value
+BiLSTM,2,Temp,0.22835106,0.038036797,Temp,value
+BiLSTM,2,SBP,0.040760666,0.0067895683,SBP,value
+BiLSTM,2,MAP,0.13654278,0.022744147,MAP,value
+BiLSTM,2,DBP,0.04264202,0.0071029486,DBP,value
+BiLSTM,2,Resp,0.20705774,0.034489937,Resp,value
+BiLSTM,2,EtCO2,0.0062044193,0.0010334799,EtCO2,value
+BiLSTM,2,BaseExcess,0.03752247,0.006250177,BaseExcess,value
+BiLSTM,2,HCO3,0.03544564,0.0059042363,HCO3,value
+BiLSTM,2,FiO2,0.036226854,0.006034364,FiO2,value
+BiLSTM,2,pH,0.021963712,0.00365853,pH,value
+BiLSTM,2,PaCO2,0.01889358,0.0031471336,PaCO2,value
+BiLSTM,2,SaO2,0.010956841,0.0018250982,SaO2,value
+BiLSTM,2,AST,0.0068258834,0.0011369982,AST,value
+BiLSTM,2,BUN,0.14226015,0.023696497,BUN,value
+BiLSTM,2,Alkalinephos,0.009137243,0.001522005,Alkalinephos,value
+BiLSTM,2,Calcium,0.02783084,0.0046358267,Calcium,value
+BiLSTM,2,Chloride,0.042030454,0.007001079,Chloride,value
+BiLSTM,2,Creatinine,0.080911405,0.013477541,Creatinine,value
+BiLSTM,2,Bilirubin_direct,0.0008605455,0.00014334242,Bilirubin_direct,value
+BiLSTM,2,Glucose,0.05463361,0.009100406,Glucose,value
+BiLSTM,2,Lactate,0.015462667,0.0025756408,Lactate,value
+BiLSTM,2,Magnesium,0.06031328,0.010046478,Magnesium,value
+BiLSTM,2,Phosphate,0.018834578,0.0031373054,Phosphate,value
+BiLSTM,2,Potassium,0.09741558,0.016226668,Potassium,value
+BiLSTM,2,Bilirubin_total,0.00569266,0.00094823533,Bilirubin_total,value
+BiLSTM,2,TroponinI,0.00600223,0.000999801,TroponinI,value
+BiLSTM,2,Hct,0.045653284,0.0076045394,Hct,value
+BiLSTM,2,Hgb,0.08485076,0.014133724,Hgb,value
+BiLSTM,2,PTT,0.050201382,0.008362124,PTT,value
+BiLSTM,2,WBC,0.13068435,0.021768298,WBC,value
+BiLSTM,2,Fibrinogen,0.011405182,0.0018997792,Fibrinogen,value
+BiLSTM,2,Platelets,0.04789105,0.007977288,Platelets,value
+BiLSTM,2,HR_m,0.1181627,0.019682547,HR,measured flag
+BiLSTM,2,O2Sat_m,0.0657119,0.010945735,O2Sat,measured flag
+BiLSTM,2,Temp_m,0.108019866,0.01799304,Temp,measured flag
+BiLSTM,2,SBP_m,0.07929925,0.013209001,SBP,measured flag
+BiLSTM,2,MAP_m,0.050755266,0.008454385,MAP,measured flag
+BiLSTM,2,DBP_m,0.032871444,0.0054754484,DBP,measured flag
+BiLSTM,2,Resp_m,0.060973957,0.010156528,Resp,measured flag
+BiLSTM,2,EtCO2_m,0.008167668,0.0013605014,EtCO2,measured flag
+BiLSTM,2,BaseExcess_m,0.006782206,0.0011297227,BaseExcess,measured flag
+BiLSTM,2,HCO3_m,0.0031882662,0.00053107453,HCO3,measured flag
+BiLSTM,2,FiO2_m,0.05464289,0.009101952,FiO2,measured flag
+BiLSTM,2,pH_m,0.017863076,0.0029754809,pH,measured flag
+BiLSTM,2,PaCO2_m,0.0060995426,0.0010160104,PaCO2,measured flag
+BiLSTM,2,SaO2_m,0.011711412,0.0019507884,SaO2,measured flag
+BiLSTM,2,AST_m,0.0042777555,0.0007125525,AST,measured flag
+BiLSTM,2,BUN_m,0.0056112097,0.00093466806,BUN,measured flag
+BiLSTM,2,Alkalinephos_m,0.0025232306,0.00042029851,Alkalinephos,measured flag
+BiLSTM,2,Calcium_m,0.0062299753,0.0010377368,Calcium,measured flag
+BiLSTM,2,Chloride_m,0.008903806,0.0014831211,Chloride,measured flag
+BiLSTM,2,Creatinine_m,0.009245824,0.0015400915,Creatinine,measured flag
+BiLSTM,2,Bilirubin_direct_m,0.00047509346,7.913707e-05,Bilirubin_direct,measured flag
+BiLSTM,2,Glucose_m,0.030384095,0.005061127,Glucose,measured flag
+BiLSTM,2,Lactate_m,0.016232545,0.0027038807,Lactate,measured flag
+BiLSTM,2,Magnesium_m,0.005826755,0.00097057177,Magnesium,measured flag
+BiLSTM,2,Phosphate_m,0.008040776,0.0013393647,Phosphate,measured flag
+BiLSTM,2,Potassium_m,0.014396779,0.0023980942,Potassium,measured flag
+BiLSTM,2,Bilirubin_total_m,0.0045424476,0.00075664266,Bilirubin_total,measured flag
+BiLSTM,2,TroponinI_m,0.0020108898,0.0003349571,TroponinI,measured flag
+BiLSTM,2,Hct_m,0.00681835,0.0011357433,Hct,measured flag
+BiLSTM,2,Hgb_m,0.0073652696,0.0012268446,Hgb,measured flag
+BiLSTM,2,PTT_m,0.0027722635,0.0004617803,PTT,measured flag
+BiLSTM,2,WBC_m,0.00543924,0.0009060228,WBC,measured flag
+BiLSTM,2,Fibrinogen_m,0.0011623548,0.00019361528,Fibrinogen,measured flag
+BiLSTM,2,Platelets_m,0.005048217,0.00084088946,Platelets,measured flag
+BiLSTM,2,HR_dt,0.044312254,0.007381162,HR,time since measured
+BiLSTM,2,O2Sat_dt,0.0552614,0.009204978,O2Sat,time since measured
+BiLSTM,2,Temp_dt,0.06481424,0.01079621,Temp,time since measured
+BiLSTM,2,SBP_dt,0.11257682,0.018752098,SBP,time since measured
+BiLSTM,2,MAP_dt,0.03376429,0.0056241713,MAP,time since measured
+BiLSTM,2,DBP_dt,0.07035146,0.0117185535,DBP,time since measured
+BiLSTM,2,Resp_dt,0.063284226,0.010541353,Resp,time since measured
+BiLSTM,2,EtCO2_dt,0.056882076,0.009474937,EtCO2,time since measured
+BiLSTM,2,BaseExcess_dt,0.054046597,0.009002627,BaseExcess,time since measured
+BiLSTM,2,HCO3_dt,0.04727368,0.007874452,HCO3,time since measured
+BiLSTM,2,FiO2_dt,0.31593126,0.052625168,FiO2,time since measured
+BiLSTM,2,pH_dt,0.08502201,0.014162251,pH,time since measured
+BiLSTM,2,PaCO2_dt,0.06437979,0.010723843,PaCO2,time since measured
+BiLSTM,2,SaO2_dt,0.050855964,0.008471158,SaO2,time since measured
+BiLSTM,2,AST_dt,0.11298484,0.018820064,AST,time since measured
+BiLSTM,2,BUN_dt,0.0776266,0.012930386,BUN,time since measured
+BiLSTM,2,Alkalinephos_dt,0.08202468,0.01366298,Alkalinephos,time since measured
+BiLSTM,2,Calcium_dt,0.10938651,0.018220684,Calcium,time since measured
+BiLSTM,2,Chloride_dt,0.06737384,0.011222567,Chloride,time since measured
+BiLSTM,2,Creatinine_dt,0.07028613,0.011707672,Creatinine,time since measured
+BiLSTM,2,Bilirubin_direct_dt,0.03443273,0.0057355147,Bilirubin_direct,time since measured
+BiLSTM,2,Glucose_dt,0.06819175,0.011358808,Glucose,time since measured
+BiLSTM,2,Lactate_dt,0.069882564,0.011640449,Lactate,time since measured
+BiLSTM,2,Magnesium_dt,0.09194055,0.015314683,Magnesium,time since measured
+BiLSTM,2,Phosphate_dt,0.079561226,0.013252639,Phosphate,time since measured
+BiLSTM,2,Potassium_dt,0.08115938,0.013518847,Potassium,time since measured
+BiLSTM,2,Bilirubin_total_dt,0.08974605,0.014949141,Bilirubin_total,time since measured
+BiLSTM,2,TroponinI_dt,0.09348203,0.01557145,TroponinI,time since measured
+BiLSTM,2,Hct_dt,0.121691264,0.020270307,Hct,time since measured
+BiLSTM,2,Hgb_dt,0.05882845,0.009799148,Hgb,time since measured
+BiLSTM,2,PTT_dt,0.03917944,0.0065261815,PTT,time since measured
+BiLSTM,2,WBC_dt,0.10370005,0.01727348,WBC,time since measured
+BiLSTM,2,Fibrinogen_dt,0.06078735,0.010125445,Fibrinogen,time since measured
+BiLSTM,2,Platelets_dt,0.057415586,0.009563805,Platelets,time since measured
+BiLSTM,2,Age,0.065823816,0.010964377,Age,demographic/admission
+BiLSTM,2,Gender,0.07173126,0.01194839,Gender,demographic/admission
+BiLSTM,2,Unit1,0.037157755,0.006189426,Unit,demographic/admission
+BiLSTM,2,Unit2,0.15110484,0.025169771,Unit,demographic/admission
+BiLSTM,2,HospAdmTime,0.11581214,0.01929101,HospAdmTime,demographic/admission
+BiLSTM,2,Unit_unknown,0.022165557,0.003692152,Unit,demographic/admission

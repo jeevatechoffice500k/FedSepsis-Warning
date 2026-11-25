@@ -1,0 +1,154 @@
+Part A: hospital-level ensemble, one threshold per hospital at 80% patient sensitivity
+hospital          dim   group  n_patients  n_septic  auroc  auroc_sd  sens80  nonseptic_alarmed  episodes
+       A          age   50-64        1155        86  0.835     0.003   0.826              0.397     0.369
+       A          age   65-79        1395        90  0.789     0.009   0.781              0.414     0.362
+       A          age     80+         564        39  0.785     0.006   0.761              0.425     0.374
+       A          age     <50         858        47  0.832     0.004   0.830              0.457     0.417
+       A hospital_grp       A        3972       262  0.810     0.003   0.802              0.420     0.377
+       A          sex  female        1619       103  0.814     0.007   0.835              0.412     0.371
+       A          sex    male        2353       159  0.807     0.000   0.780              0.425     0.382
+       A         unit    MICU        1066       100  0.772     0.010   0.853              0.555     0.496
+       A         unit    SICU        1048        29  0.838     0.025   0.540              0.185     0.152
+       A         unit unknown        1858       133  0.798     0.001   0.820              0.483     0.432
+       B          age   50-64        1187        54  0.820     0.015   0.864              0.396     0.353
+       B          age   65-79        1311        55  0.783     0.007   0.745              0.439     0.380
+       B          age     80+         457        21  0.807     0.008   0.825              0.440     0.374
+       B          age     <50         985        38  0.840     0.005   0.789              0.378     0.339
+       B hospital_grp       B        3940       168  0.811     0.007   0.804              0.411     0.361
+       B          sex  female        1814        70  0.802     0.007   0.762              0.389     0.344
+       B          sex    male        2126        98  0.817     0.008   0.833              0.429     0.376
+       B         unit    MICU        1362        64  0.823     0.006   0.839              0.499     0.435
+       B         unit    SICU        1352        57  0.762     0.006   0.784              0.446     0.372
+       B         unit unknown        1226        47  0.852     0.009   0.780              0.275     0.262
+seed 0 A-MICU done
+seed 0 A-SICU done
+seed 0 A-unknown done
+seed 0 B-MICU done
+seed 0 B-SICU done
+seed 0 B-unknown done
+seed 1 A-MICU done
+seed 1 A-SICU done
+seed 1 A-unknown done
+seed 1 B-MICU done
+seed 1 B-SICU done
+seed 1 B-unknown done
+seed 2 A-MICU done
+seed 2 A-SICU done
+seed 2 A-unknown done
+seed 2 B-MICU done
+seed 2 B-SICU done
+seed 2 B-unknown done
+
+Part B: new-site conformal coverage by subgroup (pooled over 6 left-out sites x repeats)
+ alpha         method          dim   group  septic_per_seed  coverage  coverage_sd  nonseptic_alarmed  target  meets_target
+   0.1      fed_naive          age   50-64        13195.000     0.915        0.012              0.696     0.9          True
+   0.1      fed_naive          age   65-79        14135.667     0.871        0.030              0.739     0.9         False
+   0.1      fed_naive          age     80+         6525.000     0.896        0.021              0.728     0.9         False
+   0.1      fed_naive          age     <50         9158.000     0.908        0.010              0.686     0.9          True
+   0.1      fed_naive hospital_grp       A        25907.667     0.898        0.025              0.733     0.9         False
+   0.1      fed_naive hospital_grp       B        17106.000     0.894        0.003              0.692     0.9         False
+   0.1      fed_naive          sex  female        16371.000     0.873        0.011              0.682     0.9         False
+   0.1      fed_naive          sex    male        26642.667     0.911        0.017              0.737     0.9          True
+   0.1      fed_naive         unit    MICU        16466.000     0.903        0.019              0.713     0.9          True
+   0.1      fed_naive         unit    SICU         8775.333     0.912        0.015              0.794     0.9          True
+   0.1      fed_naive         unit unknown        17772.333     0.882        0.023              0.646     0.9         False
+   0.1     fed_robust          age   50-64        13195.000     0.958        0.009              0.791     0.9          True
+   0.1     fed_robust          age   65-79        14135.667     0.934        0.013              0.828     0.9          True
+   0.1     fed_robust          age     80+         6525.000     0.945        0.009              0.828     0.9          True
+   0.1     fed_robust          age     <50         9158.000     0.949        0.002              0.786     0.9          True
+   0.1     fed_robust hospital_grp       A        25907.667     0.946        0.016              0.819     0.9          True
+   0.1     fed_robust hospital_grp       B        17106.000     0.945        0.007              0.795     0.9          True
+   0.1     fed_robust          sex  female        16371.000     0.931        0.006              0.783     0.9          True
+   0.1     fed_robust          sex    male        26642.667     0.956        0.009              0.826     0.9          True
+   0.1     fed_robust         unit    MICU        16466.000     0.957        0.010              0.824     0.9          True
+   0.1     fed_robust         unit    SICU         8775.333     0.946        0.004              0.860     0.9          True
+   0.1     fed_robust         unit unknown        17772.333     0.936        0.012              0.751     0.9          True
+   0.1 fed_robust_l2o          age   50-64        13195.000     0.964        0.008              0.810     0.9          True
+   0.1 fed_robust_l2o          age   65-79        14135.667     0.945        0.011              0.844     0.9          True
+   0.1 fed_robust_l2o          age     80+         6525.000     0.953        0.011              0.846     0.9          True
+   0.1 fed_robust_l2o          age     <50         9158.000     0.957        0.001              0.806     0.9          True
+   0.1 fed_robust_l2o hospital_grp       A        25907.667     0.955        0.015              0.837     0.9          True
+   0.1 fed_robust_l2o hospital_grp       B        17106.000     0.953        0.008              0.814     0.9          True
+   0.1 fed_robust_l2o          sex  female        16371.000     0.941        0.007              0.803     0.9          True
+   0.1 fed_robust_l2o          sex    male        26642.667     0.962        0.007              0.843     0.9          True
+   0.1 fed_robust_l2o         unit    MICU        16466.000     0.965        0.008              0.841     0.9          True
+   0.1 fed_robust_l2o         unit    SICU         8775.333     0.953        0.004              0.873     0.9          True
+   0.1 fed_robust_l2o         unit unknown        17772.333     0.945        0.012              0.775     0.9          True
+   0.1    min_l2o_k10          age   50-64        13195.000     0.972        0.006              0.844     0.9          True
+   0.1    min_l2o_k10          age   65-79        14135.667     0.958        0.007              0.872     0.9          True
+   0.1    min_l2o_k10          age     80+         6525.000     0.963        0.010              0.874     0.9          True
+   0.1    min_l2o_k10          age     <50         9158.000     0.966        0.002              0.841     0.9          True
+   0.1    min_l2o_k10 hospital_grp       A        25907.667     0.966        0.010              0.864     0.9          True
+   0.1    min_l2o_k10 hospital_grp       B        17106.000     0.964        0.003              0.850     0.9          True
+   0.1    min_l2o_k10          sex  female        16371.000     0.953        0.007              0.837     0.9          True
+   0.1    min_l2o_k10          sex    male        26642.667     0.973        0.005              0.872     0.9          True
+   0.1    min_l2o_k10         unit    MICU        16466.000     0.972        0.005              0.858     0.9          True
+   0.1    min_l2o_k10         unit    SICU         8775.333     0.963        0.002              0.898     0.9          True
+   0.1    min_l2o_k10         unit unknown        17772.333     0.960        0.009              0.822     0.9          True
+   0.1 min_robust_k10          age   50-64        13195.000     0.969        0.007              0.832     0.9          True
+   0.1 min_robust_k10          age   65-79        14135.667     0.952        0.008              0.862     0.9          True
+   0.1 min_robust_k10          age     80+         6525.000     0.959        0.009              0.862     0.9          True
+   0.1 min_robust_k10          age     <50         9158.000     0.961        0.002              0.829     0.9          True
+   0.1 min_robust_k10 hospital_grp       A        25907.667     0.961        0.010              0.853     0.9          True
+   0.1 min_robust_k10 hospital_grp       B        17106.000     0.959        0.002              0.838     0.9          True
+   0.1 min_robust_k10          sex  female        16371.000     0.946        0.006              0.825     0.9          True
+   0.1 min_robust_k10          sex    male        26642.667     0.969        0.006              0.862     0.9          True
+   0.1 min_robust_k10         unit    MICU        16466.000     0.967        0.006              0.846     0.9          True
+   0.1 min_robust_k10         unit    SICU         8775.333     0.959        0.000              0.890     0.9          True
+   0.1 min_robust_k10         unit unknown        17772.333     0.955        0.009              0.809     0.9          True
+   0.2      fed_naive          age   50-64        13195.000     0.817        0.001              0.524     0.8          True
+   0.2      fed_naive          age   65-79        14135.667     0.766        0.023              0.556     0.8         False
+   0.2      fed_naive          age     80+         6525.000     0.787        0.033              0.516     0.8         False
+   0.2      fed_naive          age     <50         9158.000     0.798        0.010              0.500     0.8         False
+   0.2      fed_naive hospital_grp       A        25907.667     0.800        0.028              0.572     0.8         False
+   0.2      fed_naive hospital_grp       B        17106.000     0.780        0.012              0.485     0.8         False
+   0.2      fed_naive          sex  female        16371.000     0.772        0.008              0.491     0.8         False
+   0.2      fed_naive          sex    male        26642.667     0.804        0.019              0.557     0.8          True
+   0.2      fed_naive         unit    MICU        16466.000     0.804        0.016              0.515     0.8          True
+   0.2      fed_naive         unit    SICU         8775.333     0.851        0.008              0.666     0.8          True
+   0.2      fed_naive         unit unknown        17772.333     0.751        0.022              0.426     0.8         False
+   0.2     fed_robust          age   50-64        13195.000     0.884        0.009              0.640     0.8          True
+   0.2     fed_robust          age   65-79        14135.667     0.841        0.032              0.679     0.8          True
+   0.2     fed_robust          age     80+         6525.000     0.864        0.020              0.663     0.8          True
+   0.2     fed_robust          age     <50         9158.000     0.883        0.007              0.622     0.8          True
+   0.2     fed_robust hospital_grp       A        25907.667     0.871        0.027              0.689     0.8          True
+   0.2     fed_robust hospital_grp       B        17106.000     0.860        0.003              0.616     0.8          True
+   0.2     fed_robust          sex  female        16371.000     0.842        0.016              0.617     0.8          True
+   0.2     fed_robust          sex    male        26642.667     0.882        0.016              0.680     0.8          True
+   0.2     fed_robust         unit    MICU        16466.000     0.879        0.015              0.664     0.8          True
+   0.2     fed_robust         unit    SICU         8775.333     0.890        0.014              0.747     0.8          True
+   0.2     fed_robust         unit unknown        17772.333     0.844        0.029              0.565     0.8          True
+   0.2 fed_robust_l2o          age   50-64        13195.000     0.896        0.009              0.661     0.8          True
+   0.2 fed_robust_l2o          age   65-79        14135.667     0.854        0.034              0.701     0.8          True
+   0.2 fed_robust_l2o          age     80+         6525.000     0.879        0.020              0.689     0.8          True
+   0.2 fed_robust_l2o          age     <50         9158.000     0.894        0.007              0.645     0.8          True
+   0.2 fed_robust_l2o hospital_grp       A        25907.667     0.884        0.029              0.710     0.8          True
+   0.2 fed_robust_l2o hospital_grp       B        17106.000     0.872        0.004              0.639     0.8          True
+   0.2 fed_robust_l2o          sex  female        16371.000     0.855        0.016              0.639     0.8          True
+   0.2 fed_robust_l2o          sex    male        26642.667     0.894        0.017              0.702     0.8          True
+   0.2 fed_robust_l2o         unit    MICU        16466.000     0.890        0.016              0.688     0.8          True
+   0.2 fed_robust_l2o         unit    SICU         8775.333     0.899        0.015              0.763     0.8          True
+   0.2 fed_robust_l2o         unit unknown        17772.333     0.860        0.031              0.591     0.8          True
+   0.2    min_l2o_k10          age   50-64        13195.000     0.915        0.010              0.703     0.8          True
+   0.2    min_l2o_k10          age   65-79        14135.667     0.878        0.027              0.744     0.8          True
+   0.2    min_l2o_k10          age     80+         6525.000     0.902        0.018              0.733     0.8          True
+   0.2    min_l2o_k10          age     <50         9158.000     0.910        0.005              0.695     0.8          True
+   0.2    min_l2o_k10 hospital_grp       A        25907.667     0.901        0.023              0.742     0.8          True
+   0.2    min_l2o_k10 hospital_grp       B        17106.000     0.898        0.001              0.697     0.8          True
+   0.2    min_l2o_k10          sex  female        16371.000     0.877        0.013              0.689     0.8          True
+   0.2    min_l2o_k10          sex    male        26642.667     0.914        0.015              0.743     0.8          True
+   0.2    min_l2o_k10         unit    MICU        16466.000     0.903        0.012              0.717     0.8          True
+   0.2    min_l2o_k10         unit    SICU         8775.333     0.910        0.009              0.787     0.8          True
+   0.2    min_l2o_k10         unit unknown        17772.333     0.892        0.025              0.666     0.8          True
+   0.2 min_robust_k10          age   50-64        13195.000     0.907        0.009              0.689     0.8          True
+   0.2 min_robust_k10          age   65-79        14135.667     0.869        0.025              0.730     0.8          True
+   0.2 min_robust_k10          age     80+         6525.000     0.893        0.016              0.717     0.8          True
+   0.2 min_robust_k10          age     <50         9158.000     0.903        0.006              0.680     0.8          True
+   0.2 min_robust_k10 hospital_grp       A        25907.667     0.892        0.020              0.727     0.8          True
+   0.2 min_robust_k10 hospital_grp       B        17106.000     0.890        0.001              0.682     0.8          True
+   0.2 min_robust_k10          sex  female        16371.000     0.868        0.012              0.674     0.8          True
+   0.2 min_robust_k10          sex    male        26642.667     0.906        0.013              0.728     0.8          True
+   0.2 min_robust_k10         unit    MICU        16466.000     0.895        0.011              0.700     0.8          True
+   0.2 min_robust_k10         unit    SICU         8775.333     0.904        0.008              0.776     0.8          True
+   0.2 min_robust_k10         unit unknown        17772.333     0.882        0.022              0.650     0.8          True
+figures -> D:\trail3\project3\figures

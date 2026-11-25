@@ -1,0 +1,11 @@
+features (1552210, 156) in 12s
+fit 600 iters in 79s | val AUPRC 0.0556 AUROC 0.8306
+test_hospital  auroc  auprc
+            A 0.7746 0.0393
+            B 0.8361 0.0486
+hospital  sensitivity_target  n_septic  n_nonseptic  sensitivity  nonseptic_alarmed  episodes_per_patient_day
+       A                 0.8       517         7419        0.801              0.453                     0.436
+       A                 0.9       517         7419        0.901              0.623                     0.597
+       B                 0.8       343         7543        0.802              0.364                     0.359
+       B                 0.9       343         7543        0.901              0.480                     0.477
+total 2.1 min

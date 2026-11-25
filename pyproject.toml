@@ -1,0 +1,65 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "fedsepsis"
+version = "0.1.0"
+description = "Federated sepsis early warning (PhD project, Journal 1)"
+requires-python = ">=3.11"
+dependencies = ["flwr>=1.43", "torch", "numpy", "pandas", "pyarrow", "scikit-learn"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src"]
+
+[tool.flwr.app]
+publisher = "phd"
+
+[tool.flwr.app.components]
+serverapp = "src.federated.server_app:app"
+clientapp = "src.federated.client_app:app"
+
+[tool.flwr.app.config]
+strategy = "fedavg"          # fedavg | fedprox
+proximal-mu = 0.0
+num-server-rounds = 20
+num-clients = 2
+local-epochs = 1
+lr = 0.001
+batch = 512
+neg-ratio = 10.0
+hidden = 64
+n-features = 108             # 109 minus ICULOS
+seed = 0
+out-dir = "experiments/fedavg"
+# Differential privacy (patient-level DP-SGD), used when dp = true
+dp = false
+target-epsilon = 8.0         # 0 = same sampler, no noise (control)
+delta = 1e-5
+clip = 1.0
+batch-patients = 256         # expected patients per step (Poisson sampling)
+local-steps = 40             # DP-SGD steps per round per client
+pos-frac = 0.3               # chance of drawing a positive hour for patients that have one
+
+
+#######################################################################
+# CONFIGURATION MIGRATION NOTICE:
+#
+# What was previously called "federation config" for SuperLink
+# connections in pyproject.toml has been renamed and moved.
+#
+# These settings are now **SuperLink connection configuration**
+# and are defined in the Flower configuration file.
+#
+# The entries below are commented out intentionally and are kept
+# only as a migration reference.
+#
+# Docs: https://flower.ai/docs/framework/ref-flower-configuration.html
+#######################################################################
+
+# [tool.flwr.federations]
+# default = "local"
+
+# [tool.flwr.federations.local]
+# address = "127.0.0.1:9093"
+# insecure = true

@@ -1,0 +1,32 @@
+[93mWARNING [0m:   Option `--insecure` was set. Starting insecure HTTP server with unencrypted communication (TLS disabled). Proceed only if you understand the risks.
+[93mWARNING [0m:   SuperNode authentication is disabled. The SuperLink will accept connections from any SuperNode.
+[92mINFO [0m:      Starting Flower SuperLink
+[92mINFO [0m:      Starting the SuperLink Runtime HTTP API on 127.0.0.1:8000.
+[92mINFO [0m:      Starting the SuperLink Control HTTP API on 127.0.0.1:8000.
+[92mINFO [0m:      Starting the SuperLink Fleet HTTP API on 127.0.0.1:8000.
+2026-11-23T15:20:07.954Z INFO [uvicorn.error] Started server process [21728]
+2026-11-23T15:20:07.954Z INFO [uvicorn.error] Waiting for application startup.
+[92mINFO [0m:      FastAPI lifespan: startup
+[92mINFO [0m:      SuperLinkLifespan: start
+2026-11-23T15:20:07.980Z INFO [uvicorn.error] Application startup complete.
+2026-11-23T15:20:07.980Z INFO [uvicorn.error] Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+[92mINFO [0m:      Starting Flower SuperExec
+2026-11-23T15:20:13.110Z INFO [uvicorn.access] 127.0.0.1:55894 - "POST /v1/fleet/register-node HTTP/1.1" 200
+2026-11-23T15:20:13.110Z INFO [uvicorn.access] 127.0.0.1:55895 - "POST /v1/fleet/register-node HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.ActivateNode] Activated node_id=17145741987915021785
+[92mINFO [0m:      [Fleet.ActivateNode] Activated node_id=4668784889503480377
+2026-11-23T15:20:13.117Z INFO [uvicorn.access] 127.0.0.1:55895 - "POST /v1/fleet/activate-node HTTP/1.1" 200
+2026-11-23T15:20:13.119Z INFO [uvicorn.access] 127.0.0.1:55894 - "POST /v1/fleet/activate-node HTTP/1.1" 200
+2026-11-23T15:20:35.540Z INFO [uvicorn.access] 127.0.0.1:55905 - "POST /v1/control/start-run HTTP/1.1" 200
+2026-11-23T15:20:35.550Z INFO [uvicorn.access] 127.0.0.1:55905 - "POST /v1/control/stream-logs HTTP/1.1" 200
+[92mINFO [0m:      Started task 11356095674356833989 of run 11154136181404943199
+2026-11-23T15:20:37.515Z INFO [uvicorn.access] 127.0.0.1:55908 - "POST /v1/runtime/pull-task-input HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=11154136181404943199
+2026-11-23T15:20:49.233Z INFO [uvicorn.access] 127.0.0.1:55895 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=050d87c110f35601e2c9cdd58cd8ac975b572aadbe83af2b152ecc8b1c33583c
+2026-11-23T15:20:49.250Z INFO [uvicorn.access] 127.0.0.1:55895 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetRun] Requesting `Run` for run_id=11154136181404943199
+2026-11-23T15:20:49.282Z INFO [uvicorn.access] 127.0.0.1:55894 - "POST /v1/fleet/get-run HTTP/1.1" 200
+[92mINFO [0m:      [Fleet.GetFab] Requesting FAB for fab_hash=050d87c110f35601e2c9cdd58cd8ac975b572aadbe83af2b152ecc8b1c33583c
+2026-11-23T15:20:49.319Z INFO [uvicorn.access] 127.0.0.1:55894 - "POST /v1/fleet/get-fab HTTP/1.1" 200
+[92mINFO [0m:      SuperExec terminated gracefully.

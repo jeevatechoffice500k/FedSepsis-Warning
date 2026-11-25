@@ -1,0 +1,31 @@
+# PyTorch (CUDA 12.6 build) is installed separately, see README.md
+# Core data + ML
+numpy
+pandas
+pyarrow
+scikit-learn
+scipy
+duckdb
+tqdm
+pyyaml
+# Federated learning
+flwr[simulation]
+# Differential privacy
+opacus
+# Conformal prediction
+mapie
+# Explainability
+shap
+captum
+# Tiered inference (J2): cloud endpoint + client
+fastapi
+uvicorn
+httpx
+onnx
+onnxruntime
+# Plots, notebooks, tracking
+matplotlib
+seaborn
+jupyterlab
+ipykernel
+tensorboard

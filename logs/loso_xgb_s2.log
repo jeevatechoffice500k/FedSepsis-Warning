@@ -1,0 +1,19 @@
+features (1552210, 156) in 9s
+[loso_xgb_s2_A-MICU] clients ['A-SICU', 'A-unknown', 'B-MICU', 'B-SICU', 'B-unknown']
+  best round 10 (val AUPRC 0.0511), stopped at 20
+[loso_xgb_s2_A-MICU] 0.9 min
+[loso_xgb_s2_A-SICU] clients ['A-MICU', 'A-unknown', 'B-MICU', 'B-SICU', 'B-unknown']
+  best round 6 (val AUPRC 0.0644), stopped at 16
+[loso_xgb_s2_A-SICU] 0.6 min
+[loso_xgb_s2_A-unknown] clients ['A-MICU', 'A-SICU', 'B-MICU', 'B-SICU', 'B-unknown']
+  best round 2 (val AUPRC 0.0554), stopped at 12
+[loso_xgb_s2_A-unknown] 0.3 min
+[loso_xgb_s2_B-MICU] clients ['A-MICU', 'A-SICU', 'A-unknown', 'B-SICU', 'B-unknown']
+  best round 4 (val AUPRC 0.0706), stopped at 14
+[loso_xgb_s2_B-MICU] 0.5 min
+[loso_xgb_s2_B-SICU] clients ['A-MICU', 'A-SICU', 'A-unknown', 'B-MICU', 'B-unknown']
+  best round 19 (val AUPRC 0.0621), stopped at 29
+[loso_xgb_s2_B-SICU] 1.6 min
+[loso_xgb_s2_B-unknown] clients ['A-MICU', 'A-SICU', 'A-unknown', 'B-MICU', 'B-SICU']
+  best round 8 (val AUPRC 0.0502), stopped at 18
+[loso_xgb_s2_B-unknown] 0.7 min

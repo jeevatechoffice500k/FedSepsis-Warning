@@ -1,0 +1,55 @@
+{'A-MICU': (112059, 12054), 'A-SICU': (106637, 12143), 'A-unknown': (204635, 23811), 'B-MICU': (141648, 15910), 'B-SICU': (148427, 15774), 'B-unknown': (120523, 13992)}
+[A-MICU] round 1: val AUPRC 0.0389
+[A-MICU] round 2: val AUPRC 0.0407
+[A-MICU] round 3: val AUPRC 0.0614
+[A-MICU] round 4: val AUPRC 0.0687
+[A-MICU] round 5: val AUPRC 0.0656
+[A-MICU] round 6: val AUPRC 0.0644
+[A-MICU] round 7: val AUPRC 0.0611
+[A-MICU] round 8: val AUPRC 0.0588
+[A-MICU] best round 4 (val AUPRC 0.0687), 0.8 min -> D:\trail3\project3\experiments\loso_s2_A-MICU
+[A-SICU] round 1: val AUPRC 0.0355
+[A-SICU] round 2: val AUPRC 0.0462
+[A-SICU] round 3: val AUPRC 0.0717
+[A-SICU] round 4: val AUPRC 0.0770
+[A-SICU] round 5: val AUPRC 0.0780
+[A-SICU] round 6: val AUPRC 0.0742
+[A-SICU] round 7: val AUPRC 0.0721
+[A-SICU] round 8: val AUPRC 0.0718
+[A-SICU] best round 5 (val AUPRC 0.0780), 0.8 min -> D:\trail3\project3\experiments\loso_s2_A-SICU
+[A-unknown] round 1: val AUPRC 0.0211
+[A-unknown] round 2: val AUPRC 0.0321
+[A-unknown] round 3: val AUPRC 0.0365
+[A-unknown] round 4: val AUPRC 0.0450
+[A-unknown] round 5: val AUPRC 0.0649
+[A-unknown] round 6: val AUPRC 0.0731
+[A-unknown] round 7: val AUPRC 0.0649
+[A-unknown] round 8: val AUPRC 0.0597
+[A-unknown] best round 6 (val AUPRC 0.0731), 0.7 min -> D:\trail3\project3\experiments\loso_s2_A-unknown
+[B-MICU] round 1: val AUPRC 0.0437
+[B-MICU] round 2: val AUPRC 0.0621
+[B-MICU] round 3: val AUPRC 0.0832
+[B-MICU] round 4: val AUPRC 0.0886
+[B-MICU] round 5: val AUPRC 0.0819
+[B-MICU] round 6: val AUPRC 0.0802
+[B-MICU] round 7: val AUPRC 0.0720
+[B-MICU] round 8: val AUPRC 0.0734
+[B-MICU] best round 4 (val AUPRC 0.0886), 0.8 min -> D:\trail3\project3\experiments\loso_s2_B-MICU
+[B-SICU] round 1: val AUPRC 0.0408
+[B-SICU] round 2: val AUPRC 0.0525
+[B-SICU] round 3: val AUPRC 0.0770
+[B-SICU] round 4: val AUPRC 0.0737
+[B-SICU] round 5: val AUPRC 0.0729
+[B-SICU] round 6: val AUPRC 0.0712
+[B-SICU] round 7: val AUPRC 0.0693
+[B-SICU] round 8: val AUPRC 0.0655
+[B-SICU] best round 3 (val AUPRC 0.0770), 0.8 min -> D:\trail3\project3\experiments\loso_s2_B-SICU
+[B-unknown] round 1: val AUPRC 0.0405
+[B-unknown] round 2: val AUPRC 0.0581
+[B-unknown] round 3: val AUPRC 0.0848
+[B-unknown] round 4: val AUPRC 0.0745
+[B-unknown] round 5: val AUPRC 0.0718
+[B-unknown] round 6: val AUPRC 0.0736
+[B-unknown] round 7: val AUPRC 0.0694
+[B-unknown] round 8: val AUPRC 0.0689
+[B-unknown] best round 3 (val AUPRC 0.0848), 0.9 min -> D:\trail3\project3\experiments\loso_s2_B-unknown

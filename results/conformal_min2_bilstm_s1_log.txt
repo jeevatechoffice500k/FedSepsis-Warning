@@ -1,0 +1,52 @@
+A-MICU: done (194 septic patients with early-warning hours)
+A-SICU: done (62 septic patients with early-warning hours)
+A-unknown: done (261 septic patients with early-warning hours)
+B-MICU: done (135 septic patients with early-warning hours)
+B-SICU: done (114 septic patients with early-warning hours)
+B-unknown: done (94 septic patients with early-warning hours)
+      method    k  alpha  coverage_mean  below_target  alarms_per_patient_day  episodes_per_patient_day  nonseptic_alarmed  worst_site_coverage  sites_below_target  proposed
+   fed_naive  NaN    0.1          0.906         0.427                   6.525                     0.612              0.776                0.861                   3     False
+   fed_naive  NaN    0.2          0.808         0.408                   4.855                     0.495              0.626                0.697                   2     False
+  fed_robust  NaN    0.1          0.949         0.080                   7.951                     0.682              0.868                0.920                   0      True
+  fed_robust  NaN    0.2          0.877         0.103                   5.959                     0.576              0.731                0.816                   0      True
+  local_full  NaN    0.1          0.907         0.382                   6.691                     0.618              0.781                0.900                   0     False
+  local_full  NaN    0.2          0.808         0.418                   4.836                     0.495              0.624                0.801                   0     False
+     local_k 10.0    0.1          0.910         0.349                   7.529                     0.635              0.807                0.908                   0     False
+     local_k 10.0    0.2          0.816         0.386                   5.209                     0.513              0.648                0.809                   0     False
+     local_k 20.0    0.1          0.906         0.379                   6.939                     0.624              0.791                0.900                   0     False
+     local_k 20.0    0.2          0.806         0.432                   4.859                     0.495              0.625                0.798                   1     False
+ min_naive_k 10.0    0.1          0.942         0.192                   8.098                     0.673              0.857                0.927                   0     False
+ min_naive_k 10.0    0.2          0.861         0.207                   5.810                     0.560              0.709                0.825                   0     False
+ min_naive_k 20.0    0.1          0.933         0.221                   7.439                     0.656              0.834                0.914                   0     False
+ min_naive_k 20.0    0.2          0.847         0.234                   5.422                     0.539              0.682                0.817                   0     False
+min_robust_k 10.0    0.1          0.961         0.049                   8.825                     0.706              0.901                0.946                   0      True
+min_robust_k 10.0    0.2          0.896         0.061                   6.434                     0.603              0.765                0.861                   0      True
+min_robust_k 20.0    0.1          0.955         0.065                   8.307                     0.695              0.885                0.936                   0      True
+min_robust_k 20.0    0.2          0.887         0.069                   6.162                     0.590              0.747                0.853                   0      True
+
+coverage by left-out site, target 90%
+new_site         A-MICU  A-SICU  A-unknown  B-MICU  B-SICU  B-unknown
+m                                                                    
+fed_naive         0.893   0.861      0.900   0.965   0.934      0.883
+fed_robust        0.960   0.933      0.920   0.978   0.958      0.942
+local_full        0.908   0.912      0.900   0.908   0.904      0.910
+local_k_10        0.909   0.912      0.910   0.911   0.908      0.912
+local_k_20        0.910   0.907      0.900   0.907   0.907      0.908
+min_naive_k_10    0.936   0.927      0.937   0.971   0.952      0.930
+min_naive_k_20    0.927   0.914      0.926   0.966   0.943      0.920
+min_robust_k_10   0.968   0.952      0.946   0.980   0.966      0.957
+min_robust_k_20   0.964   0.941      0.936   0.978   0.961      0.949 
+
+coverage by left-out site, target 80%
+new_site         A-MICU  A-SICU  A-unknown  B-MICU  B-SICU  B-unknown
+m                                                                    
+fed_naive         0.794   0.800      0.807   0.891   0.859      0.697
+fed_robust        0.891   0.840      0.871   0.928   0.914      0.816
+local_full        0.806   0.817      0.801   0.810   0.806      0.810
+local_k_10        0.809   0.825      0.818   0.815   0.810      0.817
+local_k_20        0.800   0.811      0.798   0.813   0.803      0.813
+min_naive_k_10    0.849   0.854      0.856   0.901   0.882      0.825
+min_naive_k_20    0.831   0.837      0.834   0.895   0.866      0.817
+min_robust_k_10   0.902   0.871      0.890   0.932   0.920      0.861
+min_robust_k_20   0.895   0.855      0.877   0.929   0.915      0.853 
+

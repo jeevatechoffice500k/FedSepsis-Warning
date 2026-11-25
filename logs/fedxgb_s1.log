@@ -1,0 +1,12 @@
+features (1552210, 156) in 9s
+[fedxgb_s1] clients ['A', 'B']
+  best round 7 (val AUPRC 0.0471), stopped at 13
+test_hospital  auroc  auprc
+            A 0.7728 0.0335
+            B 0.8071 0.0428
+hospital  sensitivity_target  n_septic  n_nonseptic  sensitivity  nonseptic_alarmed  episodes_per_patient_day
+       A                 0.8       517         7419        0.801              0.497                     0.479
+       A                 0.9       517         7419        0.901              0.643                     0.601
+       B                 0.8       343         7543        0.802              0.388                     0.371
+       B                 0.9       343         7543        0.901              0.581                     0.548
+[fedxgb_s1] 0.2 min

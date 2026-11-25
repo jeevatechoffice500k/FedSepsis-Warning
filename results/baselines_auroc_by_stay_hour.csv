@@ -1,0 +1,13 @@
+model,test,auroc_0-23,auroc_24-47,auroc_48-71,auroc_72+
+central_withICULOS,A,0.76,0.799,0.676,0.543
+central_withICULOS,B,0.771,0.775,0.716,0.62
+central,A,0.755,0.791,0.666,0.542
+central,B,0.779,0.751,0.63,0.623
+local_A_withICULOS,A,0.75,0.789,0.658,0.501
+local_A_withICULOS,B,0.689,0.618,0.584,0.551
+local_A,A,0.765,0.797,0.648,0.51
+local_A,B,0.71,0.675,0.62,0.586
+local_B_withICULOS,A,0.641,0.66,0.584,0.489
+local_B_withICULOS,B,0.761,0.77,0.74,0.649
+local_B,A,0.635,0.678,0.576,0.529
+local_B,B,0.767,0.783,0.737,0.681

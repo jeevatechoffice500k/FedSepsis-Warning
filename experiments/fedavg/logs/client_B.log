@@ -1,0 +1,250 @@
+[92mINFO [0m:      Starting Flower SuperNode
+[93mWARNING [0m:   Option `--insecure` was set. Starting insecure channel to 127.0.0.1:8000.
+INFO:     Started server process [28688]
+INFO:     Waiting for application startup.
+[92mINFO [0m:      FastAPI lifespan: startup
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:9114 (Press CTRL+C to quit)
+[92mINFO [0m:      SuperNode ID: 3131388882367574306
+[92mINFO [0m:      Starting Flower SuperExec
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 16205225224061918639]
+[92mINFO [0m:      Receiving: train message (ID: 4420f08acb9f63c76b05df61282bf430aa5c1ab2c07485bbe1ca1c932ef7ae33)
+[92mINFO [0m:      Received successfully
+[92mINFO [0m:      Start `flwr-clientapp` process
+[92mINFO [0m:      
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 16205225224061918639]
+[92mINFO [0m:      Sending: train message (ID: 7dcf95e81231bda68faf784e748754892e12c799389670030356859285711892)
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 16205225224061918639]
+[92mINFO [0m:      Receiving: evaluate message (ID: a730b975484d34fb8de619fca765f7971e3131a680d4e15c97d73d20127424dd)
+[92mINFO [0m:      Received successfully
+[92mINFO [0m:      Start `flwr-clientapp` process
+[92mINFO [0m:      
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 16205225224061918639]
+[92mINFO [0m:      Sending: evaluate message (ID: 88a4e602dd1e432c5ad55c881b0f0be0096d3756879faa3c9b55e31c16bc7661)
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 16205225224061918639]
+[92mINFO [0m:      Receiving: train message (ID: ff817cdc2d2a11b5e5d7f1850053f18b70cc07a9d0bd18a923bb060a282ac069)
+[92mINFO [0m:      Received successfully
+[92mINFO [0m:      Start `flwr-clientapp` process
+[92mINFO [0m:      
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 16205225224061918639]
+[92mINFO [0m:      Sending: train message (ID: 786f8f2ed8b765bb50fb45ba450e1d1c7d80e214a4b36e4ac2085e81147fa8f9)
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 16205225224061918639]
+[92mINFO [0m:      Receiving: evaluate message (ID: 444be0c0db980d6218320168a2296b81634210962cc3675250ed8401b0e2f6a7)
+[92mINFO [0m:      Received successfully
+[92mINFO [0m:      Start `flwr-clientapp` process
+[92mINFO [0m:      
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 16205225224061918639]
+[92mINFO [0m:      Sending: evaluate message (ID: 4ac7419097fd77e973d1c72d17e39cc9f58d271ffd9f942a6bd546101f72c534)
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 16205225224061918639]
+[92mINFO [0m:      Receiving: train message (ID: a0af36ce6b5532518b3ede4fdadf559c5de7d33f0d99bda9aa341ea169a47fc7)
+[92mINFO [0m:      Received successfully
+[92mINFO [0m:      Start `flwr-clientapp` process
+[92mINFO [0m:      
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 16205225224061918639]
+[92mINFO [0m:      Sending: train message (ID: faa1d4410877895503de8b970e152fe9a9de07c404bb275afe25c5fc786cc7e8)
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 16205225224061918639]
+[92mINFO [0m:      Receiving: evaluate message (ID: fbb9a5f6726fd3c4702bb0ee864bc5740b0b1ea84ed60d3c8dcfd21991e875d1)
+[92mINFO [0m:      Received successfully
+[92mINFO [0m:      Start `flwr-clientapp` process
+[92mINFO [0m:      
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 16205225224061918639]
+[92mINFO [0m:      Sending: evaluate message (ID: c5acda54d807aee8d3446fd9fa8a993f5d093011a8050546601538834f5b806d)
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 16205225224061918639]
+[92mINFO [0m:      Receiving: train message (ID: f30d9b44692e8c779a4539c9d8efe154ba00c7631130968a9f3134f14f0a34b0)
+[92mINFO [0m:      Received successfully
+[92mINFO [0m:      Start `flwr-clientapp` process
+[92mINFO [0m:      
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 16205225224061918639]
+[92mINFO [0m:      Sending: train message (ID: 10ba612a30f9dc9fbf79484571905d88cfdfea11f7d67ed62a10dfac01be6c1c)
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 16205225224061918639]
+[92mINFO [0m:      Receiving: evaluate message (ID: e5c40dd33575277edba47df91e22affd69fc221c9d3b8743d5ddde28c024a47e)
+[92mINFO [0m:      Received successfully
+[92mINFO [0m:      Start `flwr-clientapp` process
+[92mINFO [0m:      
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 16205225224061918639]
+[92mINFO [0m:      Sending: evaluate message (ID: 00d27756a4dc1ab379f510f2705883af193de79a2c3cb7bf34a3166e1b00a5cc)
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 16205225224061918639]
+[92mINFO [0m:      Receiving: train message (ID: fe3b74c2b46079cd91d5f4a98f83b9762b4afa82fc0fb35638706f2b9208337c)
+[92mINFO [0m:      Received successfully
+[92mINFO [0m:      Start `flwr-clientapp` process
+[92mINFO [0m:      
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 16205225224061918639]
+[92mINFO [0m:      Sending: train message (ID: 53859fce42a5ec91fc8859fb1bbfc51ae11085684c626331849c4e2c6e1a0499)
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 16205225224061918639]
+[92mINFO [0m:      Receiving: evaluate message (ID: 01e8214032bccbcc8151306fc18a1a9dbe3c5c2c659f696612ac7390cb1ab661)
+[92mINFO [0m:      Received successfully
+[92mINFO [0m:      Start `flwr-clientapp` process
+[92mINFO [0m:      
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 16205225224061918639]
+[92mINFO [0m:      Sending: evaluate message (ID: c92e8c63ddccc7cdf3b3daa9aae76e7b3acf679177f58a47207951835e74834d)
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 16205225224061918639]
+[92mINFO [0m:      Receiving: train message (ID: 27a52b0a92d87ff08acb4854b3a3b02ba578024c0d7bb85b11d000be28bfcfa7)
+[92mINFO [0m:      Received successfully
+[92mINFO [0m:      Start `flwr-clientapp` process
+[92mINFO [0m:      
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 16205225224061918639]
+[92mINFO [0m:      Sending: train message (ID: 838946ca1433500a49abf4b8db38c91094d32853b1ee4a5664cf2f8c0210f1ce)
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 16205225224061918639]
+[92mINFO [0m:      Receiving: evaluate message (ID: 75be97312de2449dc2149c32d3ab28ce70fef7cdcdf9e4399cb3f2b7c597b89c)
+[92mINFO [0m:      Received successfully
+[92mINFO [0m:      Start `flwr-clientapp` process
+[92mINFO [0m:      
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 16205225224061918639]
+[92mINFO [0m:      Sending: evaluate message (ID: e7bc1a7f9f08da6ea465332f7f939763bbf0ddb9fa070a81dd0e345306942ddd)
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 16205225224061918639]
+[92mINFO [0m:      Receiving: train message (ID: 95c611bdeb536776436e757014fea8bbbfdb682f9dc3cc4645cf66485a24ab11)
+[92mINFO [0m:      Received successfully
+[92mINFO [0m:      Start `flwr-clientapp` process
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 16205225224061918639]
+[92mINFO [0m:      Sending: train message (ID: f982f7d7c7a42fb3140c85b12d0a0e1c7a043923e29beb7acf4b0f563b29cb54)
+[92mINFO [0m:      
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 16205225224061918639]
+[92mINFO [0m:      Receiving: evaluate message (ID: caef116ce89fef61f779519fd9f486cd150a43a357d8e4b041fc18cdb2ccfaa1)
+[92mINFO [0m:      Received successfully
+[92mINFO [0m:      Start `flwr-clientapp` process
+[92mINFO [0m:      
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 16205225224061918639]
+[92mINFO [0m:      Sending: evaluate message (ID: e39b7e3445ad7f362c5b32d421b574660c94a70c8484ee25346d74b765ad3b1a)
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 16205225224061918639]
+[92mINFO [0m:      Receiving: train message (ID: 2bbaf26e11d079778f7e4670c2b3414fe0c1ed126af43c0b607dd5ff8655eb99)
+[92mINFO [0m:      Received successfully
+[92mINFO [0m:      Start `flwr-clientapp` process
+[92mINFO [0m:      
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 16205225224061918639]
+[92mINFO [0m:      Sending: train message (ID: 45f77b2767977a023d62a2df2c712f26adb4585e5dd2058781f12d286a45ee5b)
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 16205225224061918639]
+[92mINFO [0m:      Receiving: evaluate message (ID: 83d401a20b39f6ba981e03fb66ae89f3858d80d98c18e45484cbe27e17803991)
+[92mINFO [0m:      Received successfully
+[92mINFO [0m:      Start `flwr-clientapp` process
+[92mINFO [0m:      
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 16205225224061918639]
+[92mINFO [0m:      Sending: evaluate message (ID: 076c508b89c78fc31336dad0886db06b986ea5a917eda46de5dd22148d84d2a3)
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 16205225224061918639]
+[92mINFO [0m:      Receiving: train message (ID: 788a46d3c3cf0c7f60665ac2366010ab00e1d2527a3ee97166b0be14f72af60f)
+[92mINFO [0m:      Received successfully
+[92mINFO [0m:      Start `flwr-clientapp` process
+[92mINFO [0m:      
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 16205225224061918639]
+[92mINFO [0m:      Sending: train message (ID: 3d3eeb143cd7b4fdbbfb69ed5f063896b28d13e875537b151dd6d39f099c6063)
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 16205225224061918639]
+[92mINFO [0m:      Receiving: evaluate message (ID: 0fef656b1d4fed2e1285be239eddcdd14226488d87d084493bf6c9a9123b174c)
+[92mINFO [0m:      Received successfully
+[92mINFO [0m:      Start `flwr-clientapp` process
+[92mINFO [0m:      
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 16205225224061918639]
+[92mINFO [0m:      Sending: evaluate message (ID: cb81928e33891ef5641938875e727db20fb18ad4b59042c8b974e0f25a621cb4)
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 16205225224061918639]
+[92mINFO [0m:      Receiving: train message (ID: 09d1617705ed94c83da7fc09254fa8e42876d054c14e9fefe97a5e14dd78d06e)
+[92mINFO [0m:      Received successfully
+[92mINFO [0m:      Start `flwr-clientapp` process
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 16205225224061918639]
+[92mINFO [0m:      Sending: train message (ID: 6dd9adb6a48036067be67cb74915af850b0b62d5049ed8bb065f805e2d729804)
+[92mINFO [0m:      
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 16205225224061918639]
+[92mINFO [0m:      Receiving: evaluate message (ID: 69d7b7a23972b37ab6130605edfd04f3394e8c2ff051950722379b83a4ba795a)
+[92mINFO [0m:      Received successfully
+[92mINFO [0m:      Start `flwr-clientapp` process
+[92mINFO [0m:      
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 16205225224061918639]
+[92mINFO [0m:      Sending: evaluate message (ID: 0899476a009df84e87ea3ef303239d259ec5a8cc524fb2a2f2f2d3042c84b97b)
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 16205225224061918639]
+[92mINFO [0m:      Receiving: train message (ID: b87267a9e3d7012f708cdf64e00a882fb8888f702da9a875a7ef130594046978)
+[92mINFO [0m:      Received successfully
+[92mINFO [0m:      Start `flwr-clientapp` process
+[92mINFO [0m:      
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 16205225224061918639]
+[92mINFO [0m:      Sending: train message (ID: e6d69f236664929882beac10209f75f78d581dd3e58bf7bba9343e3b5e1541b2)
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 16205225224061918639]
+[92mINFO [0m:      Receiving: evaluate message (ID: 8e4c262484af14880ac945e1f91505b79697457894ce3484bb2653b084c9d765)
+[92mINFO [0m:      Received successfully
+[92mINFO [0m:      Start `flwr-clientapp` process
+[92mINFO [0m:      
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 16205225224061918639]
+[92mINFO [0m:      Sending: evaluate message (ID: b76484a78b5108eda4060a677e9fe5aa8fe565edd1a17dd2b28e880197e0dbb1)
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 16205225224061918639]
+[92mINFO [0m:      Receiving: train message (ID: e9977ce9af1b0a725e66c6447135df71d2103909c910cca9b21dd660f12b1fd8)
+[92mINFO [0m:      Received successfully
+[92mINFO [0m:      Start `flwr-clientapp` process
+[92mINFO [0m:      
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 16205225224061918639]
+[92mINFO [0m:      Sending: train message (ID: d823bda6b9906f5f7f2b220891c1d526d369b3397a9fdf2761b83de437d4d669)
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 16205225224061918639]
+[92mINFO [0m:      Receiving: evaluate message (ID: ada798ab3f880ff41580b86224406ca87f62e8956db4ccfcd3ef2a5fda7716bf)
+[92mINFO [0m:      Received successfully
+[92mINFO [0m:      Start `flwr-clientapp` process
+[92mINFO [0m:      
+[92mINFO [0m:      
+[92mINFO [0m:      [RUN 16205225224061918639]
+[92mINFO [0m:      Sending: evaluate message (ID: d338d9ab6eece46fa502b50fafb397f1ba353f9e04dde723f4c33359960e62e9)
+[92mINFO [0m:      Sent successfully
+[92mINFO [0m:      SuperExec terminated gracefully.

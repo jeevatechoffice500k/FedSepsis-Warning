@@ -1,0 +1,62 @@
+{'A-MICU': (112059, 12054), 'A-SICU': (106637, 12143), 'A-unknown': (204635, 23811), 'B-MICU': (141648, 15910), 'B-SICU': (148427, 15774), 'B-unknown': (120523, 13992)}
+FedWeight: site VAEs fitted
+[A-MICU] FedWeight effective sample size share: A-SICU 0.47, A-unknown 0.43, B-MICU 0.42, B-SICU 0.49, B-unknown 0.44
+[A-MICU] round 1: val AUPRC 0.0218
+[A-MICU] round 2: val AUPRC 0.0246
+[A-MICU] round 3: val AUPRC 0.0378
+[A-MICU] round 4: val AUPRC 0.1050
+[A-MICU] round 5: val AUPRC 0.1084
+[A-MICU] round 6: val AUPRC 0.1073
+[A-MICU] round 7: val AUPRC 0.0890
+[A-MICU] round 8: val AUPRC 0.0601
+[A-MICU] best round 5 (val AUPRC 0.1084), 1.3 min -> D:\trail3\project3\experiments\loso_fw_A-MICU
+[A-SICU] FedWeight effective sample size share: A-MICU 0.46, A-unknown 0.46, B-MICU 0.47, B-SICU 0.48, B-unknown 0.47
+[A-SICU] round 1: val AUPRC 0.0329
+[A-SICU] round 2: val AUPRC 0.0477
+[A-SICU] round 3: val AUPRC 0.0841
+[A-SICU] round 4: val AUPRC 0.0849
+[A-SICU] round 5: val AUPRC 0.0858
+[A-SICU] round 6: val AUPRC 0.0817
+[A-SICU] round 7: val AUPRC 0.0827
+[A-SICU] round 8: val AUPRC 0.0886
+[A-SICU] best round 8 (val AUPRC 0.0886), 1.5 min -> D:\trail3\project3\experiments\loso_fw_A-SICU
+[A-unknown] FedWeight effective sample size share: A-MICU 0.46, A-SICU 0.48, B-MICU 0.48, B-SICU 0.50, B-unknown 0.49
+[A-unknown] round 1: val AUPRC 0.0237
+[A-unknown] round 2: val AUPRC 0.0362
+[A-unknown] round 3: val AUPRC 0.0733
+[A-unknown] round 4: val AUPRC 0.0843
+[A-unknown] round 5: val AUPRC 0.0853
+[A-unknown] round 6: val AUPRC 0.0835
+[A-unknown] round 7: val AUPRC 0.0842
+[A-unknown] round 8: val AUPRC 0.0797
+[A-unknown] best round 5 (val AUPRC 0.0853), 1.1 min -> D:\trail3\project3\experiments\loso_fw_A-unknown
+[B-MICU] FedWeight effective sample size share: A-MICU 0.49, A-SICU 0.48, A-unknown 0.48, B-SICU 0.49, B-unknown 0.43
+[B-MICU] round 1: val AUPRC 0.0687
+[B-MICU] round 2: val AUPRC 0.0862
+[B-MICU] round 3: val AUPRC 0.1125
+[B-MICU] round 4: val AUPRC 0.1121
+[B-MICU] round 5: val AUPRC 0.1025
+[B-MICU] round 6: val AUPRC 0.0787
+[B-MICU] round 7: val AUPRC 0.0776
+[B-MICU] round 8: val AUPRC 0.0729
+[B-MICU] best round 3 (val AUPRC 0.1125), 1.4 min -> D:\trail3\project3\experiments\loso_fw_B-MICU
+[B-SICU] FedWeight effective sample size share: A-MICU 0.49, A-SICU 0.49, A-unknown 0.48, B-MICU 0.42, B-unknown 0.43
+[B-SICU] round 1: val AUPRC 0.0475
+[B-SICU] round 2: val AUPRC 0.0800
+[B-SICU] round 3: val AUPRC 0.1148
+[B-SICU] round 4: val AUPRC 0.1046
+[B-SICU] round 5: val AUPRC 0.1050
+[B-SICU] round 6: val AUPRC 0.1047
+[B-SICU] round 7: val AUPRC 0.0939
+[B-SICU] round 8: val AUPRC 0.0750
+[B-SICU] best round 3 (val AUPRC 0.1148), 0.9 min -> D:\trail3\project3\experiments\loso_fw_B-SICU
+[B-unknown] FedWeight effective sample size share: A-MICU 0.49, A-SICU 0.48, A-unknown 0.48, B-MICU 0.44, B-SICU 0.49
+[B-unknown] round 1: val AUPRC 0.0409
+[B-unknown] round 2: val AUPRC 0.0678
+[B-unknown] round 3: val AUPRC 0.0901
+[B-unknown] round 4: val AUPRC 0.0938
+[B-unknown] round 5: val AUPRC 0.0997
+[B-unknown] round 6: val AUPRC 0.0881
+[B-unknown] round 7: val AUPRC 0.1019
+[B-unknown] round 8: val AUPRC 0.0711
+[B-unknown] best round 7 (val AUPRC 0.1019), 1.3 min -> D:\trail3\project3\experiments\loso_fw_B-unknown

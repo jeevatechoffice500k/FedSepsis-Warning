@@ -1,0 +1,23 @@
+833,929 train rows (29,615 positive at 24 h), 93,684 val rows, device cuda, loaded in 7s
+epoch 0 | loss 0.2785 | val_auprc 0.0584 | val_auroc 0.7897 | val_burden80 0.5210 | sec 18.3919
+epoch 1 | loss 0.2372 | val_auprc 0.0528 | val_auroc 0.7718 | val_burden80 0.5102 | sec 18.4620
+epoch 2 | loss 0.2193 | val_auprc 0.0514 | val_auroc 0.7557 | val_burden80 0.4991 | sec 18.5704
+epoch 3 | loss 0.2028 | val_auprc 0.0545 | val_auroc 0.7406 | val_burden80 0.5294 | sec 18.4154
+epoch 4 | loss 0.1876 | val_auprc 0.0509 | val_auroc 0.7176 | val_burden80 0.5672 | sec 18.8251
+epoch 5 | loss 0.1749 | val_auprc 0.0411 | val_auroc 0.7203 | val_burden80 0.5042 | sec 20.4253
+early stop
+scored 618,377 cal/test hours in 0.3 min
+test_hospital eval_window  alert_rate  auroc  auprc  patient_sensitivity  median_lead_h  alarms_per_patient_day
+            A   first 72h        0.05 0.7608 0.0402               0.4008           15.0                  1.1079
+            A   full stay        0.05 0.7800 0.0519               0.2905           38.5                  1.0068
+            B   first 72h        0.05 0.7121 0.0259               0.4762           17.5                  1.2224
+            B   full stay        0.05 0.7398 0.0401               0.3772           35.0                  1.1369
+test_hospital  auroc  auprc  patient_sensitivity  alarms_per_patient_day
+            A 0.7608 0.0402               0.4008                  1.1079
+            B 0.7121 0.0259               0.4762                  1.2224
+hospital  sensitivity_target  n_septic  n_nonseptic  sensitivity  nonseptic_alarmed  episodes_per_patient_day
+       A                 0.8       517         7419        0.801              0.499                     0.413
+       A                 0.9       517         7419        0.901              0.675                     0.543
+       B                 0.8       343         7543        0.802              0.519                     0.406
+       B                 0.9       343         7543        0.901              0.732                     0.569
+total 2.4 min -> D:\trail3\project3\experiments\v2_reg_h24_burden

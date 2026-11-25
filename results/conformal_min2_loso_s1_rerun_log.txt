@@ -1,0 +1,72 @@
+A-MICU: done (194 septic patients with early-warning hours)
+A-SICU: done (62 septic patients with early-warning hours)
+A-unknown: done (261 septic patients with early-warning hours)
+B-MICU: done (135 septic patients with early-warning hours)
+B-SICU: done (114 septic patients with early-warning hours)
+B-unknown: done (94 septic patients with early-warning hours)
+        method    k  alpha  coverage_mean  below_target  alarms_per_patient_day  episodes_per_patient_day  nonseptic_alarmed  worst_site_coverage  sites_below_target  proposed
+     fed_naive  NaN    0.1          0.907         0.421                   6.533                     0.612              0.777                0.860                   3     False
+     fed_naive  NaN    0.2          0.809         0.394                   4.865                     0.495              0.626                0.698                   2     False
+    fed_robust  NaN    0.1          0.950         0.075                   8.000                     0.683              0.870                0.922                   0      True
+    fed_robust  NaN    0.2          0.878         0.089                   5.978                     0.577              0.732                0.818                   0      True
+      hier_hcp  NaN    0.1          1.000         0.000                  24.000                     0.672              1.000                1.000                   0     False
+      hier_hcp  NaN    0.2          0.959         0.000                   8.342                     0.699              0.889                0.943                   0     False
+     hier_pool  NaN    0.1          0.901         0.466                   6.417                     0.605              0.768                0.847                   3     False
+     hier_pool  NaN    0.2          0.805         0.417                   4.811                     0.491              0.620                0.688                   3     False
+hier_subsample  NaN    0.1          1.000         0.000                  24.000                     0.672              1.000                1.000                   0     False
+hier_subsample  NaN    0.2          0.876         0.073                   5.857                     0.569              0.722                0.833                   0     False
+    local_full  NaN    0.1          0.909         0.366                   6.720                     0.620              0.784                0.904                   0     False
+    local_full  NaN    0.2          0.810         0.409                   4.843                     0.497              0.626                0.804                   0     False
+       local_k 10.0    0.1          0.908         0.348                   7.457                     0.633              0.805                0.903                   0     False
+       local_k 10.0    0.2          0.819         0.362                   5.265                     0.516              0.652                0.810                   0     False
+       local_k 20.0    0.1          0.906         0.397                   6.927                     0.624              0.790                0.899                   1     False
+       local_k 20.0    0.2          0.814         0.399                   4.947                     0.503              0.634                0.808                   0     False
+   min_naive_k 10.0    0.1          0.942         0.186                   8.036                     0.673              0.856                0.922                   0     False
+   min_naive_k 10.0    0.2          0.864         0.170                   5.852                     0.564              0.713                0.836                   0     False
+   min_naive_k 20.0    0.1          0.934         0.223                   7.449                     0.657              0.835                0.915                   0     False
+   min_naive_k 20.0    0.2          0.851         0.207                   5.468                     0.544              0.687                0.826                   0     False
+    min_pool_k 10.0    0.1          0.940         0.197                   8.002                     0.670              0.854                0.919                   0     False
+    min_pool_k 10.0    0.2          0.863         0.177                   5.834                     0.562              0.711                0.834                   0     False
+    min_pool_k 20.0    0.1          0.932         0.233                   7.414                     0.655              0.832                0.913                   0     False
+    min_pool_k 20.0    0.2          0.850         0.217                   5.450                     0.542              0.686                0.825                   0     False
+  min_robust_k 10.0    0.1          0.962         0.047                   8.799                     0.706              0.901                0.945                   0      True
+  min_robust_k 10.0    0.2          0.898         0.049                   6.478                     0.606              0.769                0.867                   0      True
+  min_robust_k 20.0    0.1          0.956         0.057                   8.354                     0.697              0.887                0.939                   0      True
+  min_robust_k 20.0    0.2          0.889         0.056                   6.199                     0.593              0.751                0.852                   0      True
+
+coverage by left-out site, target 90%
+new_site         A-MICU  A-SICU  A-unknown  B-MICU  B-SICU  B-unknown
+m                                                                    
+fed_naive         0.893   0.860      0.904   0.965   0.937      0.884
+fed_robust        0.960   0.936      0.922   0.977   0.962      0.942
+hier_hcp          1.000   1.000      1.000   1.000   1.000      1.000
+hier_pool         0.885   0.847      0.901   0.963   0.936      0.878
+hier_subsample    1.000   1.000      1.000   1.000   1.000      1.000
+local_full        0.905   0.918      0.906   0.904   0.907      0.914
+local_k_10        0.915   0.904      0.906   0.903   0.912      0.909
+local_k_20        0.903   0.910      0.910   0.901   0.899      0.912
+min_naive_k_10    0.937   0.922      0.937   0.968   0.953      0.934
+min_naive_k_20    0.922   0.915      0.931   0.966   0.944      0.923
+min_pool_k_10     0.935   0.919      0.936   0.967   0.952      0.932
+min_pool_k_20     0.920   0.913      0.930   0.964   0.943      0.921
+min_robust_k_10   0.970   0.953      0.945   0.978   0.967      0.957
+min_robust_k_20   0.963   0.943      0.939   0.978   0.963      0.951 
+
+coverage by left-out site, target 80%
+new_site         A-MICU  A-SICU  A-unknown  B-MICU  B-SICU  B-unknown
+m                                                                    
+fed_naive         0.796   0.802      0.810   0.888   0.862      0.698
+fed_robust        0.891   0.839      0.874   0.928   0.917      0.818
+hier_hcp          0.957   0.943      0.943   0.986   0.965      0.960
+hier_pool         0.782   0.797      0.814   0.886   0.865      0.688
+hier_subsample    0.854   0.838      0.873   0.938   0.916      0.833
+local_full        0.806   0.816      0.807   0.806   0.804      0.819
+local_k_10        0.810   0.824      0.823   0.814   0.819      0.825
+local_k_20        0.814   0.808      0.813   0.808   0.815      0.824
+min_naive_k_10    0.849   0.856      0.862   0.899   0.885      0.836
+min_naive_k_20    0.838   0.833      0.845   0.891   0.873      0.826
+min_pool_k_10     0.844   0.854      0.863   0.898   0.887      0.834
+min_pool_k_20     0.832   0.831      0.846   0.889   0.876      0.825
+min_robust_k_10   0.903   0.870      0.894   0.932   0.922      0.867
+min_robust_k_20   0.897   0.852      0.883   0.929   0.918      0.856 
+
